@@ -12,4 +12,6 @@ How to send files across the network?
 client authentication?  
 Connection - statefull vs stateless  
 Logging and breadcrumbs   
-error dumps
+error dumps  
+client and server mode on same program  
+
