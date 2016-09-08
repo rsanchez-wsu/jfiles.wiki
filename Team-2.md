@@ -18,6 +18,6 @@ Permissions
 Client/Server mode by passing command line flag  
 GUI color scheme  
 Unicode support  
-File size limitations  
-
+File size limitations (upload restrictions)  
+File type restrictions  
 
