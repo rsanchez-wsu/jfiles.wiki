@@ -15,5 +15,6 @@ Brett Worley     || bworley                || ChronoAnomaly
 
 #Random Features
 1. sha1 based file checksums?
+2. GUI for connecting to server
 
 `
