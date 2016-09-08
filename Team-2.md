@@ -11,7 +11,13 @@ Server side gui?
 How to send files across the network?  
 client authentication?  
 Connection - statefull vs stateless  
-Logging and breadcrumbs   
-error dumps  
-client and server mode on same program  
+Logging and breadcrumbs    
+Error logging  
+XML data structure  
+Permissions  
+Client/Server mode by passing command line flag  
+GUI color scheme  
+Unicode support  
+File size limitations  
+
 
