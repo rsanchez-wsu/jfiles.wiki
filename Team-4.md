@@ -10,6 +10,7 @@ Brett Worley     || bworley                || ChronoAnomaly
 # Network Features
 1. Peer-to-Peer identity management(PKI based)
 2. Broadcast based for ease of use
+3. Encrypting Files and traffic(TLS?)
+
 
 `
-
