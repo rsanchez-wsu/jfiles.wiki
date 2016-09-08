@@ -1,5 +1,5 @@
 Team 3's wiki.
 
-Zach Wells
-zw3lls17 (Github)
-zw3lls (slack)
+Zach Wells  
+zw3lls17 (Github)  
+zw3lls (slack)  
