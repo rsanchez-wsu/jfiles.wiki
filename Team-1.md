@@ -1,3 +1,25 @@
+Team Members 
+
+**John Joyce (Team Leader)**
+Email: joyce.26@wright.edu
+GitHub:
+Slack: joyceje
+
+**Michael Omlor**
+Email: omlor.6@wright.edu 
+GitHub: w030mao
+Slack: omlor.6
+
+**Sam Willoughby**
+Email: willoughby.14@wright.edu
+GitHub: Swilloughby-github
+Slack: samuelwilloughby
+
+**Josh Cunningham**
+Email: cunningham.124@wright.edu
+GitHub: cunningham124
+Slack: cunningham124
+
 ~~~~~BIG BUTTON TO DESTROY THE ENTIRE SYSTEM!!~~~~~~
 
 Networking
