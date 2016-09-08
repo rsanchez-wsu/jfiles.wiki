@@ -13,4 +13,7 @@ Brett Worley     || bworley                || ChronoAnomaly
 3. Encrypting Files and traffic(TLS?)
 4. How will we manage authentication
 
+#Random Features
+1. sha1 based file checksums?
+
 `
