@@ -50,7 +50,7 @@ Server
 * Should Indicate if file has an issue
 
 GUI Interface
-* Window Minipulation (and continue to be usable)
+* Window Manipulation (and continue to be usable)
 * Home Directory
 * Drag and drop files
 * Back button
