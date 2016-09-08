@@ -1,5 +1,5 @@
 * Christopher Adams - christofo  [The Genius]
-* Brian Denlinger - bdenlinger  [Harambe Wrangler]
+* Brian Denlinger - bdenlinger  [Harambe Wrangler a.k.a. Da Boss]
 * Alexander Magill - DarthPacer [Innocent Bystander]
 * Tyler Trippel - tytrip [The Intern]
 * Michael Morath -MichaelMorath [The Passenger]
