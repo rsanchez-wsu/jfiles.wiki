@@ -1,4 +1,4 @@
 * Christopher Adams - christofo
-* Brian Denlinger - bdenlinger [Haranbe Wrangler]
+* Brian Denlinger - bdenlinger  [Harambe Wrangler]
 * Alexander Magill - DarthPacer
 * Tyler Trippel - tytrip
