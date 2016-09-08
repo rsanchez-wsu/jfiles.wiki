@@ -20,4 +20,4 @@ GUI color scheme
 Unicode support  
 File size limitations (upload restrictions)  
 File type restrictions  
-
+Public files/file sharing  
