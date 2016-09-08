@@ -26,4 +26,7 @@ api - generated XML from server side and parsing XML from client side. What will
 gui - searching, file path displayed (c:\blah\blah or /home/blah/blah etc.), navigation menu  
 Caching - remembering past visited destinations, folder names / XML data, etc.  
 Authentification - Log in vs. checking ip
+User levels / (admin,user,guest)  
+File permissions  
+  Deleting: user sends request to admin to delete, admin approves/denies the delete.  
 
