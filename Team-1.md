@@ -1,9 +1,9 @@
 Team Members 
 
-**John Joyce (Team Leader)**
+**Jon Joyce (Team Leader)**
 
 _**Email:**_ joyce.26@wright.edu
-_**GitHub:**_
+_**GitHub:**_ joyceje
 _**Slack:**_ joyceje
 
 **Michael Omlor**
@@ -26,12 +26,23 @@ _**Slack:**_ cunningham124
 
 ~~~~~BIG BUTTON TO DESTROY THE ENTIRE SYSTEM!!~~~~~~
 
+
 Networking
 * Encrypting Files
 * TCP Connection
 * Indicating when sending take and finishing
+* statefull vs stateless
+
+Client
+* User Manual
+* Needs to Cache files
+* Makes a persistent Database
+* Packaged program to be usable
+
 
 Server
+* Login
+* Account privilege
 * Being able to Parse XML File
 * Gathering Local File System information
 * Store Files
@@ -39,9 +50,11 @@ Server
 * Should Indicate if file has an issue
 
 GUI Interface
+* Window Minipulation (and continue to be usable)
 * Home Directory
 * Drag and drop files
 * Back button
 * Navigation Bar
 * File Information
 * Icons
+* Search function
