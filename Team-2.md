@@ -2,7 +2,7 @@
 * Christopher Adams - christofo  [The Genius]
 * Brian Denlinger - bdenlinger  [Harambe Wrangler]
 * Alexander Magill - DarthPacer [Innocent Bystander]
-* Michael Morath -MichaelMorath [The Passenger]
+* Michael Morath -MichaelMorath [The new guy]
 * Tyler Trippel - tytrip [The Intern]
 
 Brainstorming Session:  
