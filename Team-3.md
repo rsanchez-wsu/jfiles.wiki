@@ -10,6 +10,8 @@ randymusser (Github/slack)
 Alex Despain  
 masters1222 (GitHub / slack)
 
+Nick Weaver  
+            (GitHub / slack)
 
 
 File Server Brain Shower  
