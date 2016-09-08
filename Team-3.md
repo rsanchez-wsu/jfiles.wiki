@@ -14,7 +14,7 @@ Nick Weaver
             (GitHub / slack)
 
 
-File Server Brain Shower  
+File Browser Brain Shower  
 ==================================  
 client  
 server  
