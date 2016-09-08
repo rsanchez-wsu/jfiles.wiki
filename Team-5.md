@@ -1,1 +1,1 @@
-Page for team 5.
+Java has a class built in called file that can be used to iterate through the files, each file could then have the information about each file to an xml file.
