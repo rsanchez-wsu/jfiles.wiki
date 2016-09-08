@@ -16,5 +16,11 @@ Brett Worley     || bworley                || ChronoAnomaly
 #Random Features
 1. sha1 based file checksums?
 2. GUI for connecting to server
-
-`
+3. TIL for traffic
+4. Hidden Files
+5. idle logout
+6. copy/paste
+7. search
+8. tabs
+9. sidebar
+10. refresh 
