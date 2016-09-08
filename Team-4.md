@@ -24,3 +24,4 @@ Brett Worley     || bworley                || ChronoAnomaly
 8. tabs
 9. sidebar
 10. refresh 
+11. undo
