@@ -8,3 +8,4 @@ Brainstorming Session:
 Encryption?
 Server side gui?
 How to send files across the network?
+client authentication?
