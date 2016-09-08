@@ -28,5 +28,5 @@ Caching - remembering past visited destinations, folder names / XML data, etc.
 Authentification - Log in vs. checking ip
 User levels / (admin,user,guest)  
 File permissions  
-  Deleting: user sends request to admin to delete, admin approves/denies the delete.  
+  Deleting: 2 part delete, drag into "trash can" stays cached until manually deleted again/session closed. 
 
