@@ -3,3 +3,8 @@
 * Alexander Magill - DarthPacer [Innocent Bystander]
 * Tyler Trippel - tytrip [The Intern]
 * Michael Morath -MichaelMorath [The Passenger]
+
+Brainstorming Session:
+Encryption?
+Server side gui?
+How to send files across the network?
