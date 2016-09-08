@@ -9,5 +9,5 @@ Encryption?
 Server side gui?  
 How to send files across the network?  
 client authentication?  
-Connection - statefull vs stateless
-Logging and breadcrumbs
+Connection - statefull vs stateless  
+Logging and breadcrumbs 
