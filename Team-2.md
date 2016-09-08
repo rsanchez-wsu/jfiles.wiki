@@ -1,2 +1,2 @@
-* Christopher Adams - christofo (laziest team member)
+* Christopher Adams - christofo
 * Brian Denlinger - bdenlinger
