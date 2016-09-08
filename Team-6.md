@@ -27,4 +27,7 @@ Email: howard.250@wright.edu
 GitHub ID: w012bwh  
 Slack ID: w012bwh  
 
-Ideas: Step 1 establish communication between a client and a local server. 
+Ideas: Step 1 establish communication between a client and a local server.   
+Plain Text transition will be the easiest, but not realistic.  
+Adding, deleting, modification of files.  
+Ability to restore previous versions or deleted files.
