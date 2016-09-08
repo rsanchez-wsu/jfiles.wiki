@@ -16,8 +16,8 @@ Nick Weaver
 
 File Browser Brain Shower  
 ==================================  
-client  
-server  
+client - create / move / modify / pull  / push files from server  
+server - modify / delete options?  
 api - generated XML from server side and parsing XML from client side. What will this look like?  
 gui - searching, file path displayed (c:\blah\blah or /home/blah/blah etc.), navigation menu  
 Caching - remembering past visited destinations, folder names / XML data, etc.  
