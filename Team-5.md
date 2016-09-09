@@ -1,3 +1,5 @@
+#Idea Tree
+
 <p>We are currently focused on how we could split up our teams so that we could focus on more specific ideas. Here are the broad team ideas we have developed:</p>
 
 <ul>
@@ -112,11 +114,19 @@
 </ul>
 
 <p>It is important to note that these ideas are currently focused on networking, since that is the subject we are tackling first. We also incorporated other teams ideas into this to make this as comprehensive as possible.</p>
+
 ***
+
+#File API Specific
+
 <p>From here, we focused on the File API idea, which is the subject our team wants to tackle.</p>
 
 <p>Java has a class built in called <a href="http://docs.oracle.com/javase/7/docs/api/java/io/File.html">File</a> that can be used to iterate through the files, each file could then have the information about each file to an XML file.<--!Either change "have" to "add" or "to an XML file" to "on an XML file"></p>
 
 <p>We have many options for how we organize data on files, and the team that receives this subject must determine which path they think is best.</p>
+
 ***
+
+#End Notes
+
 <p><i>Please note:</i> This wiki does not overlook options that would otherwise be impractical. It's main purpose currently is to come up with and organize as many options as possible and contemplate what implications those options may have.</p>
