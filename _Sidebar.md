@@ -4,6 +4,7 @@
   1. Expanding on Ideas
     1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
     1. [REST API] (https://github.com/rsanchez-wsu/jfiles/wiki/REST-API)
+    1. [Error Logging] (https://github.com/rsanchez-wsu/jfiles/wiki/c.-Error-Logging)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
 1. [Team 5](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5)
