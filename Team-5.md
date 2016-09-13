@@ -63,6 +63,7 @@
     <ul>
      <li><i>Function:</i> Lists tags that the user can assign to files.
      <li>Will tags be pre-determined or customizable?
+     <li>Maybe a file can be used to store tag names. This creates a balance between  
     </ul>
    </ul>
    <li><i>File Reader/Explorer API</i>
@@ -96,6 +97,7 @@
    <li><i>Database API</i>
    <ul>
     <li>Will hold file objects and provide functionality for handling groups of files, such as folders.
+    <li>May hold computer objects that store information on computers that can then be used by the <i>Server API</i> and <i>Client API</i> teams.
    </ul>
   </ul>
  </ul>
