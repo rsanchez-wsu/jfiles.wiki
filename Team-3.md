@@ -13,8 +13,8 @@ masters1222 (GitHub / slack)
 Nick Weaver  
             (GitHub / slack)
 
-Erik Matthews
-matthews92 (GitHub)
+Erik Matthews  
+matthews92 (GitHub)  
 erik (slack)
 
 
@@ -28,5 +28,7 @@ Caching - remembering past visited destinations, folder names / XML data, etc.
 Authentification - Log in vs. checking ip
 User levels / (admin,user,guest)  
 File permissions  
-  Deleting: 2 part delete, drag into "trash can" stays cached until manually deleted again/session closed. 
+  Deleting: 2 part delete, drag into "trash can" stays cached until manually deleted again/session closed.  
+Encryption - later on  
+Compression of files.  
 
