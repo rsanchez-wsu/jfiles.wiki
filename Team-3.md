@@ -45,7 +45,7 @@ Expanding On
   - Navigation
   - Icons: types of file
   - Views of file system
-  - Undo
+  - Undo/Redo
 
 #Authentication
   - Personalized Files vs. Group File System
