@@ -12,8 +12,8 @@ Dominic Maddalena || maddalena.2@wright.edu || dmaddalena
 1. Peer-to-Peer identity management(PKI based)
 2. Broadcast based for ease of use?
 3. Encrypting Files and traffic(TLS?)
-   -Built into java
-   -Secure Sockets
+* Built into java
+* Secure Sockets
 4. How will we manage authentication
 
 #Random Features
