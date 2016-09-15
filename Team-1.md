@@ -71,4 +71,16 @@ Transmission
 * Receive an improper file. 
 * Receive and have cancel transmission. 
 
-Error Logging
+Documentation
+* Create a template so documentation has a consistent format
+* Broad overview summary of what the program does
+* Parameters and return values for methods
+* Make documentation clear and concise with proper grammar
+* Create categories for the documentation
+* Create references in documentation to other documents (links)
+* Class documents with references to method documentation
+* Pictures/Screenshots?
+* Make sure documentation describes HOW as well as WHY
+* diagramming for overall project (UML)
+* Signatures and an Audit Log for when it was last modified
+* Documenting common errors
