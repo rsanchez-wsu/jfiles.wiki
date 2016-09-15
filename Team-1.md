@@ -6,19 +6,19 @@ _**Email:**_ joyce.26@wright.edu
 _**GitHub:**_ joyceje
 _**Slack:**_ joyceje
 
-**Michael Omlor**
+**Michael Omlor (The Scribe)**
 
 _**Email:**_ omlor.6@wright.edu 
 _**GitHub:**_ w030mao
 _**Slack:**_ omlor.6
 
-**Sam Willoughby**
+**Sam Willoughby (The Freaking New Guy)**
 
 _**Email:**_ willoughby.14@wright.edu
 _**GitHub:**_ Swilloughby-github
 _**Slack:**_ samuelwilloughby
 
-**Josh Cunningham**
+**Josh Cunningham (Bus Fodder)**
 
 _**Email:**_ cunningham.124@wright.edu
 _**GitHub:**_ cunningham124
