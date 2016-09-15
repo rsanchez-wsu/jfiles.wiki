@@ -62,7 +62,9 @@ Expanding On
   - Undo feature
   - Files locally cached to avoid calling server every time. (All the files vs. what has been viewed) NOT the contents.
   - What user has been on which files  
-  - Last user to edit a file  
+  - Last user to edit a file 
+  - Last time the user was on
+  - How long the user has been on 
   
   - XML  
   - Database
