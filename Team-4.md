@@ -24,7 +24,11 @@ Secure Sockets
 4. Hidden Files
 5. idle logout
 6. copy/paste
-7. search
+7. search  
+Search history  
+Path history
+Frequent locations
+
 8. tabs
 9. sidebar
 10. refresh 
