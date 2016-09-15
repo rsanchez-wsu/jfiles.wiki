@@ -5,3 +5,4 @@ I was thinking that we (or atleast someone involved with the project) should wri
  - Example includes firing an event labeled "WARN" when a user incorrectly enters a passcode
  - Can control when logging is on or off
  - Example includes only turning on logging when an issue arises
+ - log even when successful. 
