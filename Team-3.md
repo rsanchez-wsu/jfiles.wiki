@@ -57,13 +57,12 @@ Expanding On
   - Admins vs. Users (Allowing permissions)
 
 #Caching  
-
   - Storing previous location in file system
   - Deleted files
   - Undo feature
   - Files locally cached to avoid calling server every time. (All the files vs. what has been viewed) NOT the contents.
   - What user has been on which files  
-  - Last to edit a file  
-
+  - Last user to edit a file  
+  
   - XML  
   - Database
