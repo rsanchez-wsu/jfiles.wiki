@@ -26,7 +26,7 @@ Secure Sockets
 6. copy/paste
 7. search  
 Search history  
-Path history
+Path history  
 Frequent locations
 
 8. tabs
