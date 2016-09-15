@@ -47,8 +47,8 @@ Expanding On
   - Views of file system
   - Undo/Redo
 
-#Authentication
-  - Personalized Files vs. Group File System
+#Authentication  
+It is a Group File System: meaning users will be able to see the same files that others can.  
   - Log in with Username and Password vs. Remembering by IP
   - If by Username: Security for wrong passwords. (Captcha/Timer)
   - Check if the user has logged in from a different IP than last session.
