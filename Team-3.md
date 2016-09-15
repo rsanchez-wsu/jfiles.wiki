@@ -37,5 +37,5 @@ Expanding On
 Gui  
 Authentification  
 Caching  
-  -XML  
+  - XML  
   - Database
