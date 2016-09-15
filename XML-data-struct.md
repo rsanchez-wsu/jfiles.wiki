@@ -22,3 +22,6 @@ What kind of metadata should be included?
 * Last Modified
 * Blocks?
 * Permissions (Linux or Windows permissions???)
+* Owner name
+* Owner groups
+* Number of links
