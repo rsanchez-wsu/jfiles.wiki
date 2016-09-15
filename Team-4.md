@@ -4,7 +4,8 @@
 Clayton Horstman || horstman.22@wright.edu || viro101  (Team Leader)   
 Kyle Ryan        || ryan.100@wright.edu    || kryan100   
 Jalen Shell      || shell.21@wright.edu    || thugmunch   
-Brett Worley     || bworley                || ChronoAnomaly        
+Brett Worley     || bworley                || ChronoAnomaly  
+Dominic Maddalena|| maddalena.2@wright.edu || dmaddalena      
 
 
 # Network Features
