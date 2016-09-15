@@ -36,4 +36,6 @@ Compression of files.
 Expanding On  
 Gui  
 Authentification  
-Caching
+Caching  
+  -XML  
+  - Database
