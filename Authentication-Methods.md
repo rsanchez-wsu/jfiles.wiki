@@ -18,3 +18,6 @@ Password Requirements:
 - Must have at least one number
 - Must have at lest one special character(!, #,$,etc..)
 - Password must be at least 8 characters long
+
+## Server decryption
+ - username and password is hashed, sent, and de-hashed 
