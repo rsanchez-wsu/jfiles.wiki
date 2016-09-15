@@ -34,7 +34,7 @@ Compression of files.
   
   
 Expanding On
-Gui  
+#Gui  
   - Create/Open/Delete Files
   - Renaming files/Changing file extensions
   - Make Directories
@@ -47,21 +47,23 @@ Gui
   - Views of file system
   - Undo
 
-Authentication
+#Authentication
   - Personalized Files vs. Group File System
   - Log in with Username and Password vs. Remembering by IP
   - If by Username: Security for wrong passwords. (Captcha/Timer)
+  - Check if the user has logged in from a different IP than last session.
   - Permissions (R/W/X)
   - Session Expiring
+  - Admins vs. Users (Allowing permissions)
 
-Caching  
+#Caching  
 
   - Storing previous location in file system
   - Deleted files
   - Undo feature
   - Files locally cached to avoid calling server every time. (All the files vs. what has been viewed) NOT the contents.
-  - What user has been on which files
-  - Last to edit a file
+  - What user has been on which files  
+  - Last to edit a file  
 
   - XML  
   - Database
