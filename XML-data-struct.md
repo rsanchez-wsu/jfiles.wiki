@@ -15,11 +15,11 @@ Also, a read request could be made on an individual file, folder, or link.  This
 Another type was mentioned, special.  Not sure how these should be treated.  We may just want to ignore them.
 
 ## Metadata
-What kind of metadata should be included?
+What kind of metadata should be included?  This depends on what kind of system (Linux vs. Windows) the host is.
 * Size (type=bits,bytes...)
 * Type (mime-type, ???)
-* Created
-* Last Modified
+* Created datetime
+* Last Modified datetime
 * Blocks?
 * Permissions (type=Linux,Windows)
 * Owner name
