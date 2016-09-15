@@ -42,7 +42,7 @@
 1. The Server creates and maintains a log of user logins and logouts. Also a log of what files users modified.
 
 Audit Logging
-	Creation and development of a Log:
-		*Option 1: A log class that records username & time stamp stored separate from user accounts. This Option is preferred for security (i.e. user couldn’t manipulate log); but it requires a lot more server resources.  
-		*Option 2: logging being part of the user class and stored in the user’s system. Similar to a cookie. (less secure, but less server resources)
+Creation and development of a Log:
+*Option 1: A log class that records username & time stamp stored separate from user accounts. This Option is preferred for security (i.e. user couldn’t manipulate log); but it requires a lot more server resources.
+*Option 2: logging being part of the user class and stored in the user’s system. Similar to a cookie. (less secure, but less server resources)
    
