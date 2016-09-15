@@ -7,12 +7,14 @@ Jalen Shell      || shell.21@wright.edu    || thugmunch
 Brett Worley     || bworley                || ChronoAnomaly  
 Dominic Maddalena || maddalena.2@wright.edu || dmaddalena   
 
-Multiple Filesystem Browsing
-Possible multiple threads
-Safety checks necessary?
-One tab at a time or multiple side-by-side tabs? Is there merit to this?
+# Expanded idea brainstorming
 
-History
+## Multiple Filesystem Browsing  
+Possible multiple threads  
+Safety checks necessary?  
+One tab at a time or multiple side-by-side tabs? Is there merit to this?  
+
+## History
 Logging file access history.
 Logging search history.
 Logging commands.
@@ -21,7 +23,7 @@ Recently/frequently visited.
 Change save location for log files?
 Log unauthorized access attempts.
 
-File Search/Browsing
+## File Search/Browsing
 XML Metadata/tags
 Pattern searching (regex)
 Name searching
