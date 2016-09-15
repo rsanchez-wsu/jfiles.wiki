@@ -27,7 +27,8 @@ Secure Sockets
 7. search  
 Search history  
 Path history  
-Frequent locations
+Frequent locations  
+* Top 5 most frequently visited locations kept in Search History
 
 8. tabs
 9. sidebar
