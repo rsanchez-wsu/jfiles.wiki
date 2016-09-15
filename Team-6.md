@@ -41,3 +41,27 @@
     * Different icons for different file types.  
 1. The Server creates and maintains a log of user logins and logouts. Also a log of what files users modified.
    
+
+***
+## Additional Ideas
+ 
+### GUI Mockup ideas  
+Items we need to include in our wire frame:  
+    * A refresh button (to see changes possibly made by other users)  
+    * Dropdown menuse to save UI space.  
+    * A back and forward button for ease of navigation.  
+    * Different icons for directories and files for quick comprehension.  
+    * Windowed GUI that allow for resizing. Use scroll bars to maintain GUI integrity, so items are not shifted or repositioned inside the window causing confusion.  
+    * Area for text output to inform the user.  
+    * Connectivity indicator to warn user about client server interruption.   
+    * Displaying the file path in a designated location for ease of reference.   
+
+
+
+### User Privlages  
+Levels of permission.  
+    * Guest: Read only Access  
+    * Worker: Granted modify privileges. Can view or change files but not delete them. Should they be able to add files or is this a level higher privilege.  
+    * Manager: Granted Delete privileges, add and create files. 
+    * Admin: All access  
+Explore the idea of limiting a user’s access to designated file structures. An Accounting worker could modify payroll files, but not see server log files. A Helpdesk worker could modify server log files, but not modify payroll files.  
