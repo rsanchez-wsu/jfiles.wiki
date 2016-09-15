@@ -25,3 +25,7 @@ Brett Worley     || bworley                || ChronoAnomaly
 9. sidebar
 10. refresh 
 11. undo
+12. Resize
+13. Zoom
+14. Filetype dependent Icons
+15. Display file metadata
