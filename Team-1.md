@@ -27,20 +27,20 @@ _**Slack:**_ cunningham124
 ~~~~~BIG BUTTON TO DESTROY THE ENTIRE SYSTEM!!~~~~~~
 
 
-Networking
+**Networking**
 * Encrypting Files
 * TCP Connection
 * Indicating when sending take and finishing
 * statefull vs stateless
 
-Client
+**Client**
 * User Manual
 * Needs to Cache files
 * Makes a persistent Database
 * Packaged program to be usable
 
 
-Server
+**Server**
 * Login
 * Account privilege
 * Being able to Parse XML File
@@ -49,7 +49,7 @@ Server
 * Set File permissions
 * Should Indicate if file has an issue
 
-GUI Interface
+**GUI Interface**
 * Window Manipulation (and continue to be usable)
 * Home Directory
 * Drag and drop files
@@ -59,19 +59,7 @@ GUI Interface
 * Icons
 * Search function
 
-Testing
-GUI
-* GUI common interactions
-* GUI attempt to break it. 
-* Sending proper files. 
-Transmission
-* Send improper file.
-* Send file and cancel
-* Receive a proper file.
-* Receive an improper file. 
-* Receive and have cancel transmission. 
-
-Documentation
+**Documentation**
 * Create a template so documentation has a consistent format
 * Broad overview summary of what the program does
 * Parameters and return values for methods
@@ -84,3 +72,48 @@ Documentation
 * diagramming for overall project (UML)
 * Signatures and an Audit Log for when it was last modified
 * Documenting common errors
+
+**Error Handling**
+* Server - Error
+   * Connection Error -inform the user
+      * Auto reconnect
+      * Stop attempting to reconnect and prompt user
+   * Server Malfunction
+      * Not attempt to reconnect and inform the admin. 
+   * How a server handles a client error
+   * Saving state when an error handles
+   * Auto roll back?
+
+* Client - Error
+   * GUI - how this will interact with our system 
+   * How to handle all logging messages
+   * What info will be sent to the Server
+
+**Testing Plan**
+* Being able to simulate transfers
+* Simulate short and long term usage
+* Standardize each test
+* Limit testing
+* Every time a method gets added modify test plan. 
+* Each test plan should based on class. 
+
+
+**Things to test**
+*Transmission
+   * Send improper file.
+   * Send file and cancel
+   * Receive a proper file.
+   * Receive an improper file. 
+   * Receive and have cancel transmission. 
+* GUI
+   * GUI common interactions
+   * GUI attempt to break it. 
+   * Sending proper files. 
+* Logs
+* Server
+* Client
+
+* Last thing to attempt is to break the program
+
+
+
