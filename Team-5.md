@@ -127,6 +127,23 @@
 
 <p>We have many options for how we organize data on files, and the team that receives this subject must determine which path they think is best.</p>
 
+##Three Ideas
+
+<ol>
+<li>We will look into what base concept for the file we want to commit to (see that section).
+<li>Further develop a list of methods for our File object and what functionality we will want it to have.
+ <ul>
+  <li>openAsExe()
+  <li>delete()
+  <li>copy()
+  <li>paste()
+  <li>showProperties()
+  <li>createFile()
+ </ul>
+<li>Think about how we want to handle folders.
+</ol>
+
+
 ***
 
 #End Notes
