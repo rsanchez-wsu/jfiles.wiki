@@ -15,24 +15,24 @@ I was thinking that we (or atleast someone involved with the project) should wri
  - Example includes firing an event labeled "WARN" when a user incorrectly enters a passcode
  - Can control when logging is on or off
 
-  ## Categories:
-  ### FATAL: 
-    127.0.0.1 FATAL: "Server could not start"
-    127.0.0.1 FATAL: "Server unexpectedly shut down"
-  ### ERROR:
-    127.0.0.1 ERROR: "Client sent following string that could not be parsed: 'File01_$$^!.txt'
-    127.0.0.1 ERROR: "Server lost connection to client."
-    127.0.0.1 ERROR: "Cannot locate requested resource"
- ###  WARN:
-    127.0.0.1 WARN: "User incorrectly entered password"
-    127.0.0.1 WARN: "Slow access time to client"
-    127.0.0.1 WARN: "File system capacity reached"
-  ### INFO:
-    127.0.0.1 INFO: "Server started"
-  ### DEBUG: 
-    127.0.0.1 DEBUG: "Server started on port 8080"
-    127.0.0.1 DEBUG: "Server established connected to 192.168.1.4:8080"
-    127.0.0.1 DEBUG: "Server received data from client"
-    127.0.0.1 DEBUG: "Something went wrong. Lost connection to client."
-    127.0.0.1 DEBUG: "Session ended."
+  ## Categories:  
+  ### FATAL:  
+    127.0.0.1 FATAL: "Server could not start"  
+    127.0.0.1 FATAL: "Server unexpectedly shut down"  
+  ### ERROR:  
+    127.0.0.1 ERROR: "Client sent following string that could not be parsed: 'File01_$$^!.txt'  
+    127.0.0.1 ERROR: "Server lost connection to client."  
+    127.0.0.1 ERROR: "Cannot locate requested resource"  
+ ###  WARN:  
+    127.0.0.1 WARN: "User incorrectly entered password"  
+    127.0.0.1 WARN: "Slow access time to client"  
+    127.0.0.1 WARN: "File system capacity reached"  
+  ### INFO:  
+    127.0.0.1 INFO: "Server started"  
+  ### DEBUG:  
+    127.0.0.1 DEBUG: "Server started on port 8080"  
+    127.0.0.1 DEBUG: "Server established connected to 192.168.1.4:8080"  
+    127.0.0.1 DEBUG: "Server received data from client"  
+    127.0.0.1 DEBUG: "Something went wrong. Lost connection to client."  
+    127.0.0.1 DEBUG: "Session ended."  
   ### TRACE:
