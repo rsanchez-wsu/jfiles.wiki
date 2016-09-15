@@ -33,9 +33,10 @@ Encryption - later on
 Compression of files.  
   
   
-Expanding On  
+Expanding On
 Gui  
-  - Create/Delete Files
+  - Create/Open/Delete Files
+  - Renaming files/Changing file extensions
   - Make Directories
   - Search for files
   - Copy/Paste/Cut
@@ -44,10 +45,23 @@ Gui
   - Navigation
   - Icons: types of file
   - Views of file system
+  - Undo
 
 Authentication
+  - Personalized Files vs. Group File System
+  - Log in with Username and Password vs. Remembering by IP
+  - If by Username: Security for wrong passwords. (Captcha/Timer)
+  - Permissions (R/W/X)
+  - Session Expiring
 
-  
 Caching  
+
+  - Storing previous location in file system
+  - Deleted files
+  - Undo feature
+  - Files locally cached to avoid calling server every time. (All the files vs. what has been viewed) NOT the contents.
+  - What user has been on which files
+  - Last to edit a file
+
   - XML  
   - Database
