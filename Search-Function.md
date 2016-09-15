@@ -1,4 +1,3 @@
-Browser will implement a search function  
   
 ## Search History  
 1. Log Search History  
