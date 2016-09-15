@@ -7,6 +7,7 @@
     1. [Error Logging] (https://github.com/rsanchez-wsu/jfiles/wiki/c.-Error-Logging)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
+  1. [Search Function](https://github.com/rsanchez-wsu/jfiles/wiki/Search-Function)
 1. [Team 5](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
 1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
