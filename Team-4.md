@@ -29,7 +29,9 @@ Search history
 Path history  
 Frequent locations  
 Top 5 most frequently visited locations kept in Search History
-8. tabs
+8. Multiple tabs
+* Allow browsing of separate file systems through multiple tabs
+* Separate threads for each tab
 9. sidebar
 10. refresh 
 11. undo
