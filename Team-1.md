@@ -71,4 +71,4 @@ Transmission
 * Receive an improper file. 
 * Receive and have cancel transmission. 
 
-
+Error Logging
