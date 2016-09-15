@@ -16,12 +16,12 @@ Another type was mentioned, special.  Not sure how these should be treated.  We 
 
 ## Metadata
 What kind of metadata should be included?
-* Size
-* Type
+* Size (type=bits,bytes...)
+* Type (mime-type, ???)
 * Created
 * Last Modified
 * Blocks?
-* Permissions (Linux or Windows permissions???)
+* Permissions (type=Linux,Windows)
 * Owner name
 * Owner groups
 * Number of links
