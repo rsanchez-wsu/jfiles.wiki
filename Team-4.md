@@ -28,8 +28,7 @@ Secure Sockets
 Search history  
 Path history  
 Frequent locations  
-* Top 5 most frequently visited locations kept in Search History
-
+Top 5 most frequently visited locations kept in Search History
 8. tabs
 9. sidebar
 10. refresh 
