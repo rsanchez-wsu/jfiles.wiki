@@ -31,4 +31,9 @@ File permissions
   Deleting: 2 part delete, drag into "trash can" stays cached until manually deleted again/session closed.  
 Encryption - later on  
 Compression of files.  
-
+  
+  
+Expanding On  
+Gui  
+Authentification  
+Caching
