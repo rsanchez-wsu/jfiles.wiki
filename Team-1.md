@@ -58,3 +58,17 @@ GUI Interface
 * File Information
 * Icons
 * Search function
+
+Testing
+GUI
+* GUI common interactions
+* GUI attempt to break it. 
+* Sending proper files. 
+Transmission
+* Send improper file.
+* Send file and cancel
+* Receive a proper file.
+* Receive an improper file. 
+* Receive and have cancel transmission. 
+
+
