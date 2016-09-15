@@ -1,0 +1,1 @@
+Browser will implement a search function
