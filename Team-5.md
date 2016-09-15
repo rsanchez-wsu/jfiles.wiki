@@ -130,7 +130,10 @@
 ##Three Ideas
 
 <ol>
-<li>We will look into what base concept for the file we want to commit to (see that section).
+<li>We will look into what base concept for the file we want to commit to (Java's File).
+ <ul>
+  <li>We now know-
+ </ul>
 <li>Further develop a list of methods for our File object and what functionality we will want it to have.
  <ul>
   <li>openAsExe()
@@ -141,6 +144,7 @@
   <li>createFile()
  </ul>
 <li>Think about how we want to handle folders.
+
 </ol>
 
 
