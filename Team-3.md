@@ -35,7 +35,19 @@ Compression of files.
   
 Expanding On  
 Gui  
-Authentification  
+  - Create/Delete Files
+  - Make Directories
+  - Search for files
+  - Copy/Paste/Cut
+  - Forward/Back Button 
+  - Multiple tabs of File explorers
+  - Navigation
+  - Icons: types of file
+  - Views of file system
+
+Authentication
+
+  
 Caching  
   - XML  
   - Database
