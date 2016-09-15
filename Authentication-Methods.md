@@ -8,3 +8,10 @@ Key generation doesn't matter at this point and would probably be too complicate
 
 ## User ID and password
 The most common method that seems the most intuitive.  Doing it right is difficult, but getting it working is easy.  This would also allow us to use stateless or stateful connection types.  This complicates the server side programming as we would then need to manage session states.
+
+Password Requirements:
+Must change password every 60 days
+Must have at least one alphabetic character
+Must have at least one number
+Must have at lest one special character(!, #,$,etc..)
+Password must be at least 8 characters long
