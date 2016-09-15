@@ -40,8 +40,4 @@
     * Drag and drop files that snap to a grid to sort files are always pleasing to use.  
     * Different icons for different file types.  
 1. The Server creates and maintains a log of user logins and logouts. Also a log of what files users modified.
-
-Audit Logging
-Creation and development of a Log:
-
    
