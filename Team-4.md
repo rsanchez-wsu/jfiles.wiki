@@ -15,20 +15,20 @@ Safety checks necessary?
 One tab at a time or multiple side-by-side tabs? Is there merit to this?  
 
 ## History
-Logging file access history.
-Logging search history.
-Logging commands.
-Small session logs, append to larger cumulative log.
-Recently/frequently visited.
-Change save location for log files?
-Log unauthorized access attempts.
+Logging file access history.  
+Logging search history.  
+Logging commands.  
+Small session logs, append to larger cumulative log.  
+Recently/frequently visited.  
+Change save location for log files?  
+Log unauthorized access attempts.  
 
 ## File Search/Browsing
-XML Metadata/tags
-Pattern searching (regex)
-Name searching
-Date searching
-Sorting display   
+XML Metadata/tags  
+Pattern searching (regex)  
+Name searching  
+Date searching  
+Sorting display     
 
 
 # Network Features
