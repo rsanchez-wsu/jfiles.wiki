@@ -3,11 +3,23 @@ My question is, do we want to send an entire recursively generated directory str
     <dir name="Folder">
         metadata...
     </dir>
-    <file name="File">
-        metadata...
+    <file name="compressed_folder.zip">
+        <size unit="bytes">40476900</size>
+        <blocks>9883</blocks>
+        <type mime-type="application/zip">zip<type>
+        <create>2016-09-16T05:35:11</create>
+        <modified>2016-09-16T05:35T11</modified>
+        <owner>user</owner>
+        <owner_group>administrator</owner_group>
+        <permissions type="Unix">777</permissions>
     </file>
     <link name="link">
-        metadata...
+        <create>2016-04-26T06:54:12</create>
+        <modified>2016-04-26T06:54:12</modified>
+        <owner>user</owner>
+        <owner_group>administrator</owner_group>
+        <permissions type="Unix">777</permissions>
+        <target>/foo/bar/target.txt</target>
     </link>
 
 Also, a read request could be made on an individual file, folder, or link.  This should result in the same XML structure being sent, but only containing a single item.
@@ -25,3 +37,4 @@ What kind of metadata should be included?  This depends on what kind of system (
 * Owner name
 * Owner groups
 * Number of links
+* Attributes (read-only, archieve, hidden, etc.)
