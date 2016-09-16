@@ -33,9 +33,7 @@
    <li>`FileUtility` class idea
    <ul>
     <li>Can be used to supplement the functionality of file objects by adding static methods outside of the file class.
-    <ul>
      <li>Can be used to create references to static things such as a users home directory. The variable can be loaded in during startup from config. May not be needed if we can look up system information for this, but may still be desired to create quick links to important pieces of system information.
-    </ul>
    </ul>
    <li>How to save objects if necessary
    <ul>
@@ -65,6 +63,7 @@
      <li>Will tags be pre-determined or customizable?
      <li>Maybe a file can be used to store tag names. This creates a balance between  
     </ul>
+   </ul>
    </ul>
    <li><i>File Reader/Explorer API</i>
    <ul>
