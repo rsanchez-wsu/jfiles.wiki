@@ -38,6 +38,7 @@ _**Slack:**_ cunningham124
 * Needs to Cache files
 * Makes a persistent Database
 * Packaged program to be usable
+* Create a help command to list possible commands to issue to the server
 
 
 **Server**
