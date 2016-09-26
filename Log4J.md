@@ -1,4 +1,4 @@
-<h2>Log Levels</h2>
+## Log Levels
 - We can create custom log levels, however the ones we need are built in
 
 ## Built In Log Levels
@@ -11,3 +11,9 @@
 | Info           | 400                      |
 | Debug          | 500                      |
 | Trace          | 600                      |
+
+## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
+- Writing a config file, through XML
+-
+-
+-
