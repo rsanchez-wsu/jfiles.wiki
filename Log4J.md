@@ -12,8 +12,5 @@
 | Debug          | 500                      |
 | Trace          | 600                      |
 
-## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)</h2>
-- Writing a config file, through XML
--
--
--
+## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
+- Writing a XML config file
