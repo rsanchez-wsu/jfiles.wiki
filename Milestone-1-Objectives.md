@@ -1,13 +1,14 @@
 # Milestone 1 Objectives:
+Issues #11 - #15
 
 ## Table of Contents:
 <ol>
 <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#overview">Overview</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i1-starting-the-file-api">T5-M1-I1: Starting the File API</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i2-creating-the-jfilemanager-class">T5-M1-I2: Creating the JFileManager Class</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i3-team-coordination">T5-M1-I3: Team Coordination</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i4-continue-research-into-exsisting-classesinterfaces">T5-M1-I4: Continue Research into Exsisting Classes/Interfaces</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i5-continuing-development">T5-M1-I5: Continuing Development</a>
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i1-starting-the-file-api">T5-M1-I1: Starting the File API</a>....................................................................................(#11)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i2-creating-the-jfilemanager-class">T5-M1-I2: Creating the JFileManager Class</a>...........................................................(#12)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i3-team-coordination">T5-M1-I3: Team Coordination</a>.....................................................................................(#13)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i4-continue-research-into-exsisting-classesinterfaces">T5-M1-I4: Continue Research into Exsisting Classes/Interfaces</a>.....................(#14)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i5-continuing-development">T5-M1-I5: Continuing Development</a>.........................................................................(#15)
 </ol>
 
 ##Overview
@@ -20,9 +21,9 @@
  <li>Team 5 shall coordinate with other teams and note which methods in the JFile class require coordination with which team(s).
  <li>Team 5 shall finish researching the functionality of the File built-in class and the Runnable built-in interface to see if and how they will be useful.
  <li>If all of the above objectives have been completed, team 5 shall begin work on the copy, cut, paste, and rename methods.
-</ol>
+</ol>``
 
-## T5-M1-I1: Starting the File API
+## T5-M1-I1: Starting the File API (#11)
 
 > <p>1) Team 5 shall create the skeleton structure of the File API's JFile class and provide documentation for the basics of that class.</p>
 
@@ -53,7 +54,7 @@
  <li>getType()
 </ul>
 
-## T5-M1-I2: Creating the JFileManager Class
+## T5-M1-I2: Creating the JFileManager Class (#12)
 
 > <p>2) Team 5 shall create the skeleton structure for JFileManager, which will manage JFile objects.</p>
 
@@ -91,7 +92,7 @@
 
 <p>Setting up appropriate return types will be the duty of the individual who is making the methods. Team 5 should discuss how these methods will be implemented before starting actual work on the methods. This is also the duty of the member who is working on the methods.</p>
 
-## T5-M1-I3: Team Coordination
+## T5-M1-I3: Team Coordination (#13)
 
 > <p>3) Team 5 shall coordinate with other teams and note which methods in the JFile class require coordination with which team(s).</p>
 
@@ -117,7 +118,7 @@
 
 <p>The nature of this issue is bound to change as the relationship between teams changes. For milestone one, <b>T5-M1: Starting the File API</b>, team 5 shall focus on preliminary communications and get a stronger feel which teams should be notified for what kinds of development.</p>
 
-## T5-M1-I4: Continue Research into Exsisting Classes/Interfaces
+## T5-M1-I4: Continue Research into Exsisting Classes/Interfaces (#14)
 
 > <p>4) Team 5 shall finish researching the functionality of the File built-in class and the Runnable built-in interface to see if and how they will be useful.</p>
 
@@ -142,7 +143,7 @@
 
 <p>This issue should take a high priority. Even though it requires no actual coding, the knowledge gained through this research is critical to the creating and implementation of the File API. Without this knowledge, team 5 cannot progress. Post any important or relevant information as comments in this issue.</p>
 
-## T5-M1-I5: Continuing Development
+## T5-M1-I5: Continuing Development (#15)
 
 > <p>5) If all of the above objectives have been completed, team 5 shall begin work on the copy, cut, paste, and rename methods.</p>
 
