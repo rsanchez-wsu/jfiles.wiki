@@ -3,12 +3,12 @@ Issues #11 - #15
 
 ## Table of Contents:
 <ol>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#overview">Overview</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i1-starting-the-file-api">T5-M1-I1: Starting the File API</a>....................................................................................(#11)
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i2-creating-the-jfilemanager-class">T5-M1-I2: Creating the JFileManager Class</a>...........................................................(#12)
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i3-team-coordination">T5-M1-I3: Team Coordination</a>.....................................................................................(#13)
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i4-continue-research-into-exsisting-classesinterfaces">T5-M1-I4: Continue Research into Exsisting Classes/Interfaces</a>.....................(#14)
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/_new#t5-m1-i5-continuing-development">T5-M1-I5: Continuing Development</a>.........................................................................(#15)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#overview">Overview</a>
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i1-starting-the-file-api">T5-M1-I1: Starting the File API</a>....................................................................................(#11)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i2-creating-the-jfilemanager-class">T5-M1-I2: Creating the JFileManager Class</a>...........................................................(#12)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i3-team-coordination">T5-M1-I3: Team Coordination</a>.....................................................................................(#13)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i4-continue-research-into-exsisting-classesinterfaces">T5-M1-I4: Continue Research into Exsisting Classes/Interfaces</a>.....................(#14)
+<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i5-continuing-development">T5-M1-I5: Continuing Development</a>.........................................................................(#15)
 </ol>
 
 ##Overview
