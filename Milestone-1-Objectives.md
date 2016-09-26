@@ -21,7 +21,7 @@ Issues #11 - #15
  <li>Team 5 shall coordinate with other teams and note which methods in the JFile class require coordination with which team(s).
  <li>Team 5 shall finish researching the functionality of the File built-in class and the Runnable built-in interface to see if and how they will be useful.
  <li>If all of the above objectives have been completed, team 5 shall begin work on the copy, cut, paste, and rename methods.
-</ol>``
+</ol>
 
 ## T5-M1-I1: Starting the File API (#11)
 
