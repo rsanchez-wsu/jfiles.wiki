@@ -13,4 +13,3 @@
 ## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
 - Writing a XML config file
 - Log4J manual has instruction on the syntax used in creating a config file.
-- <a href="http://www.programming-free.com/2012/07/implement-logging-with-log4j-in-java.html">configuring within Eclipse</a>
