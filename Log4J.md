@@ -1,5 +1,4 @@
 ## Log Levels
-- We can create custom log levels, however the ones we need are built in:
 | Standard Level | Integer Representation   |
 |----------------|--------------------------|
 | Off            | 0                        |
@@ -9,6 +8,8 @@
 | Info           | 400                      |
 | Debug          | 500                      |
 | Trace          | 600                      |
+##
+- We can create custom log levels, however, it is not necessary since all levels we need are represented.
 
 ## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
 - Writing a XML config file
