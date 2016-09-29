@@ -4,7 +4,7 @@ Zach Wells
 zw3lls17 (Github)  
 zw3lls (slack)  
 
-Randy Musser [lead]  
+Randy Musser 
 randymusser (Github/slack)
 
 Alex Despain  
