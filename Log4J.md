@@ -11,10 +11,6 @@
 ##
 - We can create custom log levels, however, it is not necessary since all levels we need are represented.
 
-## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
-- Writing a XML config file
-- Log4J manual has instruction on the syntax used in creating a config file.
-
 ## How To Log
 To output a log, you need to create a Logger object and call the 'log' method on it. 
 <b>EXAMPLE: </b> 
@@ -24,3 +20,7 @@ The approach is the same for all built in logging levels.
 
 For custom levels, we must log like the following:
 logger.log(TESTING, "a test message");
+
+## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
+- Writing a XML config file
+- Log4J manual has instruction on the syntax used in creating a config file.
