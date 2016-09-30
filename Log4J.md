@@ -50,6 +50,7 @@ To output a log, you need to create a Logger object and call the 'log' method on
 ## 
 - info("User logged in succesfully");
 - error("Server disconnected");
+
 The approach is the same for all built in logging levels.
 
 For custom levels, we must log like the following:
