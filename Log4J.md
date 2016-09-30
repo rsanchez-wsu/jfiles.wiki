@@ -21,6 +21,21 @@ The approach is the same for all built in logging levels.
 For custom levels, we must log like the following:
 logger.log(TESTING, "a test message");
 
+## Sample Hello World Program
+    import org.apache.logging.log4j.core.Logger;
+    import org.apache.logging.log4j.core.LogManager;
+    
+    public class HelloWord {
+        final static Logger logger = LogManager.getLogger(HelloWorld.class);
+        logger.info("Hello World!);
+        try{
+            //Some code that throw exceptions
+        }
+        catch(Exception e){
+            logger.error("Some error occured", e);
+        }
+    }
+
 ## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
 - Writing a XML config file
 - Log4J manual has instruction on the syntax used in creating a config file.
