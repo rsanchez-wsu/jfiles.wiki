@@ -5,7 +5,6 @@
     1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
     1. [REST API] (https://github.com/rsanchez-wsu/jfiles/wiki/REST-API)
     1. [Error Logging] (https://github.com/rsanchez-wsu/jfiles/wiki/Error-Logging)
-      1. [Log4J Hello World Example](https://github.com/rsanchez-wsu/jfiles/wiki/Log4J-Hello-World)
     1. [XML Data Struct](https://github.com/rsanchez-wsu/jfiles/wiki/XML-data-struct)
   1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
