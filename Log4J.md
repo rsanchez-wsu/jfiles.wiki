@@ -1,3 +1,8 @@
+- Can create "Key Events" to be fired with custom levels  
+- Example includes firing an event labeled "WARN" when a user incorrectly enters a passcode
+- Can control when logging is on or off  
+- Each connection should be assigned a PID by the server. These PIDs should then be included in each error message that is generated for that session. This allows us to track issues when there are multiple sessions logging at once.
+
 ## Log Levels
 | Standard Level | Integer Representation   |
 |----------------|--------------------------|
