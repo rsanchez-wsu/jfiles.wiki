@@ -12,26 +12,26 @@
 - We can create custom log levels, however, it is not necessary since all levels we need are represented.
   
 ## Categories:  
-  ### FATAL:  
+  ## FATAL:  
     127.0.0.1 FATAL: "Server could not start"  
     127.0.0.1 FATAL: "Server unexpectedly shut down"  
-  ### ERROR:  
+  ## ERROR:  
     127.0.0.1 ERROR: "Client sent following string that could not be parsed: 'File01_$$^!.txt'  
     127.0.0.1 ERROR: "Server lost connection to client."  
     127.0.0.1 ERROR: "Cannot locate requested resource"  
- ###  WARN:  
+ ##  WARN:  
     127.0.0.1 WARN: "User incorrectly entered password"  
     127.0.0.1 WARN: "Slow access time to client"  
     127.0.0.1 WARN: "File system capacity reached"  
-  ### INFO:  
+  ## INFO:  
     127.0.0.1 INFO: "Server started"  
-  ### DEBUG:  
+  ## DEBUG:  
     127.0.0.1 DEBUG: "Server started on port 8080"  
     127.0.0.1 DEBUG: "Server established connected to 192.168.1.4:8080"  
     127.0.0.1 DEBUG: "Server received data from client"  
     127.0.0.1 DEBUG: "Something went wrong. Lost connection to client."  
     127.0.0.1 DEBUG: "Session ended."  
-  ### TRACE:
+  ## TRACE:
 
 ## How To Log
 To output a log, you need to create a Logger object and call the 'log' method on it. 
