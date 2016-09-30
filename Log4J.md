@@ -45,6 +45,7 @@
 
 ## How To Log
 To output a log, you need to create a Logger object and call the 'log' method on it. 
+
 ## EXAMPLE: 
 -info("User logged in succesfully");
 -error("Server disconnected");
