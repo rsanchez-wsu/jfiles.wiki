@@ -10,7 +10,8 @@
 | TRACE          | 600                      |
 ##
 - We can create custom log levels, however, it is not necessary since all levels we need are represented.
-  ## Categories:  
+  
+## Categories:  
   ### FATAL:  
     127.0.0.1 FATAL: "Server could not start"  
     127.0.0.1 FATAL: "Server unexpectedly shut down"  
