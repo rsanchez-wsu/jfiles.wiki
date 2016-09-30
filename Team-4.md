@@ -62,3 +62,5 @@ Top 5 most frequently visited locations kept in Search History
 13. Zoom
 14. Filetype dependent Icons
 15. Display file metadata
+16. Auto-completion for command input
+17. Copy/Paste/Delete multiple files/directories at a time
