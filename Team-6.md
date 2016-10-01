@@ -72,3 +72,8 @@ Creation and development of a Log:
 This Option is preferred for security (i.e. user couldn’t manipulate log); but it requires more server resources.    
 *Option 2: logging being stored in the user’s system.Similar to a cookie. (less secure, but less server resources)  
 
+### Client Side GUI Features
+- allow user to change what file details are initially displayed (file name, date modified, file size, etc.)
+- allow user to change display (small or large icon size)
+- menu bar at the top or left side of the GUI that will contain delete, edit, and other commands
+- re-sizable window that can make file transfer easier 
