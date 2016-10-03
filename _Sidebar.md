@@ -12,6 +12,7 @@
 1. [Team 5](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5)
   1. Milestone Objectives
     1. [Milestone 1](https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives)
+    1. [Milestone 2](https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
 1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
 1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
