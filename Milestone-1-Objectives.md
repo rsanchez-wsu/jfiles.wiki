@@ -4,7 +4,7 @@ Issues #11 - #15
 ## Table of Contents:
 <ol>
 <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#overview">Overview</a>
-<li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i1-starting-the-file-api-11">T5-M1-I1: Starting the File API</a>....................................................................................(#11)
+<li><a href="">T5-M1-I1: Creating the JFile Class</a>....................................................................................(#11)
 <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i2-creating-the-jfilemanager-class-12">T5-M1-I2: Creating the JFileManager Class</a>...........................................................(#12)
 <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i3-team-coordination-13">T5-M1-I3: Team Coordination</a>.....................................................................................(#13)
 <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives#t5-m1-i4-continue-research-into-exsisting-classesinterfaces-14">T5-M1-I4: Continue Research into Exsisting Classes/Interfaces</a>.....................(#14)
@@ -23,7 +23,7 @@ Issues #11 - #15
  <li>If all of the above objectives have been completed, team 5 shall begin work on the copy, cut, paste, and rename methods.
 </ol>
 
-## T5-M1-I1: Starting the File API (#11)
+## T5-M1-I1: Creating the JFile Class (#11)
 
 > <p>1) Team 5 shall create the skeleton structure of the File API's JFile class and provide documentation for the basics of that class.</p>
 
