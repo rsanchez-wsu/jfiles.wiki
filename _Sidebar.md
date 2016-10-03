@@ -12,7 +12,7 @@
 1. Team 5
   1. Milestone Objectives
     1. [Milestone 1](https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-1-Objectives)
-    1. [Milestone 2](https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives)
+    1. [Milestone 2](https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational)
   1. File API
   1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
