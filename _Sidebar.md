@@ -14,7 +14,7 @@
     1. [Milestone 1](https://github.com/rsanchez-wsu/jfiles/wiki/T5-M1:-Starting-the-File-API)
     1. [Milestone 2](https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational)
   1. File API
-  1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5)
+  1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Day-One-Material)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
 1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
 1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
