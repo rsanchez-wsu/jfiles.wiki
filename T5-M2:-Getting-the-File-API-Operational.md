@@ -1,4 +1,4 @@
-# Milestone 1 Objectives:
+# Milestone 2 Objectives:
 Issues #34 - #39
 
 ## Table of Contents:
