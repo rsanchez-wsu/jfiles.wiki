@@ -4,12 +4,12 @@ Issues #34 - #39
 ## Table of Contents:
 <ol>
  <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#overview">Overview</a>
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i1-finish-jfile">T5-M2-I1: Finish JFile</a> (#34)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i2-get-jfilemanager-operational">T5-M2-I2: Get JFileManager Operational</a> (#35)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i3-integrate-logging-into-the-file-api">T5-M2-I3: Integrate Logging Into the File API</a> (#36)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i4-create-integration-comments">T5-M2-I4: Create Integration Comments</a> (#37)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i5-create-a-wiki-page-explaining-how-the-file-api-works">T5-M2-I5: Create a Wiki Page Explaining How the File API Works</a> (#38)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i6-get-ant-working-for-at-least-one-team-member">T5-M2-I6: Get Ant Working for at Least One Team Member</a> (#39)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i1-finish-jfile">T5-M2-I1: Finish JFile</a>...........................................................................................................................................(#34)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i2-get-jfilemanager-operational">T5-M2-I2: Get JFileManager Operational</a>....................................................................................................(#35)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i3-integrate-logging-into-the-file-api">T5-M2-I3: Integrate Logging Into the File API</a>..........................................................................................(#36)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i4-create-integration-comments">T5-M2-I4: Create Integration Comments</a>....................................................................................................(#37)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i5-create-a-wiki-page-explaining-how-the-file-api-works">T5-M2-I5: Create a Wiki Page Explaining How the File API Works</a>...................................................(#38)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i6-get-ant-working-for-at-least-one-team-member">T5-M2-I6: Get Ant Working for at Least One Team Member</a>..............................................................(#39)
 </ol>
 
 ## Overview
