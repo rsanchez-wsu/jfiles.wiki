@@ -24,7 +24,7 @@ Team 5 shall finish creating the JFile class's core methods and begin work on me
 
 ### Why
 
-The JFile class is at the core of our API. Everything hinges on how this class works, so how this class works determines how the entire File API will work.
+The JFile class is at the core of the File API. Everything hinges on how this class works, so how this class works determines how the entire File API will work.
 
 #### See:
 
@@ -73,31 +73,32 @@ This mostly needs to be done so that Team 5 can know what methods in the File AP
 
 ### What
 
-Team 5 shall create a Wiki page that details how the File API works. At this point in time, this page should only cover the basic concepts. This page must have at least have an introduction to the File API; any information on more detailed functionality can be added in future Milestones, as that functionality comes closer to what it is going to be when it is finished. For this milestone, the wiki page will focus on how the API works in a more broad, general way and emphasize why we are doing things the way we are doing them. That is to say, why it is necessary or how it will be useful.
+Team 5 shall create a Wiki page that details how the File API works. At this point in time, this page should only cover the basic concepts. This page must have at least have an introduction to the File API; any information on more detailed functionality can be added in future Milestones, as that functionality comes closer to what it is going to be when it is finished. For this milestone, the wiki page will focus on how the API works in a more broad, general way and emphasize why the team is building the File API the way it is. That is to say, why it is necessary or how it will be useful.
 
 ### Why
 
-This will be most beneficial to teams that may need to know how the File API functions in making their respective APIs/projects, such as team 4 in their searching algorithms. This eliminates some of the need for face-to-face contact and/or conversations via Slack, which is good. This is good because there may not be any team members online at one particular time, so the other teams can still have access to the information they need. This eliminates availability as a weakness, and will free up team 5 members to continue their work; we will be spending time now, to gain much more time in the long run.
+This will be most beneficial to teams that may need to know how the File API functions in making their respective APIs/projects, such as team 4 in their searching algorithms. This eliminates some of the need for face-to-face contact and/or conversations via Slack, which is good. This is good because there may not be any team members online at one particular time, so the other teams can still have access to the information they need. This eliminates availability as a weakness, and will free up team 5 members to continue their work; the team will be spending time now, to gain much more time in the long run.
 
 ### Minimum Requirements
 
-The most important aspect to this issue is to have the page in existence, have it in the table of contents, and have an introduction on the page. We have the documentation for many of our methods down, but until we finalize them and ensure that they are going to stay the way they are, it would be irresponsible to include this information.
+The most important aspect to this issue is to have the page in existence, have it in the table of contents, and have an introduction on the page. The team has documentation for many of its methods down, but until it finalizes them and ensures that they are going to stay the way they are, it would be irresponsible to include this information.
 
-If we finish JFile and JFileManager, we can add pages for those classes respectively.
+If the team finishes JFile and JFileManager, it can add pages for those classes respectively.
 
 ### Visual Representation
 
 The hierarchy for the team 5's wikis should follow this structure:
 
+
 <ol>
- <b><i><li>Team 5</i></b>
+ <b><li>Team 5</b>
  <ol>
-  <b><li>Milestone Objectives</b>
+  <i><li>Milestone Objectives</i>
    <ol>
     <li>Milestone 1
     <li>Milestone 2
    </ol>
-  <b><li>File API</b>
+  <i><li>File API</i>
    <ol>
     <li>Introduction
     <li>JFile
@@ -107,6 +108,7 @@ The hierarchy for the team 5's wikis should follow this structure:
  </ol>
 </ol>
 
+
 ***
 
 Whether the team adds an introduction page or makes a File API page that is the introduction, is up to the team member who maintains the wiki.
@@ -115,8 +117,8 @@ Whether the team adds an introduction page or makes a File API page that is the 
 
 ### What
 
-We have to have at least one individual capable of checking our API with Ant. We don't have to check when pushing to team5_dev, but we have to be able to check before pushing to team5 (main) or master. This individual may also be able to help other team members get Ant working.
+Team 5 must have to have at least one individual capable of checking the File API with Ant. The team doesn't have to check when pushing to team5_dev, but it does have to be able to check before pushing to team5 (main) or master. This individual may also be able to help other team members get Ant working.
 
 ### Why
 
-Ideally, we want to be able to have our members check this before even pushing to dev, but as long as we have one member who can check before pushing to main or master, we can at least function; there will just be a lot of emphasis on the one individual who can check via Ant. 
+Ideally, the team should be able to have all members check their code before even pushing to dev, but as long as the team has one member who can check before pushing to main or master, the team can at least function; there will just be a lot of emphasis on the one individual who can check via Ant. 
