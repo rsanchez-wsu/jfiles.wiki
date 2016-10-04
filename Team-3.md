@@ -11,7 +11,7 @@ Alex Despain
 masters1222 (GitHub / slack)
 
 Nick Weaver  
-            (GitHub / slack)
+nickwvr     (GitHub)
 
 Erik Matthews  
 matthews92 (GitHub)  
