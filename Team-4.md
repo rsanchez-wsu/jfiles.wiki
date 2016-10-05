@@ -18,11 +18,14 @@ One tab at a time or multiple side-by-side tabs? Is there merit to this?
 Logging file access history.  
 Logging search history.  
 Logging commands.  
-Small session logs, append to larger cumulative log.  
-Recently/frequently visited.  
+  
+Small session logs, append to larger cumulative log. A "Back" button can utilize a session log to traverse previous locations.(How should the logs be updated to reflect visiting previous locations/branching to a new location?)   
+  
+A cumulative log can be used to create a section in the GUI for Frequently or recently accessed locations similar to Window's "Quick access"  
+  
 Change save location for log files?  
-Log unauthorized access attempts.  
-
+Log unauthorized access attempts.    
+  
 ## File Search/Browsing
 XML Metadata/tags  
 Pattern searching (regex)  
