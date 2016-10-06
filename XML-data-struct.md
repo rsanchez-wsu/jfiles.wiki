@@ -1,7 +1,7 @@
 My question is, do we want to send an entire recursively generated directory structure?  I'd assume not as the possible structure could contain millions of folders and files.  The other option is when a read request is made on a collection, the XML is relatively flat.  3 possible types.
 
     <fileSystem>
-         <currentPath>C:\Users\dummy\Documents</currentPath>
+         <currentPath system="DOS">C:\Users\dummy\Documents</currentPath>
          <directory>
               <name>Documents</name>
               <lastModifiedTime>10/03/16 02:35:15</lastModifiedTime>
