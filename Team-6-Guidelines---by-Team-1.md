@@ -8,5 +8,5 @@
 8. Commit early, commit often - keep your team up to date with what you're adding.
 9. Document new methods on team wiki.
 10. Show up to class to discuss state of project with team.
-
+11. Issue descriptions should be detailed.
 999999999. Watch out for buses.
