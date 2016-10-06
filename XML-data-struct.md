@@ -5,7 +5,7 @@ My question is, do we want to send an entire recursively generated directory str
          <directory>
               <name>Documents</name>
               <lastModifiedTime>10/03/16 02:35:15</lastModifiedTime>
-	      <lastAccessTime>10/03/16 02:35:15</lastAccessTime>
+              <lastAccessTime>10/03/16 02:35:15</lastAccessTime>
 	      <creationTime>10/02/16 02:35:15</creationTime>
 	      <size>115</size>
          </directory>
