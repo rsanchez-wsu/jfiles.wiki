@@ -1,6 +1,8 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
 1. [Team 1](https://github.com/rsanchez-wsu/jfiles/wiki/Team-1)
-  1. [Guidlines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
+  1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
+  1. Methods
+    1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
 1. [Team 2](https://github.com/rsanchez-wsu/jfiles/wiki/Team-2)
   1. Expanding on Ideas
     1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
