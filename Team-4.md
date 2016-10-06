@@ -7,6 +7,14 @@ Jalen Shell      || shell.21@wright.edu    || thugmunch
 Brett Worley     || bworley                || ChronoAnomaly  
 Dominic Maddalena || maddalena.2@wright.edu || dmaddalena   
 
+#Guidelines
+* Wiki page of high level concepts
+* Team rep for cooperation
+* Proper javadoc and useful comments in code
+* Add an issue for a feature
+* Keep up to date with your teams work
+* Better labels for issues
+
 # Expanded idea brainstorming
 
 ## Multiple Filesystem Browsing  
