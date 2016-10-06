@@ -112,5 +112,5 @@ public class Gui {
 1. Issues should have enough content for somebody outside the team to understand what will be accomplished or delivered when the issue is complete. This can be fixed by adding specifics.
 2. Teams should collaborate more to others so that work doesn't get done twice an so that they can preemptively build their code around other team's designs and vice versa.
 3. Milestones or issues should include where the code can be found that is associated with it, where applicable.
-4. Point out dependencies inside of the issues that would prevent the issue from being finished. This is usually not a problam, but was missed once or twice.
+4. Point out dependencies inside of the issues that would prevent the issue from being finished. This is usually not a problem, but was missed once or twice.
 5. If an issue is to agree upon a format or research how implementation will work, it should be reflected in the wiki when its finished.
