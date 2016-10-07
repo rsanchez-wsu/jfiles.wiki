@@ -1,4 +1,6 @@
 Q. Do we want to send an entire recursively-generated directory structure in the XML?  
+
+***
 A. No, our team's approach to sending the file system structure between the server and the client will be layered approach. We will send the top-level structure to the client, and then if the client chooses to select a sub-directory, we will at that time send another XML file with the structure of the sub directory in it.
 
     <fileSystem>
