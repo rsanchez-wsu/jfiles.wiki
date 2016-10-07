@@ -6,7 +6,10 @@ A. No, our team's approach to sending the file system structure between the serv
 ***
 
     <fileSystem>
-         <currentPath system="DOS">C:\Users\dummy\Documents</currentPath>
+         <currentPath>  
+              <system>DOS</system>  
+              <path>C:\Users\dummy\Documents</path>  
+         </currentPath>  
          <directory>
               <name>Documents</name>
               <lastModifiedTime>10/03/16 02:35:15</lastModifiedTime>
