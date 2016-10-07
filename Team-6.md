@@ -77,3 +77,6 @@ This Option is preferred for security (i.e. user couldn’t manipulate log); but
 - allow user to change display (small or large icon size)
 - menu bar at the top or left side of the GUI that will contain delete, edit, and other commands
 - re-sizable window that can make file transfer easier 
+
+### Handling exceptions in JavaFX
+Using JavaFX for the GUI, I did some research on how to handle exceptions.  For different exceptions we could handle in them in the background but for some we might want to take to a screen to display an error or just use a pop up that will tell the user that an error has occurred. Oracle's website has a pretty in depth of the different exceptions and how to handle them all here: https://docs.oracle.com/javase/tutorial/essential/exceptions/.  
