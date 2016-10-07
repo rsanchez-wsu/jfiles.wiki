@@ -1,4 +1,5 @@
-My question is, do we want to send an entire recursively generated directory structure?  I'd assume not as the possible structure could contain millions of folders and files.  The other option is when a read request is made on a collection, the XML is relatively flat.  3 possible types.
+Q. Do we want to send an entire recursively-generated directory structure in the XML?
+A. No, our team's approach to sending the file system structure between the server and the client will be layered approach. We will send the top-level structure to the client, and then if the client chooses to select a sub-directory, we will at that time send another XML file with the structure of the sub directory in it.
 
     <fileSystem>
          <currentPath system="DOS">C:\Users\dummy\Documents</currentPath>
@@ -20,7 +21,8 @@ My question is, do we want to send an entire recursively generated directory str
               <owner_group>administrator</owner_group>
               <permissions type="Unix">777</permissions>
          </file>
-         <link name="link">
+         <link>
+              <name>link</name>
               <create>2016-04-26T06:54:12</create>
               <modified>2016-04-26T06:54:12</modified>
               <owner>user</owner>
