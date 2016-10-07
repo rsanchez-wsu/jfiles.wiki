@@ -3,13 +3,13 @@ Issues #34 - #39
 
 ## Table of Contents:
 <ol>
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#overview">Overview</a>
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i1-finish-jfile">T5-M2-I1: Finish JFile</a>...........................................................................................................................................(#34)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i2-get-jfilemanager-operational">T5-M2-I2: Get JFileManager Operational</a>....................................................................................................(#35)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i3-integrate-logging-into-the-file-api">T5-M2-I3: Integrate Logging Into the File API</a>..........................................................................................(#36)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i4-create-integration-comments">T5-M2-I4: Create Integration Comments</a>....................................................................................................(#37)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i5-create-a-wiki-page-explaining-how-the-file-api-works">T5-M2-I5: Create a Wiki Page Explaining How the File API Works</a>...................................................(#38)
- <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/Milestone-2-Objectives#t5-m2-i6-get-ant-working-for-at-least-one-team-member">T5-M2-I6: Get Ant Working for at Least One Team Member</a>..............................................................(#39)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#overview">Overview</a>
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i1-finish-jfile">T5-M2-I1: Finish JFile</a>...........................................................................................................................................(#34)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i2-get-jfilemanager-operational">T5-M2-I2: Get JFileManager Operational</a>....................................................................................................(#35)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i3-integrate-logging-into-the-file-api">T5-M2-I3: Integrate Logging Into the File API</a>..........................................................................................(#36)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i4-create-integration-comments">T5-M2-I4: Create Integration Comments</a>....................................................................................................(#37)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i5-create-a-wiki-page-explaining-how-the-file-api-works">T5-M2-I5: Create a Wiki Page Explaining How the File API Works</a>...................................................(#38)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i6-get-ant-working-for-at-least-one-team-member">T5-M2-I6: Get Ant Working for at Least One Team Member</a>..............................................................(#39)
 </ol>
 
 ## Overview
@@ -121,4 +121,69 @@ Team 5 must have to have at least one individual capable of checking the File AP
 
 ### Why
 
-Ideally, the team should be able to have all members check their code before even pushing to dev, but as long as the team has one member who can check before pushing to main or master, the team can at least function; there will just be a lot of emphasis on the one individual who can check via Ant. 
+Ideally, the team should be able to have all members check their code before even pushing to dev, but as long as the team has one member who can check before pushing to main or master, the team can at least function; there will just be a lot of emphasis on the one individual who can check via Ant.
+
+***
+
+# Plan of Action
+<b>» John Wintersohle on Slack:</b> <i>#team5</i> @ 2:51 pm on Oct. 2
+
+><p> Milestone 2 has been made and all of its issues have been created. Issue assignment can now begin. Since I took the previous JFileManager issue, I will continue on this Issue. I will also try take on continuing coordination with other teams.</p>
+<p>This leaves three issues. I suggest that Sergio use his research from the previous milestone to help me find methods in File, Runnable. and other Java API classes and interfaces to help with JFileManager. I will also help coordinate with Brand on how I think JFile should work as it relates to JFileManager and other classes, if he wants. If this is so, he can assign me to the appropriate issue when he assigns himself. Also, one of the reasons why I added Sergio to my primary issue, Issue 2, is so that he isn't stuck doing research into Team 2's logging software. I don't want his participation to suffer. Any help he can provide on Issue 2 will be greatly appreciated. If it is too much, though, his primary issue is Issue 3. I will be responsible for Issue 2.</p>
+<p>Here's a list of the issues associated with Milestone 2 and my suggestion for who does what:</p>
+<ul>
+ <li><b><i>Issue 1: Finish JFile</i></b>
+ <ul>
+  <li><b>Suggested Members:</b>
+  <ul>
+   <li><i>@brand_allred:</i> Lead
+   <ul>
+    <li><i>@jwintersohle:</i> Support
+   </ul>
+  </ul>
+ </ul>
+ <li><b><i>Issue 2: Get JFileManager Operational</i></b>
+ <ul>
+  <li><b>Suggested Members:</b>
+  <ul>
+   <li><i>@jwintersohle:</i> Lead
+   <ul>
+    <li><i>@srodriguez4:</i> Support
+   </ul>
+  </ul>
+ </ul>
+ <li><b><i>Issue 3: Integrate Logging Into the JFile API</i></b>
+ <ul>
+  <li><b>Suggested Members:</b>
+  <ul>
+   <li><i>@srodriguez4:</i> Lead
+  </ul>
+ </ul>
+ <li><b><i>Issue 4: Create Integration Comments</i></b>
+ <ul>
+  <li><b>Suggested Members:</b>
+  <ul>
+   <li><i>@jwintersohle:</i> Comments in JFileManager
+   <li><i>@brand_allred:</i> Comments in JFile
+  </ul>
+ </ul>
+ <li><b><i>Issue 5: Create a Wiki Page Explaining How the File API Works</i></b>
+ <ul>
+  <li><b>Suggested Members:</b>
+  <ul>
+   <li><i>@link78:</i> Lead
+   <ul>
+    <li><i>@brand_allred:</i> Support
+    <li><i>@jwintersohle:</i> Support
+   </ul>
+  </ul>
+ </ul>
+ <li> <b><i>Issue 6: Get Ant Working for at Least One Team Member</i></b>
+ <ul>
+  <li><b>Suggested Members:</b>
+  <ul>
+   <li><i>@link78</i> Lead
+  </ul>
+ </ul>
+</ul>
+<p>These assignments are not set yet, but we need to get started ASAP. I am assigning myself to issues 2 and 4 now. We also need someone, anyone, in our team to get Ant working so that we can push from dev (team5_dev) to main (team5) so that we can push to master when time comes. This can also be made into an issue. If @link78 can get it working, it would be a great asset. We don't have to ensure a clean build before pushing to dev, but we must before pushing to our team main or master.</p>
