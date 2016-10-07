@@ -10,6 +10,7 @@ Issues #34 - #39
  <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i4-create-integration-comments">T5-M2-I4: Create Integration Comments</a>....................................................................................................(#37)
  <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i5-create-a-wiki-page-explaining-how-the-file-api-works">T5-M2-I5: Create a Wiki Page Explaining How the File API Works</a>...................................................(#38)
  <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#t5-m2-i6-get-ant-working-for-at-least-one-team-member">T5-M2-I6: Get Ant Working for at Least One Team Member</a>..............................................................(#39)
+ <li><a href="https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational#plan-of-action">Plan of Action</a>
 </ol>
 
 ## Overview
