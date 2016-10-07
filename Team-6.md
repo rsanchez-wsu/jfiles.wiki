@@ -10,7 +10,7 @@
 **Name:** Blake Dugas  
 **Email:** dugas.4@wright.edu  
 **GitHub ID:** btdugas  
-**Slack ID:**   
+**Slack ID:** btdugas  
 
 **Name:** Patrick Dull  
 **Email:** dull.24@wright.edu  
