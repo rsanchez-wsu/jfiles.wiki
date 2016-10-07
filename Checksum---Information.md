@@ -1,4 +1,4 @@
-~Checksum information
+~Checksum information~
 
 A checksum is a digit representing the sum of the correct digits in a piece of stored or transmitted digital data, against which later comparisons can be made to detect errors in the data. The reason that this is implemented into our code is that we are sending files back and forth from a server to a client. To verify that nothing was lost in the transition between the server and client or from client to server the program runs a checksum on the data transmitted. 
 
