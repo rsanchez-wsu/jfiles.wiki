@@ -69,44 +69,6 @@ It is a Group File System: meaning users will be able to see the same files that
   - XML  
   - Database
 
-#Basic Java Gui
-Will commit to github soon
-
-//Erik Matthews
-//Starter Gui workup
-//September 29, 2016
-
-package basicGui; //Change appropriately
-
-import java.awt.GridLayout;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
-
-import javax.swing.JButton;
-import javax.swing.JFrame;
-
-public class Gui {
-
-	public static void main(String[] args) {
-		JFrame f = new JFrame();
-		f.setSize(450, 350);
-		f.setLayout(new GridLayout(2,5));
-		
-		for(int i = 0; i < 10; i++){
-			JButton thebutton = new JButton();
-			thebutton.setText("Button: " + i);
-			thebutton.addActionListener(new ActionListener(){
-				public void actionPerformed(ActionEvent e){
-					System.out.println("You clicked a button");
-				}
-			});
-			thebutton.setSize(10,10);
-			f.add(thebutton);
-		}
-		f.setVisible(true);
-	}
-}
-
 #Guidelines
 
 1. Issues should have enough content for somebody outside the team to understand what will be accomplished or delivered when the issue is complete. This can be fixed by adding specifics.
