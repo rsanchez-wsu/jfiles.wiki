@@ -32,9 +32,7 @@ File permissions
 Encryption - later on  
 Compression of files.  
   
-  
-Expanding On
-#Gui  
+#Gui
   - Create/Open/Delete Files
   - Renaming files/Changing file extensions
   - Make Directories
@@ -65,7 +63,6 @@ It is a Group File System: meaning users will be able to see the same files that
   - Last user to edit a file 
   - Last time the user was on
   - How long the user has been on 
-  
   - XML  
   - Database
 
