@@ -1,4 +1,4 @@
-# Milestone 2 Objectives:
+# <a href="https://github.com/rsanchez-wsu/jfiles/milestone/11">Milestone 2</a> Objectives:
 Issues #34 - #39
 
 ## Table of Contents:
