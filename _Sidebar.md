@@ -5,6 +5,7 @@
   1. Methods
     1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
     1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
+    1. [getChecksum] (https://github.com/rsanchez-wsu/jfiles/wiki/getChecksum)
 1. [Team 2](https://github.com/rsanchez-wsu/jfiles/wiki/Team-2)
   1. Expanding on Ideas
     1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
