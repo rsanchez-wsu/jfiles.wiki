@@ -44,8 +44,9 @@ Compression of files.
   - Icons: types of file
   - Views of file system
   - Undo/Redo  
-##Discussed GUI functionality with team 6  
-###Primary features 
+
+## Discussed GUI functionality with team 6  
+### Primary features 
   - create/delete files
   - copy/cut/paste files
   - create directories
@@ -59,7 +60,8 @@ Compression of files.
   - resizing
   - scrolling
   - snap to grid  
-###Secondary Features
+
+###Secondary Features  
   - multiple tabs
   - undo/redo
   - file searching
@@ -70,7 +72,7 @@ Compression of files.
   - ability to change file detail display
   - ability to change icon display sizes
 
-#Authentication  
+#Authentication
 It is a Group File System: meaning users will be able to see the same files that others can.  
   - Log in with Username and Password vs. Remembering by IP
   - If by Username: Security for wrong passwords. (Captcha/Timer)
