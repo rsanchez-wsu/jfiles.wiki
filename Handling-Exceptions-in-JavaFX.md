@@ -1,1 +1,2 @@
-f
+### Handling exceptions in JavaFX
+Using JavaFX for the GUI, I did some research on how to handle exceptions.  For different exceptions we could handle in them in the background but for some we might want to take to a screen to display an error or just use a pop up that will tell the user that an error has occurred. Oracle's website has a pretty in depth of the different exceptions and how to handle them all here: https://docs.oracle.com/javase/tutorial/essential/exceptions/.  
