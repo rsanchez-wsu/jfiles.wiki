@@ -23,6 +23,6 @@
   1. [File API](https://github.com/rsanchez-wsu/jfiles/wiki/File-API-Documentation)
   1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Day-One-Material)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
-  1. [Ideas]
+  1. [Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6-Ideas)
 1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
 1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
