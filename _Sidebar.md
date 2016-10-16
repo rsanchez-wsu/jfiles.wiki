@@ -24,7 +24,7 @@
   1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Day-One-Material)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
   1. [Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6-Ideas)
-  1. Client Side GUI
+  1. [Client Side GUI](https://github.com/rsanchez-wsu/jfiles/wiki/Features)
     1. [User Privileges](https://github.com/rsanchez-wsu/jfiles/wiki/User-Privileges)
     1. [Audit Logging](https://github.com/rsanchez-wsu/jfiles/wiki/Audit-Logging)
     1. [Handling Exceptions in JavaFX](https://github.com/rsanchez-wsu/jfiles/wiki/Handling-Exceptions-in-JavaFX)
