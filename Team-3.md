@@ -44,8 +44,8 @@ Compression of files.
   - Icons: types of file
   - Views of file system
   - Undo/Redo  
-## Discussed GUI functionality with team 6 
-### Primary features 
+##Discussed GUI functionality with team 6  
+###Primary features 
   - create/delete files
   - copy/cut/paste files
   - create directories
@@ -58,8 +58,8 @@ Compression of files.
   - Different icons for different file types
   - resizing
   - scrolling
-  - snap to grid
-### Secondary Features
+  - snap to grid  
+###Secondary Features
   - multiple tabs
   - undo/redo
   - file searching
