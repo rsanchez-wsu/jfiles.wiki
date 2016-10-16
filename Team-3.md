@@ -43,7 +43,32 @@ Compression of files.
   - Navigation
   - Icons: types of file
   - Views of file system
-  - Undo/Redo
+  - Undo/Redo  
+## Discussed GUI functionality with team 6 
+### Primary features 
+  - create/delete files
+  - copy/cut/paste files
+  - create directories
+  - drag and drop files
+  - rename files
+  - change extensions
+  - forward/back buttons
+  - refresh button
+  - file path display
+  - Different icons for different file types
+  - resizing
+  - scrolling
+  - snap to grid
+### Secondary Features
+  - multiple tabs
+  - undo/redo
+  - file searching
+  - sorting
+  - dropdown menus
+  - text output for user
+  - connectivity display
+  - ability to change file detail display
+  - ability to change icon display sizes
 
 #Authentication  
 It is a Group File System: meaning users will be able to see the same files that others can.  
