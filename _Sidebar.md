@@ -4,6 +4,7 @@
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. Methods
     1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
+    1. [sendFileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileSendCommand)
     1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
     1. [getChecksum] (https://github.com/rsanchez-wsu/jfiles/wiki/getChecksum)
     1. [isSame] (https://github.com/rsanchez-wsu/jfiles/wiki/isSame)
