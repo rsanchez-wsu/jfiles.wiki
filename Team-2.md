@@ -1,6 +1,6 @@
 ## Team Members
 * Christopher Adams - christofo  [The Genius]
-* Brian Denlinger - bdenlinger  [A bad Harambe]
+* Brian Denlinger - bdenlinger  [The other one]
 * Alexander Magill - DarthPacer [Innocent Bystander]
 * Michael Morath -MichaelMorath [The new guy]
 * Tyler Trippel - tytrip [The Intern]
