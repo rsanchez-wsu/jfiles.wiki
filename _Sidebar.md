@@ -10,6 +10,7 @@
     1. [getFile] (https://github.com/rsanchez-wsu/jfiles/wiki/getFile)
     1. [getChecksum] (https://github.com/rsanchez-wsu/jfiles/wiki/getChecksum)
     1. [isSame] (https://github.com/rsanchez-wsu/jfiles/wiki/isSame)
+ 1. [Remote Objects] (https://github.com/rsanchez-wsu/jfiles/wiki/Remote-Objects)
 1. [Team 2](https://github.com/rsanchez-wsu/jfiles/wiki/Team-2)
   1. Expanding on Ideas
     1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
