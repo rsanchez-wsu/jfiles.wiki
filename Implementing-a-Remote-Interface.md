@@ -1,5 +1,3 @@
-# Implementing a Remote Interface
-
 A class that implements a remote interface generally adhere to the following rules:
 * Your class should usually extend java.rmi.server.UnicastRemoteObject.
 * Your class should be able to implement any number of remote interfaces.
