@@ -18,6 +18,13 @@ During a remote method call, the RMI system adds the class' uniform resource loc
 
 ## Parameter Transmission
 
-//page under construction
+Parameters to a call of any RMI function are written to a stream that is a subclass of java.io.ObjectOutputStream. The subclass overrides the replaceObject method to write the stubs of exported remote objects to the stream. Object parameters are written to the stream using the writeObject method from ObjectOutputStream. replaceObject is called for each object written to the stream using writeObject.
+
+replaceObject returns the following:  
+* If the parameter passed to replaceObject was a remote object, and that object was exported, a stub of the remote object will be returned.
+* If the parameter passed was a remote object that was not exported, the object itself is returned.
+* If the parameter passed was not a remote object, the object itself is returned.
+
+ObjectOutputStream employs the annotateClass method that inserts the location of the class onto the call stream so that the receiver may download it.
 
 reference: https://docs.oracle.com/javase/7/docs/platform/rmi/spec/rmi-objmodel7.html
