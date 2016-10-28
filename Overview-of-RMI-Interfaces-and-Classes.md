@@ -1,6 +1,6 @@
 The interfaces and data structures that dictate the behavior of Java's RMI system are located in the java.rmi package.  
 
-# java.rmi.Remote Interface
+## java.rmi.Remote Interface
 
 A remote interface is any interface that declares a group of methods that can be invoked from a JVM.  
 
@@ -14,7 +14,7 @@ In order for it to be considered a remote interface, it must:
 
 A remote interface must extend java.rmi.Remote, but can also extend non-remote interfaces if the extended non-remote interface's methods satisfy the aforementioned requirements of a remote method declaration.
 
-# The RemoteException Class
+## The RemoteException Class
 
 To guarantee robustness in an RMI application, all remote methods must include the java.rmi.RemoteException super class in the throws clause.
 
@@ -25,7 +25,7 @@ Examples of when this exception might be thrown:
 
 RemoteException is not a runtime exception; it must be handled by the caller.
 
-# The RemoteObject Class and its Subclasses
+## The RemoteObject Class and its Subclasses
 
 RMI services are provided by the RemoteObject class and the subclasses:
 * java.rmi.server.RemoteServer "provides implementations for the java.lang.Object methods, hashcode, equals, and     toString."
