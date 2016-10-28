@@ -17,3 +17,7 @@ If two references to the same object are passed remotely from one JVM to another
 During a remote method call, the RMI system adds the class' uniform resource locator to the class descriptor in the call stream. Classes must be downloaded on demand when a remote method is invoked.
 
 ## Parameter Transmission
+
+//page under construction
+
+reference: https://docs.oracle.com/javase/7/docs/platform/rmi/spec/rmi-objmodel7.html
