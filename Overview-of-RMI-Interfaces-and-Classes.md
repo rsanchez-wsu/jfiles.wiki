@@ -30,7 +30,6 @@ RemoteException is not a runtime exception; it must be handled by the caller.
 RMI services are provided by the RemoteObject class and the subclasses:
 * java.rmi.server.RemoteServer "provides implementations for the java.lang.Object methods, hashcode, equals, and     toString."
 * java.rmi.server.UnicastRemoteObject contains the methods needed to create remote objects and make them available to the client(s).
-* java.rmi.activation.Activatable is an abstract class that instantiates an activatable remote object that runs when its remote methods are called.
-//this page is under construction
+* java.rmi.activation.Activatable is an abstract class that instantiates an activatable remote object that runs when its remote methods are called.  
 
 reference: https://docs.oracle.com/javase/7/docs/platform/rmi/spec/rmi-objmodel5.html
