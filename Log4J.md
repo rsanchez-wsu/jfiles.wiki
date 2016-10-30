@@ -82,11 +82,11 @@ for errors to be internalized into one class to quickly and easily give detailed
 checkstyle issues with line length. A good example taken from bdenlinger's commit eb7d7fc shows how this is used. 
 
 ## Example of declaring messages inside the error class:
-public enum Error {
- 	IOEXCEPTION(0, "The file cannot be read.");
- 	IOEXCEPTION1(1, "IOException occured when trying to access the server config.");
-...
-}
+     public enum Error {
+ 	     IOEXCEPTION(0, "The file cannot be read.");
+ 	     IOEXCEPTION1(1, "IOException occured when trying to access the server config.");
+     ...
+     }
 
 ## Example of referencing the error message in code:
 fis = new FileInputStream(config);
