@@ -75,11 +75,11 @@ logger.log(TESTING, "a test message");
 - Writing a XML config file
 - Log4J manual has instruction on the syntax used in creating a config file.
 
-### Internalized error messages:
+## Internalized error messages:
 
 Team 2 has also recently added an internalized error class Error.java to the common package. This allows
 for errors to be internalized into one class to quickly and easily give detailed error messages as well as to avoid 
-checkstyle issues with line lenghth. A good example taken from bdenlinger's commit eb7d7fc shows how this is used. 
+checkstyle issues with line length. A good example taken from bdenlinger's commit eb7d7fc shows how this is used. 
 
 ## Example of declaring messages inside the error class:
 
