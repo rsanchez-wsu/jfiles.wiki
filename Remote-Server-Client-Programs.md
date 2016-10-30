@@ -19,7 +19,7 @@ Register the object with the naming service.
 _namingContext.bind("rmi:calculator", calc);_
 Do this all in a try-catch block.
 
-package calc;
+``package calc;
 import java.rmi.*;
 import java.rmi.server.*;
 import javax.naming.*;
@@ -62,12 +62,19 @@ Control-C to exit
 ## Remote Client Program
 
 Need “import java.rmi.*”
+
 Need “import java.rmi.server.*”
+
 Need “import javax.naming.*”
+
 Create a naming context.
+
 Context namingContext = new InitialContext();
+
 Look up the object with the naming service.
+
 namingContext.lookup("rmi://localhost/calculator”);
+
 Do this all in a try-catch block.
 
 Look up the object with the naming service.
