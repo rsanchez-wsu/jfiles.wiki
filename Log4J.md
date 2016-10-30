@@ -2,6 +2,7 @@
 - Example includes firing an event labeled "WARN" when a user incorrectly enters a passcode
 - Can control when logging is on or off  
 - Each connection should be assigned a PID by the server. These PIDs should then be included in each error message that is generated for that session. This allows us to track issues when there are multiple sessions logging at once.
+- We can create custom log levels, however, it is not necessary since all levels we need are represented.
 
 ## Log Levels
 | Standard Level | Integer Representation   |
@@ -13,8 +14,6 @@
 | INFO           | 400                      |
 | DEBUG          | 500                      |
 | TRACE          | 600                      |
-##
-- We can create custom log levels, however, it is not necessary since all levels we need are represented.
   
 ## Categories:  
   
