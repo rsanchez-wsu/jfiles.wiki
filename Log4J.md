@@ -89,10 +89,10 @@ checkstyle issues with line length. A good example taken from bdenlinger's commi
      }
 
 ## Example of referencing the error message in code:
-fis = new FileInputStream(config);
-prop.loadFromXML(fis);	
-} catch (IOException e) {
-logger.error(Error.IOEXCEPTION1.getDescription(), e);
-} finally {
-if (fis != null) {
-fis.close();
+     fis = new FileInputStream(config);
+     prop.loadFromXML(fis);	
+     } catch (IOException e) {
+     logger.error(Error.IOEXCEPTION1.getDescription(), e);
+     } finally {
+     if (fis != null) {
+     fis.close();
