@@ -74,3 +74,21 @@ logger.log(TESTING, "a test message");
 ## [Configuration Options](https://logging.apache.org/log4j/2.x/manual/configuration.html)
 - Writing a XML config file
 - Log4J manual has instruction on the syntax used in creating a config file.
+
+Team 2 has also recently added an internalized error class Error.java to the common package. This allows
+for errors to be internalized into one class to quickly and easily give detailed error messages as well as to avoid 
+checkstyle issues with line lenghth. A good example taken from bdenlinger's commit eb7d7fc shows how this is used. 
+
+// How to declare messages inside the error class
+public enum Error {
+ +	IOEXCEPTION(0, "The file cannot be read."),
+ +	IOEXCEPTION1(1, "IOException occured when trying to access the server config.");
+
+//How to reference the error message in code
+fis = new FileInputStream(config);
+prop.loadFromXML(fis);	
+} catch (IOException e) {
+logger.error(Error.IOEXCEPTION1.getDescription(), e);
+} finally {
+if (fis != null) {
+fis.close();
