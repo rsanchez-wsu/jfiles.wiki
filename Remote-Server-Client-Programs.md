@@ -19,29 +19,29 @@ _Context namingContext = new InitialContext();_
 _namingContext.bind("rmi:calculator", calc);_  
 * Do this all in a try-catch block.  
 
-package calc;  
-import java.rmi.*;  
-import java.rmi.server.*;  
-import javax.naming.*;  
-public class CalcServer  
-{  
-    //Method main() goes here.  
-}  
+    package calc;  
+    import java.rmi.*;  
+    import java.rmi.server.*;  
+    import javax.naming.*;  
+    public class CalcServer  
+    {  
+        //Method main() goes here.  
+    }  
 
 ### Example  
 
-public static void main(String args[])  
-{  
-    try  
+    public static void main(String args[])  
     {  
-      CalculatorImpl calc = new CalculatorImpl();  
-      Context namingContext = new InitialContext();  
-      namingContext.bind("rmi:calculator", calc);  
-      System.out.println("Remote CalcServer ready...");  
-    }  
-    catch (Exception e)  
-      { System.out.println("Exception while registering: " + e); }  
-    } //End main.  
+        try  
+        {  
+            CalculatorImpl calc = new CalculatorImpl();  
+            Context namingContext = new InitialContext();  
+            namingContext.bind("rmi:calculator", calc);  
+            System.out.println("Remote CalcServer ready...");  
+        }  
+        catch (Exception e)  
+            { System.out.println("Exception while registering: " + e); }  
+        } //End main.  
 
 ### Running the Server  
 
@@ -67,8 +67,9 @@ Control-C to exit
 * Create a naming context.  
 _Context namingContext = new InitialContext();_  
 * Look up the object with the naming service.  
-_namingContext.lookup("rmi://localhost/calculator”);_    
+_namingContext.lookup("rmi://localhost/calculator”);_   
 * Do this all in a try-catch block.  
+
 
 * Look up the object with the naming service.  
 * Extend url for a remote system.  
@@ -80,45 +81,45 @@ namingContext.lookup(
 e.g. the GUI, even though in a separate class.  
 * Requires import java.rmi.*;  
 
-package calc;  
-import java.rmi.*;  
-import java.rmi.server.*;  
-import java.rmi.*;  
-public class RunCalc2Gui  
-{  
-    //Method main() here.  
-}//RunCalc2Gui  
+    package calc;  
+    import java.rmi.*;  
+    import java.rmi.server.*;  
+    import java.rmi.*;  
+    public class RunCalc2Gui  
+    {  
+        //Method main() here.  
+    }//RunCalc2Gui  
 
 ### Example
 
-public static void main(String args[])  
-{  
-    Calculator c = null;  
-    String hostname = null;  
-    String path = null;  
-    if (args.length < 1)  
+    public static void main(String args[])  
     {  
-      System.out.println(  
-      "Usage: java CalculatorClientR <hostname> (<port>)");  
-      System.exit(1);  
-    }  
+        Calculator c = null;  
+        String hostname = null;  
+        String path = null;  
+        if (args.length < 1)  
+        {  
+          System.out.println(  
+          "Usage: java CalculatorClientR <hostname> (<port>)");  
+          System.exit(1);  
+        }  
 
-**optional**  
+    **optional**  
 
-    hostname = args[0];  
-    path = "rmi://"+hostname+"/";  
-    if (args.length > 1)  
-      path = path+":"+args[1];  
-    path = path+"calculator";  
-    System.out.println("Looking up "+path);  
-    try { c = (Calculator)namingContext.lookup(path); }  
-    catch (Exception e)  
-    {  
-      System.out.println("Lookup error.");  
-      System.exit(1);  
-    }  
-    //Same as before:  
-    Calc2Gui ui = new Calc2Gui(c);  
-}//main  
+        hostname = args[0];  
+        path = "rmi://"+hostname+"/";  
+        if (args.length > 1)  
+            path = path+":"+args[1];  
+        path = path+"calculator";  
+        System.out.println("Looking up "+path);  
+        try { c = (Calculator)namingContext.lookup(path); }  
+        catch (Exception e)  
+        {  
+          System.out.println("Lookup error.");  
+          System.exit(1);  
+        }  
+        //Same as before:  
+        Calc2Gui ui = new Calc2Gui(c);  
+    }//main  
 
 _This information was taken from Dr. Hartrum's slides on RMI._
