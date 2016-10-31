@@ -15,6 +15,7 @@
     1. [Implementing a Remote Interface] (https://github.com/rsanchez-wsu/jfiles/wiki/Implementing-a-Remote-Interface)
     1. [Parameter Passing in Remote Method Invocation] (https://github.com/rsanchez-wsu/jfiles/wiki/Parameter-Passing-in-Remote-Method-Invocation)
     1. [Locating Remote Objects] (https://github.com/rsanchez-wsu/jfiles/wiki/Locating-Remote-Objects)
+    1. [Remote Server-Client Programs] (https://github.com/rsanchez-wsu/jfiles/wiki/Remote-Server-Client-Programs)
 1. [Team 2](https://github.com/rsanchez-wsu/jfiles/wiki/Team-2)
   1. Expanding on Ideas
     1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
