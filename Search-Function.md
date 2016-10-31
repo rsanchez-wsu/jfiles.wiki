@@ -10,5 +10,5 @@ Additional functionality should support:
 ## Current State  
 Currently the search function is called by passing either FIND or FINDR to the server along with a search pattern.  
 eg. `FINDR JFiles*`  
-The FIND command calls the findCmd() method which searches through the directory given to it as a parameter and writes the names of files as it finds them to the client console. The search pattern can contain Glob Patterns.  
+The FIND command calls the findCmd() method which searches through the directory given to it as a parameter and writes the names of files as it finds them to the client console. The search pattern can contain [Glob Patterns](https://github.com/rsanchez-wsu/jfiles/wiki/Glob-Pattern-Search).  
 The FINDR command works similar to FIND, but it calls recursiveFindCmd(). recursiveFindCmd() recursively finds all child directories and uses findCmd() to then search through them.
