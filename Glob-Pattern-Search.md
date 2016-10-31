@@ -2,7 +2,7 @@ Source and more info available at: http://javapapers.com/java/glob-with-java-nio
   
 Glob pattern searches work very similar to regex. By using special characters, a Glob pattern can find results that partially match the pattern.  
   
-* = Wildcard character representing any set of characters appearing 0  or more times  
+\* = Wildcard character representing any set of characters appearing 0  or more times  
 eg `JFiles*` matches anything beginning with JFiles. JFilesClient, JFilesServer, etc.  
   
 ? = Wildcard character representing a single character.  
