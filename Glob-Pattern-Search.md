@@ -9,7 +9,7 @@ eg `JFiles*` matches anything beginning with JFiles. JFilesClient, JFilesServer,
 eg `File1?.txt` will match results like File12.txt, File1a.txt, File10.txt, etc.  
   
 [] = Represents a set of possible single characters.  
-eg. 'f\[aio\]x' will only match fax, fix, or fox.  
+eg. `f[aio]x` will only match fax, fix, or fox.  
   
 {} = Represents a set of possible strings separated by commas.  
 eg. `*.{txt,png}` will match any text or png files.  
