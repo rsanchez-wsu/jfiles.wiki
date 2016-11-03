@@ -1,8 +1,9 @@
-## File Tag - Table Structure - Ideas
-As a team, we are still trying to figure out how exactly the file tags will be used. My initial impression, was each file would have a tag such as "mp3" or "txt", and the tag would have some file neutral information such as the image shown to represent the file on the GUI. 
+## File Tag - Table Structure
 
-## Table Structure Idea
-|Tag Name | Image Name|
+File tags will be used for custom tagging of files. jfiles will provide several basic tags, the user can add custom tags that they wish to use.
+
+## Default Tags
+|tagID | Image Name|
 |---------|-----------|
 |'Txt'    |GuiTxtImage|
 |'Mp3'    |GuiMp3Image|
