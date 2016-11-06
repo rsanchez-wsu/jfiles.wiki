@@ -14,7 +14,7 @@ To get started implementing these in our project, I believe that we should start
     a. must import java.rmi.* and java.rmi.server.*   
 3. All methods must throw remote exception   
 
-Our next step will need to implement this interface on our server.
+Our next step will need to implement this interface on our server.   
 1. Implement interface from above   
 2. Extend from UnicastRemoteObject   
 3. Should throw remote exception   
