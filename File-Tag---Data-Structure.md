@@ -13,3 +13,5 @@ These tags should be stored in a seperate database than the caching that is NOT 
 |'Document'    |--|
 |'Picture'    |--|
 |'Shortcut'    |--|
+|'Duplicate'    |--|
+|'Incomplete'    |--|
