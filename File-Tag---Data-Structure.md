@@ -8,5 +8,8 @@ These tags should be stored in a seperate database than the caching that is NOT 
 ## Default Tags
 |tag | filePath|
 |---------|-----------|
-|'Txt'    |--|
-|'Mp3'    |--|
+|'Text'    |--|
+|'Music'    |--|
+|'Document'    |--|
+|'Picture'    |--|
+|'Shortcut'    |--|
