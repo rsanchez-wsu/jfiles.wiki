@@ -1,0 +1,15 @@
+The JFiles program shall be able to transfer the content of a file from client to server. It shall also be able to transfer the contents of a file from server to client. The following tests should be run by the programmer PRIOR to pushing the branch to Github or merging with another branch. 
+
+* Transfer a file from client to server
+* Expected Outcome: A file appears in the server's home directory titled in the format "filename-copy.txt". The new file matches the content of the sent file.
+
+* Transfer a file from server to client
+* Expected Outcome: A file appears in the client's home directory titled in the format "filename-copy.txt". The new file matches the content of the sent file.
+
+* Attempt to transfer a file from client to server when no such file exists in client directory
+* Expected Outcome: This error should be safely handled by the program. This can be accomplished with an exception or something similar. 
+
+* Attempt to transfer a file from server to client when no such file exists in server directory
+* Expected Outcome: This error should be safely handled by the program. This can be accomplished with an exception or something similar. 
+
+When modifying the code, the program must be able to pass ALL of these tests before pushing to Github. If it does not, PLEASE specify this in the commit and explain the situation.
