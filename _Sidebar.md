@@ -11,6 +11,7 @@
     1. [getChecksum] (https://github.com/rsanchez-wsu/jfiles/wiki/getChecksum)
     1. [isSame] (https://github.com/rsanchez-wsu/jfiles/wiki/isSame)
   1. Test Plans
+    1. [File Transfer] (https://github.com/rsanchez-wsu/jfiles/wiki/Test-Plan:-File-Transfer)
  1. [Remote Objects] (https://github.com/rsanchez-wsu/jfiles/wiki/Remote-Objects)
     1. [RMI Overview] (https://github.com/rsanchez-wsu/jfiles/wiki/Overview-of-RMI-Interfaces-and-Classes)
     1. [Implementing a Remote Interface] (https://github.com/rsanchez-wsu/jfiles/wiki/Implementing-a-Remote-Interface)
