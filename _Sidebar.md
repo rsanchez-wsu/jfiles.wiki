@@ -3,6 +3,7 @@
   1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
+    1. [Network Utilities] (https://github.com/rsanchez-wsu/jfiles/wiki/Network-Utilities)
   1. Methods
     1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
     1. [sendFileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileSendCommand)
