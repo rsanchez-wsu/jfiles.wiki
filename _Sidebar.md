@@ -9,7 +9,6 @@
     1. [sendFileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileSendCommand)
     1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
     1. [getFile] (https://github.com/rsanchez-wsu/jfiles/wiki/getFile)
-    1. [getChecksum] (https://github.com/rsanchez-wsu/jfiles/wiki/getChecksum)
     1. [isSame] (https://github.com/rsanchez-wsu/jfiles/wiki/isSame)
   1. Test Plans
     1. [File Transfer] (https://github.com/rsanchez-wsu/jfiles/wiki/Test-Plan:-File-Transfer)
