@@ -1,4 +1,4 @@
-The JFiles program shall be able to transfer the content of a file from client to server. It shall also be able to transfer the contents of a file from server to client. The following tests should be run by the programmer PRIOR to pushing the branch to Github or merging with another branch. 
+The JFiles program shall be able to transfer the content of a file from client to server. It shall also be able to transfer the contents of a file from server to client. The following tests should be run by the programmer **PRIOR** to pushing the branch to Github or merging with another branch. 
 
 * Transfer a file from client to server
     * **Expected Outcome:** A file appears in the server's home directory titled in the format "filename-copy.txt". The new     
