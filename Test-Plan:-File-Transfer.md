@@ -32,7 +32,7 @@ The JFiles program shall be able to transfer the content of a file from client t
     * **Expected Outcome:** Both files appear in both of the client's home directory titled in the format "filename-
       copy.txt". The new files matches the content of the sent files.
 
-* Attempt to transfer a two different files from two different clients to server, at the same time, when no such files exists in either client's directory
+* Attempt to transfer a two different files from two different clients to the server, at the same time, when no such files exists in either client's directory
     * **Expected Outcome:** This error should be safely handled by the program. This can be accomplished with an exception 
       or something similar. 
 
@@ -40,8 +40,13 @@ The JFiles program shall be able to transfer the content of a file from client t
     * **Expected Outcome:** This error should be safely handled by the program. This can be accomplished with an exception 
       or something similar. 
 
-* Attempt to transfer a two different files from the server to two different clients, at the same time, when one of the files does not exist in the server's directory and the other file does exist.
+* Attempt to transfer a two different files from to two different clients to the server, at the same time, when one of the files does not exist in one of the client's directories and the other file does exist in the other client's directory.
     * **Expected Outcome:** A file appears in the server's home directory titled in the format "filename-copy.txt". The new     
+      file matches the content of the sent file. For the other file that does not exist in the server's directory an error 
+      should be safely handled by the program. This can be accomplished with an exception or something similar. 
+
+* Attempt to transfer a two different files from the server to two different clients, at the same time, when one of the files does not exist in the server's directory and the other file does exist.
+    * **Expected Outcome:** A file appears in the client's home directory titled in the format "filename-copy.txt". The new     
       file matches the content of the sent file. For the other file that does not exist in the server's directory an error 
       should be safely handled by the program. This can be accomplished with an exception or something similar. 
 
