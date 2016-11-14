@@ -1,5 +1,17 @@
-To run the test their will be a segment of code to comment out on both the client and server where at the end of the file being transmitted the file will get corrupted on the side where it is getting created. 
+The Files program shall be able to check if the contents from a transferred files are the same on both the client and server. The following tests should be run by the programmer **PRIOR** to pushing the branch to Github or merging with another branch. 
 
-Look for the commented code
+* Transfer a file from client to server
+    * **Expected Outcome:** The checksum number is the same from the file on the client and server.
 
-*****Checksum Test*****
+* Transfer a file from server to client
+    * **Expected Outcome:** The checksum number is the same from the file on the client and server.
+
+* Transfer a corrupted file from client to server
+    * **Expected Outcome:** The checksum number is different from the file on the client and server.
+
+* Transfer a corrupted file from server to client
+    * **Expected Outcome:** The checksum number is different from the file on the client and server.
+
+
+
+When modifying the code, the program must be able to pass **ALL** of these tests before pushing to Github. If it does not, **PLEASE** specify this in the commit and explain the situation.
