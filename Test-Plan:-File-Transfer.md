@@ -47,4 +47,4 @@ The JFiles program shall be able to transfer the content of a file from client t
 
 
 
-When modifying the code, the program must be able to pass ALL of these tests before pushing to Github. If it does not, PLEASE specify this in the commit and explain the situation.
+When modifying the code, the program must be able to pass **ALL** of these tests before pushing to Github. If it does not, **PLEASE** specify this in the commit and explain the situation.
