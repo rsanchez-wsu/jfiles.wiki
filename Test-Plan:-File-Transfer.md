@@ -40,5 +40,11 @@ The JFiles program shall be able to transfer the content of a file from client t
     * **Expected Outcome:** This error should be safely handled by the program. This can be accomplished with an exception 
       or something similar. 
 
+* Attempt to transfer a two different files from the server to two different clients to server, at the same time, when one of the files does not exist in the server's directory and the other file does exist.
+    * **Expected Outcome:** A file appears in the server's home directory titled in the format "filename-copy.txt". The new     
+      file matches the content of the sent file. For the other file that does not exist in the server's directory an error 
+      should be safely handled by the program. This can be accomplished with an exception or something similar. 
+
+
 
 When modifying the code, the program must be able to pass ALL of these tests before pushing to Github. If it does not, PLEASE specify this in the commit and explain the situation.
