@@ -4,13 +4,7 @@
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
     1. [Network Utilities] (https://github.com/rsanchez-wsu/jfiles/wiki/Network-Utilities)
-  1. Methods
-    1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
-    1. [sendFileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileSendCommand)
-    1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
-    1. [getFile] (https://github.com/rsanchez-wsu/jfiles/wiki/getFile)
-    1. [isSame] (https://github.com/rsanchez-wsu/jfiles/wiki/isSame)
-  1. Test Plans
+ 1. Test Plans
     1. [File Transfer] (https://github.com/rsanchez-wsu/jfiles/wiki/Test-Plan:-File-Transfer)
     1. [Checksum Test] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Test)
     1. [Thread Management Test] (https://github.com/rsanchez-wsu/jfiles/wiki/Thread-Management-Test)
