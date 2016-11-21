@@ -34,6 +34,8 @@
     1. [JFile](https://github.com/rsanchez-wsu/jfiles/wiki/T-5:Methods-JFile)
     1. [JfileManager](https://github.com/rsanchez-wsu/jfiles/wiki/T-5:Methods-JFileManager)
   1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Day-One-Material)
+  1. The File API
+    1. [File API](https://github.com/rsanchez-wsu/jfiles/wiki/T-5:File API)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
   1. [Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6-Ideas)
   1. [Client Side GUI Features](https://github.com/rsanchez-wsu/jfiles/wiki/Features)
