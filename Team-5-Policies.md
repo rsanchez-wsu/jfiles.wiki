@@ -2,13 +2,10 @@
 
 ## Contents
 
-Policy On the Use of the "Side Issue" Label
-
-Team 5 Collaboration Policy
-
-Team 5 Urgent Help Policy
-
-Policy Disclaimer
+1. [Policy On the Use of the "Side Issue" Label](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies#policy-on-the-use-of-the-side-issue-label)
+2. [Team 5 Collaboration Policy](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies#team-5-collaboration-policy)
+3. [Team 5 Urgent Help Policy](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies#team-5-urgent-help-policy)
+4. [Policy Disclaimer](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies#policy-disclaimer)
 
 ## Policy On the Use of the "Side Issue" Label
 
