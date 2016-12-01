@@ -25,7 +25,7 @@
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
   1. [Search Function](https://github.com/rsanchez-wsu/jfiles/wiki/Search-Function)
-  1. [Glob Patterns](https://github.com/rsanchez-wsu/jfiles/wiki/Glob-Pattern-Search)
+    1. [Glob Patterns](https://github.com/rsanchez-wsu/jfiles/wiki/Glob-Pattern-Search)
 1. Team 5
   1. [Team 5 Policies](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies)
   1. Milestone Objectives
