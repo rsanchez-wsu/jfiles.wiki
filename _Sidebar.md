@@ -42,5 +42,6 @@
     1. [Audit Logging](https://github.com/rsanchez-wsu/jfiles/wiki/Audit-Logging)
     1. [Handling Exceptions in JavaFX](https://github.com/rsanchez-wsu/jfiles/wiki/Handling-Exceptions-in-JavaFX)
   1. [GUI Prototype](https://github.com/rsanchez-wsu/jfiles/wiki/Client-Side-GUI-Prototype-Info)
+  1. [Next Semester Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Next-Semester-Ideas)
 1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
 1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
