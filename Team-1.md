@@ -27,12 +27,12 @@ _**Slack:**_ cunningham124
 ~~~~~BIG BUTTON TO DESTROY THE ENTIRE SYSTEM!!~~~~~~
 
 **Ideas for what's next** 
-*Retool of the custom packets: It is not currently integrated well.
-*Be able to run the checksums on packets: This would increase the time for handling request by not rejecting the whole file. 
-*Encryption: 
-*Be able to send more than just text file: Currently it is hard coded to only sent text files.
-*Make a request to pull from another clients computers: So the server doesn't have to store all the files.
-*Version control for the files: To prevent any over writing or unwanted deletion.
+* Retool of the custom packets: It is not currently integrated well.
+* Be able to run the checksums on packets: This would increase the time for handling request by not rejecting the whole file. 
+* Encryption: 
+* Be able to send more than just text file: Currently it is hard coded to only sent text files.
+* Make a request to pull from another clients computers: So the server doesn't have to store all the files.
+* Version control for the files: To prevent any over writing or unwanted deletion.
 
 **Networking**
 * Encrypting Files
