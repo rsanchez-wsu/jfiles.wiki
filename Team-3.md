@@ -79,6 +79,7 @@ When creating milestones and issues these things are key:
   - Include where code can be found in milestones and issues when its applicable, it leaves less room for guessing.
   - Point out dependencies inside of the issues that would prevent the issue from being finished.
   - If an issue is outside of code implementation be specific on how it will be completed.  
+
 Additional Tips for the Class:   
   - Collaborate with other teams, duplicating work is unproductive and wastes a lot of time.
   - Get into a ritual with your team on creating milestones and issues, it saves time deciding who is going to do what and lets you work more on participation grades.  
