@@ -4,6 +4,7 @@
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
     1. [Network Utilities] (https://github.com/rsanchez-wsu/jfiles/wiki/Network-Utilities)
+    1. [Package SocketManager] (https://github.com/rsanchez-wsu/jfiles/wiki/Package-SocketManager)
  1. Test Plans
     1. [File Transfer] (https://github.com/rsanchez-wsu/jfiles/wiki/Test-Plan:-File-Transfer)
     1. [Checksum Test] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Test)
