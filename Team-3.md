@@ -85,7 +85,7 @@ Additional Tips for the Class:
   - Get into a ritual with your team on creating milestones and issues, it saves time deciding who is going to do what and lets you work more on participation grades.  
   - Document well along the way, the project works with a lot of people who also use your code.
   - Learn GitHub fast, get help immediately if you need it.
-  - Centralize communication with our team early, especially if you don't use slack (unrecommended).
+  - Centralize communication with our team early, especially if you don't use slack.
   - Leave the project easy for others to pick up.  
   
   
