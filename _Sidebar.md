@@ -25,6 +25,7 @@
     1. [Caching Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/Caching-Table-Structure)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
+  1. [List Function](https://github.com/rsanchez-wsu/jfiles/wiki/List-Function)
   1. [Search Function](https://github.com/rsanchez-wsu/jfiles/wiki/Search-Function)
     1. [Glob Patterns](https://github.com/rsanchez-wsu/jfiles/wiki/Glob-Pattern-Search)
   1. [Command Structure Expansion Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Command-Structure-Expansion-Ideas)
