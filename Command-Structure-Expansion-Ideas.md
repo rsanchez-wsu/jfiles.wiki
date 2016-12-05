@@ -9,3 +9,6 @@ Each function should be able to:
   
 # File Indexing  
 File indexing using the derby database can speed up search times  
+  
+# Remote Method Invocation(RMI)  
+RMI can be applied either to each Function's class individually or to the CommandLine class(which would take care of calling the individual Function classes).
