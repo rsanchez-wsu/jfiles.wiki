@@ -32,7 +32,6 @@
 1. Team 5
   1. [Team 5 Policies](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies)
   1. [The File API](https://github.com/rsanchez-wsu/jfiles/wiki/T-5:File API)
-  1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Day-One-Material)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
   1. [Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6-Ideas)
   1. [Client Side GUI Features](https://github.com/rsanchez-wsu/jfiles/wiki/Features)
