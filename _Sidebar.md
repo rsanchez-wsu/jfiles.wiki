@@ -31,9 +31,6 @@
   1. [Command Structure Expansion Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Command-Structure-Expansion-Ideas)
 1. Team 5
   1. [Team 5 Policies](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies)
-  1. Milestone Objectives
-    1. [Milestone 1](https://github.com/rsanchez-wsu/jfiles/wiki/T5-M1:-Starting-the-File-API)
-    1. [Milestone 2](https://github.com/rsanchez-wsu/jfiles/wiki/T5-M2:-Getting-the-File-API-Operational)
   1. [The File API](https://github.com/rsanchez-wsu/jfiles/wiki/T-5:File API)
   1. [Week One Material](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Day-One-Material)
 1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
