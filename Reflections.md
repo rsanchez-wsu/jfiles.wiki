@@ -1,0 +1,16 @@
+Hello all, This page is a compilation of our teams final thoughts and reflections about how the Fall 2016 semester went; working on the JFiles project. This is where each member discussed what we came into the semester expecting, what actually happened, and other things of this nature. We all hope that you enjoy working on this project as much as we did this semester.
+
+## Christoper Adams [The Genius]
+Filler.....
+
+## Brian Denlinger [The Other One]
+Filler.....
+
+## Alexander Magill [President Harambe]
+Filler.....
+
+## Michael Morath [The New Guy]
+Filler.....
+
+## Tyler Trippel [The Intern]
+Filler.....
