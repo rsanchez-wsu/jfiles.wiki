@@ -37,7 +37,3 @@ Suggestions for improvement
 6. Better enumeration of issues. In other words, spliting up issues into smaller components. 
 
 7. More specific descriptions including in suggestions for improvement #irony
-
-## Idea's for the future of the project
-- Flesh out the Log4j2, and have more detailed errors being logged. Currently, we have more generalized errors being logged such as 'An error has occurred'. We would like this to be more specific to the issue that occured and alert the user/logging database of that. Additionally, we should replace IO Exceptions and other exceptions, should be replaced with custom logging errors.
-- On the GUI, would be cool if we had numerous themes available for the user to choose from. This would tie into User profiles and would be customized per user; and have a more flashy default setting. For example, if a incorrect username/password would be entered, a picture of Gandalf would appear saying 'YOU SHALL NOT PASS', and underneath, say "Without correct credentials".
