@@ -23,7 +23,7 @@
     1. [XML Data Struct](https://github.com/rsanchez-wsu/jfiles/wiki/XML-data-struct)
     1. [File Tag Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/File-Tag---Data-Structure)
     1. [Caching Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/Caching-Table-Structure)
-  1. End of Semester Thoughts and Ideas
+  1. Thoughts and Ideas for future
     1. [Reflections](https://github.com/rsanchez-wsu/jfiles/wiki/Reflections)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
