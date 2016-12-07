@@ -26,7 +26,6 @@
   1. Thoughts and Ideas for future
     1. [Reflections](https://github.com/rsanchez-wsu/jfiles/wiki/Reflections)
     1. [Future Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Future-Ideas)
-
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
   1. [List Function](https://github.com/rsanchez-wsu/jfiles/wiki/List-Function)
