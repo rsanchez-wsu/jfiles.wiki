@@ -5,24 +5,6 @@
 * Michael Morath -MichaelMorath [The new guy]
 * Tyler Trippel - tytrip [The Intern]
 
-Brainstorming Session:  
-Encryption  
-Server side gui  
-How to send files across the network  
-client authentication  
-Connection - statefull vs stateless  
-Logging and breadcrumbs    
-Error logging  
-XML data structure  
-Permissions  
-Client/Server mode by passing command line flag  
-GUI color scheme  
-Unicode support  
-File size limitations (upload restrictions)  
-File type restrictions  
-Public files/file sharing  
-
-
 Suggestions for improvement
 
 1. Better documentation for issues. We need to go into more detail and specifics about each issue to make it clear what needs to be done.
