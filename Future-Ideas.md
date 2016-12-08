@@ -4,3 +4,11 @@ This is where Team 2 have worked together to come up with some ideas that could 
  - As of this writing, we have more generalized errors being logged such as 'An error has occurred'. We would like this to be more specific to the issue that occured and alert the user/logging database of that. Additionally, we should replace IO Exceptions and other exceptions, should be replaced with custom logging errors.
 - Have custom themes on the GUI
  - On the GUI, would be cool if we had numerous themes available for the user to choose from. This would tie into User profiles and would be customized per user; and have a more flashy default setting. For example, if a incorrect username/password would be entered, a picture of Gandalf would appear saying 'YOU SHALL NOT PASS', and underneath, say "Without correct credentials".
+- Encryption
+- Server side gui
+- Client authentication (Username/Password)
+- Permissions
+- GUI color scheme
+- File size limitations (upload restrictions)
+- File type restrictions
+- Public files/file sharing
