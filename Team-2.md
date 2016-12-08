@@ -1,15 +1,11 @@
 ## Team Members
-* NAME - Slack/GitHub ID - Job Title
-* Christopher Adams - christofo  [The Genius]
-* Brian Denlinger - bdenlinger  [The other one]
-* Alexander Magill - DarthPacer [President Harambe]
-* Michael Morath -MichaelMorath [The new guy]
-* Tyler Trippel - tytrip [The Intern]
-
-## Team Members
-|Name              | Slack/GitHub User ID | Job Title |
-|------------------|----------------------|-----------|
-|Christopher Adams |Christopho            |The Genius |
+|Name              | Slack/GitHub User ID | Job Title        |
+|------------------|----------------------|------------------|
+|Christopher Adams |Christopho            |The Genius        |
+|Brian Denlinger   |bdenlinger            |The Other One     |
+|Alexander Magill  |DarthPacer            |President Harambe |
+|Michael Morath    |MichaelMorath         |The New Guy       |
+|Tyler Trippel     |tytrip                |The Intern        |
 
 
 Suggestions for improvement
