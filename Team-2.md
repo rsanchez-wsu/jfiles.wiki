@@ -1,4 +1,5 @@
 ## Team Members
+* NAME - Slack/GitHub ID - Job Title
 * Christopher Adams - christofo  [The Genius]
 * Brian Denlinger - bdenlinger  [The other one]
 * Alexander Magill - DarthPacer [President Harambe]
