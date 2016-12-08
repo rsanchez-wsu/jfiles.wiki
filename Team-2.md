@@ -6,6 +6,12 @@
 * Michael Morath -MichaelMorath [The new guy]
 * Tyler Trippel - tytrip [The Intern]
 
+## Team Members
+|Name              | Slack/GitHub User ID | Job Title |
+|------------------|----------------------|-----------|
+|Christopher Adams |Christopho            |The Genius |
+
+
 Suggestions for improvement
 
 1. Better documentation for issues. We need to go into more detail and specifics about each issue to make it clear what needs to be done.
