@@ -23,6 +23,7 @@
     1. [XML Data Struct](https://github.com/rsanchez-wsu/jfiles/wiki/XML-data-struct)
     1. [File Tag Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/File-Tag---Data-Structure)
     1. [Caching Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/Caching-Table-Structure)
+    1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
   1. End of Semester Wrap-up
     1. [Reflections](https://github.com/rsanchez-wsu/jfiles/wiki/Reflections)
     1. [Future Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Future-Ideas)
@@ -45,4 +46,3 @@
   1. [GUI Prototype](https://github.com/rsanchez-wsu/jfiles/wiki/Client-Side-GUI-Prototype-Info)
   1. [Next Semester Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Next-Semester-Ideas)
 1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
-1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
