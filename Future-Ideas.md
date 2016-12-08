@@ -9,6 +9,7 @@ This is where Team 2 have worked together to come up with some ideas that could 
 - Client authentication (Username/Password)
 - Permissions
 - GUI color scheme
+ - As of now, the GUI is still under development and a theme has not yet been put in place. This sort of piggy backs off of 'Having custom themes'. Having a unique look by default, would be kind of interesting.
 - File size limitations (upload restrictions)
 - File type restrictions
 - Public files/file sharing
