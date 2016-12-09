@@ -25,7 +25,7 @@
     1. [Caching Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/Caching-Table-Structure) 
     1. [Error Logging] (https://github.com/rsanchez-wsu/jfiles/wiki/Error-Logging)
     1. [File Tag Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/File-Tag---Data-Structure)  
-    1. [Log4J] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j)
+    1. [Log4J2] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j2)
     1. [REST API] (https://github.com/rsanchez-wsu/jfiles/wiki/REST-API)
     1. [XML Data Struct](https://github.com/rsanchez-wsu/jfiles/wiki/XML-data-struct)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
