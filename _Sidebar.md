@@ -7,6 +7,7 @@
       1. [getFile] (https://github.com/rsanchez-wsu/jfiles/wiki/getFile)
     1. JFiles Client
       1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
+      1. [fileSendCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileSendCommand)
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
     1. [Network Utilities] (https://github.com/rsanchez-wsu/jfiles/wiki/Network-Utilities)
