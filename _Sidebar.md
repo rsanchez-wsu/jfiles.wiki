@@ -1,6 +1,9 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
 1. [Team 1](https://github.com/rsanchez-wsu/jfiles/wiki/Team-1)
   1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
+  1. Methods
+    1. JFilesServer
+    1. JFiles Client
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
     1. [Network Utilities] (https://github.com/rsanchez-wsu/jfiles/wiki/Network-Utilities)
