@@ -26,6 +26,9 @@ _**Slack:**_ cunningham124
 
 ~~~~~BIG BUTTON TO DESTROY THE ENTIRE SYSTEM!!~~~~~~
 
+**Note to next team**
+This branch has a lot of features that will definitely need to be tested more to find any issues. We started off by adding a lot of things and ended up not having enough time to test it all thoroughly. A good place to start will be reading through our code and then possibly setting up some test plans to make sure it is all working how it should be. We have listed some ideas for possible features that could be added below. Also, feel free to shoot an email to us if you are unsure of anything we have added.
+
 **Ideas for what's next** 
 * Retool of the custom packets: It is not currently integrated well.
 * Be able to run the checksums on packets: This would increase the time for handling request by not rejecting the whole file. 
