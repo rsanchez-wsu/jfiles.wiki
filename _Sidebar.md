@@ -3,6 +3,7 @@
   1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
   1. Methods
     1. JFilesServer
+      1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
     1. JFiles Client
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
