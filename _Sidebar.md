@@ -4,6 +4,7 @@
   1. Methods
     1. JFilesServer
       1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
+      1. [getFile] (https://github.com/rsanchez-wsu/jfiles/wiki/getFile)
     1. JFiles Client
   1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
   1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
