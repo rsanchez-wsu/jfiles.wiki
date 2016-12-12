@@ -38,7 +38,7 @@
     1. [XML Data Struct](https://github.com/rsanchez-wsu/jfiles/wiki/XML-data-struct)
 1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
 1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
-  1. [Java Core](https://github.com/rsanchez-wsu/jfiles/wiki/Java-Core)
+  1. [Java Core](https://github.com/rsanchez-wsu/jfiles/wiki/Java-Core)  
     1.[Argument and Arguments](https://github.com/rsanchez-wsu/jfiles/wiki/Argument-and-Arguments)
   1. [List Function](https://github.com/rsanchez-wsu/jfiles/wiki/List-Function)
   1. [Search Function](https://github.com/rsanchez-wsu/jfiles/wiki/Search-Function)
