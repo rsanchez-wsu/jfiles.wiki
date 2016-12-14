@@ -13,3 +13,5 @@ This is where Team 2 have worked together to come up with some ideas that could 
 - File size limitations (upload restrictions)
 - File type restrictions
 - Public files/file sharing
+- Outputting error messages when curse words are inputted. Outputting a funny message, similar to Siri.
+ - This is more of just an amusement feature, be hilarious if we had an array of strings, each containing funny message, and each time the user enters a curse word; we pick a random integer and output a message.
