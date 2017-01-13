@@ -49,9 +49,9 @@ Brew:
 
 ### Linux
 
-Ubuntu: 
+Debian, Ubuntu, derivatives, and other apt-based distributions: 
 
-* `sudo apt-get install ant`
+* `sudo apt-get install ant ivy`
 
 Red Hat:
 
@@ -63,7 +63,7 @@ Arch:
 
 ## Install Ivy
 
-Make sure that you have Ivy installed before running. Please see the [Ivy Install] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy) page for instructions.
+Make sure that you have Ivy installed before running. Please see the [Ivy Install] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy) page for instructions.  For Linux, you can likely install Ivy from your distribution's packages.  See the previous section for details.
 
 ## Running
 
