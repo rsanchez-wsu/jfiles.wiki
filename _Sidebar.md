@@ -1,4 +1,8 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
+1. [Development Environment] (https://github.com/rsanchez-wsu/jfiles/wiki/Development-Environment)
+  1. [Ant] (https://github.com/rsanchez-wsu/jfiles/wiki/CLI-Ant)
+  1. [Ivy] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy)
+  1. [Eclipse Plugins] (https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
 1. [Team 1](https://github.com/rsanchez-wsu/jfiles/wiki/Team-1)
   1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
   1. Methods
