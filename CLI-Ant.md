@@ -61,6 +61,10 @@ Arch:
 
 * `pacman -S apache-ant`
 
+## Install Ivy
+
+Make sure that you have Ivy installed before running. Please see the [Ivy Install] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy) page for instructions.
+
 ## Running
 
 The following is the same for all platforms. Change directory to the root of the project folder and run the command `ant`. If you do not have Ivy installed yet, it will most likely give you an error. Please see the [Ivy Install] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy) page for instructions.
