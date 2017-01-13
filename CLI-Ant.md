@@ -30,7 +30,7 @@ In the new window, click `New` and enter in the path to the bin folder of your A
 
 Next we want to add the System Variable `ANT_HOME`. Click the bottom `New...` and set the Variable name to `ANT_HOME` and the Variable value to the path of your Ant directory. In the case of this guide, the path should be `C:\apache-ant-1.9.8`. Click `OK`.
 
-![]http://i.imgur.com/L7rHZzm.png)
+![](http://i.imgur.com/L7rHZzm.png)
 
 The last thing is new need to add a `JAVA_HOME` variable. This path may vary from PC to PC. Check `C:\Program Files\Java` for a JDK 1.8 folder. My computer has `jdk1.8.0_73` (MUST be a JDK, not JRE) so my path is `C:\Program Files\Java\jdk1.8.0_73`. Once you have the path, click the bottom `New...` and set the variable name to `JAVA_HOME` and the variable value to your folder path (for me it's `C:\Program Files\Java\jdk1.8.0_73`). 
 
