@@ -1,4 +1,4 @@
-[Ivy] (http://ant.apache.org/ivy/) is a dependency manager. You are able to list required software packages and Ivy will automatically download the packages when ran (or when you build from [Ant] (https://github.com/rsanchez-wsu/jfiles/wiki/CLI-Ant)).
+[Ivy] (http://ant.apache.org/ivy/) is a dependency manager. You are able to list required software packages and Ivy will automatically download the packages when ran.
 
 ## Install
 
