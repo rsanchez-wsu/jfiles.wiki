@@ -17,8 +17,6 @@ Private:
 
 ### Functions
 
-Public:
-
 #### + String getArgument()
 
 Returns the String value of the argument.
