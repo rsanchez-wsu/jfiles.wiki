@@ -7,7 +7,20 @@ Jalen Shell      || shell.21@wright.edu    || thugmunch
 Brett Worley     || bworley                || ChronoAnomaly  
 //Dominic Maddalena || maddalena.2@wright.edu || dmaddalena   (No longer a member)
 
-#Guidelines
+## Pages
+
+[[Team 4|Team-4]]
+
+1. [[Java Core|Java-Core]]
+  1. [[Argument and Arguments|Argument-and-Arguments]]
+  1. [[CommandLine]]
+  1. [[CommandParser]]
+1. [[List Function|List-Function]]
+1. [[Search Function|Search-Function]]
+  1. [[Glob Patterns|Glob-Pattern-Search]]
+1. [[Command Structure Expansion Ideas|Command-Structure-Expansion-Ideas]]
+
+# Guidelines
 * Wiki page of high level concepts
 * Team rep for cooperation
 * Proper javadoc and useful comments in code
