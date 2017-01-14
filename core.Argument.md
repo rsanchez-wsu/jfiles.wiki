@@ -7,7 +7,7 @@ A single argument for a given command. Used in conjunction with [[Arguments|core
 
 Parameters:
 
-* argument - The argument string
+* `argument` - The argument string
 
 ### Member Variables
 
