@@ -1,0 +1,1 @@
+Instructions for cloning the repository with Eclipse
