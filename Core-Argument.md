@@ -27,3 +27,6 @@ Returns the String value of the argument.
 
 Returns the string version of the argument.
 
+### Related
+
+* [[Argument-and-Arguments]]
