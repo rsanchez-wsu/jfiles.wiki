@@ -6,6 +6,11 @@ Currently supported commands:
 * `find <filename>`
 * `findr <filename>`
 
+Configs:
+
+* `maxThreads` - Default 10
+* `Port` - Default 9786
+
 ## Classes
 
 * [[JFilesServer|server.jfilessserver]]
