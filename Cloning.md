@@ -1,5 +1,7 @@
 # Instructions for cloning the repository with Eclipse
 
+## Cloning using HTTPS
+
 Click the button that looks like a bunch of different windows with a + icon in the corner found in the top right corner of the Eclipse window as shown below. This button allows you to open a different perspective.
 
 ![](http://i.imgur.com/XfpnzNm.png)
@@ -25,3 +27,7 @@ On the next screen choose the directory you which to save the repository on your
 ![](http://i.imgur.com/18bulTV.png)
 
 You should now see the jfiles repository listed in the Repositories panel. You can now switch back to the regular Java perspective.
+
+## Cloning using SSH
+
+Comming soon
