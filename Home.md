@@ -40,7 +40,7 @@ Connected: Socket[addr=localhost/127.0.0.1,port=9786,localport=52438]
 /home/gnome/workspace/jfiles/.checkstyle.xml
 ```
 
-For more information about commands, please see [[here|server-jfilesserver]]
+For more information about commands, please see [[here|server.JFilesServer]]
 
 ## Development
 
