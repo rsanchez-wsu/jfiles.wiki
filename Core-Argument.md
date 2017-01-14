@@ -11,7 +11,7 @@ Argument(String argument)
 
 ### Member Variables
 
-Public:
+Private:
 
 * `String Argument` - The stored value of the argument
 
