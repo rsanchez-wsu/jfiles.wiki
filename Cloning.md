@@ -33,4 +33,4 @@ You should now see the jfiles repository listed in the Repositories panel. You c
 
 ## Cloning using SSH
 
-Comming soon
+Coming soon
