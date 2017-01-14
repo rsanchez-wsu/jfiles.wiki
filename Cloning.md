@@ -1,7 +1,7 @@
 # Instructions for cloning the repository with Eclipse
 
-* [HTTPS](#cloning-using-https)
-* [SSH](#cloning-using-ssh)
+* [HTTPS](https://github.com/rsanchez-wsu/jfiles/wiki/Cloning#cloning-using-https)
+* [SSH](https://github.com/rsanchez-wsu/jfiles/wiki/Cloning#cloning-using-ssh)
 
 ## Cloning using HTTPS
 
