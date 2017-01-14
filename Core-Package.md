@@ -5,9 +5,9 @@ Also see: [[Java-Core]].
 
 ## Classes
 
-* [[Argument|core-argument]]
-* [[Arguments|core-arguments]]
-* [[List|core-list]]
+* [[Argument|core.argument]]
+* [[Arguments|core.arguments]]
+* [[List|core.list]]
 
 ## Contributors
 
