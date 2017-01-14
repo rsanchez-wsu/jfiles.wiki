@@ -1,67 +1,65 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
-1. [Development Environment] (https://github.com/rsanchez-wsu/jfiles/wiki/Development-Environment)
-  1. [Ant] (https://github.com/rsanchez-wsu/jfiles/wiki/CLI-Ant)
-  1. [Ivy] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy)
-  1. [Eclipse Plugins] (https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
-  1. [Cloning] (https://github.com/rsanchez-wsu/jfiles/wiki/Cloning)
-1. [Team 1](https://github.com/rsanchez-wsu/jfiles/wiki/Team-1)
-  1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
+1. [[Development Environment|Development-Environment]]
+  1. [[Ant|CLI-Ant]]
+  1. [[Ivy]]
+  1. [[Eclipse Plugins|Eclipse-Plugins]]
+  1. [[Cloning]]
+1. [[Team 1|Team-1]]
   1. Methods
     1. JFilesServer
-      1. [sendFile] (https://github.com/rsanchez-wsu/jfiles/wiki/sendFile)
-      1. [getFile] (https://github.com/rsanchez-wsu/jfiles/wiki/getFile)
+      1. [[sendFile]]
+      1. [[getFile]]
     1. JFiles Client
-      1. [fileCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileCommand)
-      1. [fileSendCommand] (https://github.com/rsanchez-wsu/jfiles/wiki/fileSendCommand)
-      1. [getFileName] (https://github.com/rsanchez-wsu/jfiles/wiki/getFileName)
-  1. [Checksum Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Guide)
-  1. [Networking Guide] (https://github.com/rsanchez-wsu/jfiles/wiki/Networking-Guide)
-    1. [Network Utilities] (https://github.com/rsanchez-wsu/jfiles/wiki/Network-Utilities)
-    1. [Package SocketManager] (https://github.com/rsanchez-wsu/jfiles/wiki/Package-SocketManager)
+      1. [[fileCommand]]
+      1. [[fileSendCommand]]
+      1. [[getFileName]]
+  1. [[Checksum Guide|Checksum-Guide]]
+  1. [[Networking Guide|Networking-Guide]]
+    1. [[Network Utilities|Network-Utilities]]
+    1. [[Package SocketManager|Package-SocketManager]]
  1. Test Plans
-    1. [File Transfer] (https://github.com/rsanchez-wsu/jfiles/wiki/Test-Plan:-File-Transfer)
-    1. [Checksum Test] (https://github.com/rsanchez-wsu/jfiles/wiki/Checksum-Test)
-    1. [Thread Management Test] (https://github.com/rsanchez-wsu/jfiles/wiki/Thread-Management-Test)
- 1. [Remote Objects] (https://github.com/rsanchez-wsu/jfiles/wiki/Remote-Objects)
-    1. [RMI Overview] (https://github.com/rsanchez-wsu/jfiles/wiki/Overview-of-RMI-Interfaces-and-Classes)
-    1. [Implementing a Remote Interface] (https://github.com/rsanchez-wsu/jfiles/wiki/Implementing-a-Remote-Interface)
-    1. [Parameter Passing in Remote Method Invocation] (https://github.com/rsanchez-wsu/jfiles/wiki/Parameter-Passing-in-Remote-Method-Invocation)
-    1. [Locating Remote Objects] (https://github.com/rsanchez-wsu/jfiles/wiki/Locating-Remote-Objects)
-    1. [Remote Server-Client Programs] (https://github.com/rsanchez-wsu/jfiles/wiki/Remote-Server-Client-Programs)
-1. [Team 2](https://github.com/rsanchez-wsu/jfiles/wiki/Team-2)
+    1. [[File Transfer|Test-Plan:-File-Transfer]]
+    1. [[Checksum Test|Checksum-Test]]
+    1. [[Thread Management Test|Thread-Management-Test]]
+ 1. [[Remote Objects|Remote-Objects]]
+    1. [[RMI Overview|Overview-of-RMI-Interfaces-and-Classes]]
+    1. [[Implementing a Remote Interface|Implementing-a-Remote-Interface]]
+    1. [[Parameter Passing in Remote Method Invocation|Parameter-Passing-in-Remote-Method-Invocation]]
+    1. [[Locating Remote Objects|Locating-Remote-Objects]]
+    1. [[Remote Server-Client Program|Remote-Server-Client-Programs]]
+1. [[Team 2|Team-2]]
   1. End of Semester Wrap-up
-    1. [Future Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Future-Ideas)
-    1. [Process Improvements] (https://github.com/rsanchez-wsu/jfiles/wiki/Process-Improvements)
-    1. [Reflections](https://github.com/rsanchez-wsu/jfiles/wiki/Reflections)
+    1. [[Future Ideas|Future-Ideas]]
+    1. [[Process Improvements|Process-Improvements]]
+    1. [[Reflections]]
   1. Expanding on Ideas
-    1. [Authentication](https://github.com/rsanchez-wsu/jfiles/wiki/Authentication-Methods)
-    1. [Caching Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/Caching-Table-Structure) 
-    1. [Error Logging] (https://github.com/rsanchez-wsu/jfiles/wiki/Error-Logging)
-    1. [File Tag Data Struct] (https://github.com/rsanchez-wsu/jfiles/wiki/File-Tag---Data-Structure)  
-    1. [Log4J2] (https://github.com/rsanchez-wsu/jfiles/wiki/log4j2)
-    1. [REST API] (https://github.com/rsanchez-wsu/jfiles/wiki/REST-API)
-    1. [XML Data Struct](https://github.com/rsanchez-wsu/jfiles/wiki/XML-data-struct)
-1. [Team 3](https://github.com/rsanchez-wsu/jfiles/wiki/Team-3)
-1. [Team 4](https://github.com/rsanchez-wsu/jfiles/wiki/Team-4)
-  1. [Java Core](https://github.com/rsanchez-wsu/jfiles/wiki/Java-Core)
-    1. [Argument and Arguments](https://github.com/rsanchez-wsu/jfiles/wiki/Argument-and-Arguments)
-    1. [CommandLine](https://github.com/rsanchez-wsu/jfiles/wiki/CommandLine)
-    1. [CommandParser](https://github.com/rsanchez-wsu/jfiles/wiki/CommandParser)
-  1. [List Function](https://github.com/rsanchez-wsu/jfiles/wiki/List-Function)
-  1. [Search Function](https://github.com/rsanchez-wsu/jfiles/wiki/Search-Function)
-    1. [Glob Patterns](https://github.com/rsanchez-wsu/jfiles/wiki/Glob-Pattern-Search)
-  1. [Command Structure Expansion Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Command-Structure-Expansion-Ideas)
-1. [Team 5](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5)
-  1. [Team 5 Policies](https://github.com/rsanchez-wsu/jfiles/wiki/Team-5-Policies)
-  1. [The File API](https://github.com/rsanchez-wsu/jfiles/wiki/T-5:File API)
-1. [Team 6](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6)
-  1. [Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Team-6-Ideas)
-  1. [Client Side GUI Features](https://github.com/rsanchez-wsu/jfiles/wiki/Features)
-    1. [User Privileges](https://github.com/rsanchez-wsu/jfiles/wiki/User-Privileges)
-    1. [Audit Logging](https://github.com/rsanchez-wsu/jfiles/wiki/Audit-Logging)
-    1. [Handling Exceptions in JavaFX](https://github.com/rsanchez-wsu/jfiles/wiki/Handling-Exceptions-in-JavaFX)
-  1. [GUI Prototype](https://github.com/rsanchez-wsu/jfiles/wiki/Client-Side-GUI-Prototype-Info)
-  1. [Next Semester Ideas](https://github.com/rsanchez-wsu/jfiles/wiki/Next-Semester-Ideas)
-  1. [Final Thoughts](https://github.com/rsanchez-wsu/jfiles/wiki/Final-Thoughts)
-1. [Telnet & NetCat] (https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat)
-1. [Pushing Procedure] (https://github.com/rsanchez-wsu/jfiles/wiki/Pushing-to-Remote-Branches-Procedure)
+    1. [[Authentication|Authentication-Methods]]
+    1. [[Caching Data Struct|Caching-Table-Structure]]
+    1. [[Error Logging|Error-Logging]]
+    1. [[File Tag Data Struct|File-Tag---Data-Structure]]
+    1. [[Log4J2]]
+    1. [[REST API|REST-API]]
+    1. [[XML Data Struct|XML-data-struct]]
+1. [[Team 3|Team-3]]
+1. [[Team 4|Team-4]]
+  1. [[Java Core|Java-Core]]
+    1. [[Argument and Arguments|Argument-and-Arguments]]
+    1. [[CommandLine]]
+    1. [[CommandParser]]
+  1. [[List Function|List-Function]]
+  1. [[Search Function|Search-Function]]
+    1. [[Glob Patterns|Glob-Pattern-Search]]
+  1. [[Command Structure Expansion Ideas|Command-Structure-Expansion-Ideas]]
+1. [[Team 5|Team-5]]
+  1. [[Team 5 Policies|Team-5-Policies]]
+1. [[Team 6|Team-6]]
+  1. [[Ideas|Team-6-Ideas]]
+  1. [[Client Side GUI Features|Features]]
+    1. [[User Privileges|User-Privileges]]
+    1. [[Audit Logging|Audit-Logging]]
+    1. [[Handling Exceptions in JavaFX|Handling-Exceptions-in-JavaFX]]
+  1. [[GUI Prototype|Client-Side-GUI-Prototype-Info]]
+  1. [[Next Semester Ideas|Next-Semester-Ideas]]
+  1. [[Final Thoughts|Final-Thoughts]]
+1. [[Telnet & NetCat|Windows-10-Telnet-&-NetCat]]
+1. [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
