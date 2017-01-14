@@ -37,6 +37,14 @@ Private:
 
 Creates a new JFilesServer on member variable `PORT`.
 
+#### + synchronized void handle(int id, String input)
+
+Handles an incoming message from a client. The `id` is the id of the client, which comes from [[JFilesServerThread|server.jfilesserverthread]].getid(). `input` is the message from the client.
+
+#### + synchronized void remove(int id)
+
+Removes and terminates a client. The `id` is the id of the client, which comes from [[JFilesServerThread|server.jfilesserverthread]].getid().
+
 #### + void run()
 
 While true, wait for a client to connect. When a new connection is established, addThread() is called.
@@ -52,6 +60,10 @@ Checks to make sure `command` has at least one argument.
 #### + static String sendPath()
 
 Returns the system.getProperties("user.dir").
+
+#### - void addThread(Socket socket)
+
+Initiates a new client thread and starts it.
 
 #### - void setup() throws IOException
 
