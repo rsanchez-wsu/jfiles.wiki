@@ -4,6 +4,9 @@ A single argument for a given command. Used in conjunction with [[Arguments|core
 ### Constructors
 
 #### + Argument(String argument)
+
+Parameters:
+
 * argument - The argument string
 
 ### Member Variables
