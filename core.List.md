@@ -1,5 +1,7 @@
 Sends a list of files in a directory to the given client.
 
+Package: [[core|core-package]]
+
 ### Example Usage
 
 ``` Java
