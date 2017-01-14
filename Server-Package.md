@@ -13,8 +13,8 @@ Configs:
 
 ## Classes
 
-* [[JFilesServer|server.jfilessserver]]
-* [[JFilesServerThread|server.jfilesserverthread]]
+* [[JFilesServer|server.JFilesServer]]
+* [[JFilesServerThread|server.JFilesServerThread]]
 
 ## Contributors
 
