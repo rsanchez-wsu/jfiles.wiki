@@ -1,5 +1,11 @@
 # Team 5
 
+## Pages
+
+[[Team 5|Team-5]]
+  
+1. [[Team 5 Policies|Team-5-Policies]]
+
 ## Goal
 Team 5's goal is to make the overall system as <b>Modular</b> and <b>Flexible</b> as possible, while maintaining the back-end's <b>Relevance</b> and <b>Stability</b>.
 
