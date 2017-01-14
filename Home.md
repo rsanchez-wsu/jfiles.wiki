@@ -10,7 +10,7 @@ The default hostname is `localhost` and the default port is `9768`.
 ![](http://i.imgur.com/gwK8MT9.png)
 
 The GUI is still a work in progress. You are able to:
-* view example files and example folders
+* View example files and example folders
 * Click the files and folders
 
 ### Commandline
