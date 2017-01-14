@@ -3,11 +3,8 @@ A single argument for a given command. Used in conjunction with [[Arguments|core
 
 ### Constructors
 
-```
-@param argument
-    The argument string
-Argument(String argument)
-```
+#### + Argument(String argument)
+* argument - The argument string
 
 ### Member Variables
 
@@ -19,6 +16,11 @@ Private:
 
 Public:
 
-* `String getArgument()` - Returns the String value of the argument.
-* `String toString()` - Returns the string version of the argument.
+#### + String getArgument()
+
+Returns the String value of the argument.
+
+#### + String toString()
+
+Returns the string version of the argument.
 
