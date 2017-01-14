@@ -1,5 +1,5 @@
 
-A single argument for a given command. Used in conjunction with [[Arguments|core-arguments]].
+A single argument for a given command. Used in conjunction with [[Arguments|core.arguments]].
 
 ### Constructors
 
