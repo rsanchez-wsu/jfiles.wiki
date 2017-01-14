@@ -24,6 +24,35 @@ _**Email:**_ cunningham.124@wright.edu
 _**GitHub:**_ cunningham124
 _**Slack:**_ cunningham124
 
+## Pages
+
+[[Team 1|Team-1]]
+
+1. Methods
+  1. JFilesServer
+    1. [[sendFile]]
+    1. [[getFile]]
+  1. JFiles Client
+    1. [[fileCommand]]
+    1. [[fileSendCommand]]
+    1. [[getFileName]]
+1. [[Checksum Guide|Checksum-Guide]]
+1. [[Networking Guide|Networking-Guide]]
+  1. [[Network Utilities|Network-Utilities]]
+  1. [[Package SocketManager|Package-SocketManager]]
+1. Test Plans
+  1. [[File Transfer|Test-Plan:-File-Transfer]]
+  1. [[Checksum Test|Checksum-Test]]
+  1. [[Thread Management Test|Thread-Management-Test]]
+1. [[Remote Objects|Remote-Objects]]
+  1. [[RMI Overview|Overview-of-RMI-Interfaces-and-Classes]]
+  1. [[Implementing a Remote Interface|Implementing-a-Remote-Interface]]
+  1. [[Parameter Passing in Remote Method Invocation|Parameter-Passing-in-Remote-Method-Invocation]]
+  1. [[Locating Remote Objects|Locating-Remote-Objects]]
+  1. [[Remote Server-Client Program|Remote-Server-Client-Programs]]
+
+## Information
+
 ~~~~~BIG BUTTON TO DESTROY THE ENTIRE SYSTEM!!~~~~~~
 
 **Note to next team**        
