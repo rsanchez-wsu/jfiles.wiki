@@ -11,3 +11,4 @@ Before you can start development of the project, it is recommended to install th
  * Check Style 
  * Eclipse DTP
  * FindBugs
+* [Cloning] (https://github.com/rsanchez-wsu/jfiles/wiki/Cloning)
