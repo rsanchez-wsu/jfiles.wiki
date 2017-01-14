@@ -1,4 +1,4 @@
-A list of [[Argument|core-argument]]s. This list makes up one command.
+A list of [[Argument|core.argument]]s. This list makes up one command.
 
 ### Example Usage
 
