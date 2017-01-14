@@ -1,5 +1,7 @@
 A list of [[Argument|core.argument]]s. This list makes up one command.
 
+Package: [[core|core-package]]
+
 ### Example Usage
 
 Command: "find \*.xml"
