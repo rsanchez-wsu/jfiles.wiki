@@ -1,5 +1,8 @@
 # Instructions for cloning the repository with Eclipse
 
+* [HTTPS](#cloning-using-https)
+* [SSH](#cloning-using-ssh)
+
 ## Cloning using HTTPS
 
 Click the button that looks like a bunch of different windows with a + icon in the corner found in the top right corner of the Eclipse window as shown below. This button allows you to open a different perspective.
