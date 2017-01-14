@@ -2,7 +2,7 @@
 
 Click the button that looks like a bunch of different windows with a + icon in the corner found in the top right corner of the Eclipse window as shown below. This button allows you to open a different perspective.
 
-![](http://i.imgur.com/AvQz8WF.png)
+![](http://i.imgur.com/XfpnzNm.png)
 
 This will open a small window with a list of perspectives, choose Git from this list.
 
@@ -10,7 +10,7 @@ This will open a small window with a list of perspectives, choose Git from this 
 
 This will rearrange your workspace an open some different panels. Click on "Clone a Git Repository", if this option doesn't appear for you, you can click on the gold cylinder with a blue arrow above in the toolbar.
 
-![](http://i.imgur.com/57n8NDU.png)
+![](http://i.imgur.com/38IIOSh.png)
 
 Another window will open. Copy and paste the following link, `https://github.com/rsanchez-wsu/jfiles.git` into the field that says URI. You will then need to input your Github username and password into the fields `User` and `Password`. 
 
