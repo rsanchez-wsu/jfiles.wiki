@@ -28,3 +28,16 @@
 **Slack ID:** w012bwh  
 
 ***
+
+## Pages
+
+[[Team 6|Team-6]]
+
+1. [[Ideas|Team-6-Ideas]]
+1. [[Client Side GUI Features|Features]]
+  1. [[User Privileges|User-Privileges]]
+  1. [[Audit Logging|Audit-Logging]]
+  1. [[Handling Exceptions in JavaFX|Handling-Exceptions-in-JavaFX]]
+1. [[GUI Prototype|Client-Side-GUI-Prototype-Info]]
+1. [[Next Semester Ideas|Next-Semester-Ideas]]
+1. [[Final Thoughts|Final-Thoughts]]
