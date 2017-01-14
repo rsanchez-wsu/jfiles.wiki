@@ -3,6 +3,7 @@
   1. [Ant] (https://github.com/rsanchez-wsu/jfiles/wiki/CLI-Ant)
   1. [Ivy] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy)
   1. [Eclipse Plugins] (https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
+  1. [Cloning] (https://github.com/rsanchez-wsu/jfiles/wiki/Cloning)
 1. [Team 1](https://github.com/rsanchez-wsu/jfiles/wiki/Team-1)
   1. [Guidelines] (https://github.com/rsanchez-wsu/jfiles/wiki/Table-1-Guidlines)
   1. Methods
