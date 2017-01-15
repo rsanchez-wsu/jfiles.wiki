@@ -17,7 +17,7 @@ In the Git view in Eclipse right click your branch and select Pull. This collect
 If any conflicts occur you will get a message about it and your project files will contain a red double diamond. After you finish cussing you will need to manually resolve the conflicts. You may need to contact other team members to help untangle the mess. After you have resolved the conflict begin again at step 1.
 6. Push.
 In the Git view in Eclipse right click your branch and select "Push to Upstream".
-Warning: No not Push unless you have pulled, resolved any conflicts and received a Successful Build from an ant clean test. Otherwise you could be pushing garbage.
+Warning: Do not Push unless you have pulled, resolved any conflicts and received a Successful Build from an ant clean test. Otherwise you could be pushing garbage.
 Remember:
 “Garbage in, garbage out!”
 --Oscar the Grouch, Muppet, Computer Scientist, and Garbage Enthusiast.
