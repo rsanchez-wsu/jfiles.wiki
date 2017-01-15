@@ -5,6 +5,7 @@
   1. [[Eclipse Plugins|Eclipse-Plugins]]
 1. [[Development Workflow|Development-Workflow]]
   1. [[Cloning]]
+  1. [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
 1. Packages
     1. [[core|core-package]]
         1. [[Argument|core.Argument]]
@@ -32,4 +33,3 @@
 1. [[Team 5|Team-5]]
 1. [[Team 6|Team-6]]
 1. [[Telnet & NetCat|Windows-10-Telnet-&-NetCat]]
-1. [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
