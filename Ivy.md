@@ -16,9 +16,15 @@ Done! Much easier than Ant.
 
 ### Mac
 
-Brew:
+Download Ivy:
 
-* `brew install ivy`
+http://apache.cs.utah.edu//ant/ivy/2.4.0/apache-ivy-2.4.0-bin.zip
+
+If Ant came pre-installed, then it is likely here:
+
+`usr/share/java`
+
+Either way, locate the /lib folder within your Apache Ant install directory and place ivy-2.4.0.jar inside that directory
 
 ### Linux
 
