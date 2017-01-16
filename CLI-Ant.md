@@ -52,10 +52,12 @@ If Ant is already installed, the older version should be cool.
 * Open .bash_profile in the root directory
 * Run  open ~/.bash_profile in Terminal to open in TextEdit
 * Add the following lines to the file:
+```
 `ANT_HOME=/apache-install-dir/apache-ant-version
 ANT_OPTS="-Xms256M -Xmx512M"
 PATH=$PATH:$HOME/bin:$ANT_HOME/bin
 export ANT_HOME ANT_OPTS PATH`
+```
 
 ### Linux
 
