@@ -46,7 +46,7 @@ Open up a new Command Prompt (Press the `Windows` key and type `cmd` and select 
 
 Note that older versions of Macbook shipped with Ant installed. To see if you already have it, run ant -v in Terminal
 
-If Ant is already installed, the older version should be cool. 
+If Ant is already installed, the older version should be cool. Otherwise...
 
 * ant download http://apache.mirrors.ionfish.org//ant/binaries/apache-ant-1.9.6-bin.zip
 * Open .bash_profile in the root directory
