@@ -5,6 +5,7 @@
   1. [[Eclipse Plugins|Eclipse-Plugins]]
 1. [[Development Workflow|Development-Workflow]]
   1. [[Cloning]]
+  1. [[Branching]]
   1. [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
 1. Packages
     1. [[core|core-package]]
