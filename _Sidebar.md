@@ -34,5 +34,4 @@
 1. [[Team 4|Team-4]]
 1. [[Team 5|Team-5]]
 1. [[Team 6|Team-6]]
-1. [[Team 11|Team-11]]
 1. [[Telnet & NetCat|Windows-10-Telnet-&-NetCat]]
