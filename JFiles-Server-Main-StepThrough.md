@@ -13,6 +13,6 @@ The main method calls the JFilesServer Creation method with a the value of the c
 2. Log a "maximum number of threads"  from the config file(default 10). There is no indication that this does anything outside the setup method and in fact the number of possible clients appears to be 50.
 3. Run the start() method.
 
-##start
+##start()
 1. Start a new thread that will run the run() method of JFIlesServer object.
 1. The initial thread will now halt.
