@@ -6,3 +6,9 @@ The main method calls the JFilesServer Creation method with a the value of the c
 1. This method will start a new socket on the PORT port (9786) the socket is stored in the socket variable which is local to this instance of JFilesServer. Note that there can only be one instance of JFIlesServer, since they all use the same socket. 
 1. Run the CreateXml() method which prints some code to the console and doesn't do anything to affect the main program currently.
 1. Run the setup() method
+
+##setup()
+
+1. Look in various for a server config file. In the current build no file exists in any of these places so the default values will be used.
+2. Log a "maximum number of threads"  from the config file(default 10). There is non indication that this does anything outside the setup method and in fact the number of possible clients appears to be 50.
+3. Run the start() method.
