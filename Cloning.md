@@ -30,7 +30,3 @@ On the next screen choose the directory you which to save the repository on your
 ![](http://i.imgur.com/18bulTV.png)
 
 You should now see the jfiles repository listed in the Repositories panel. You can now switch back to the regular Java perspective.
-
-## Cloning using SSH
-
-Coming soon
