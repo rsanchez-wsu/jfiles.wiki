@@ -1,0 +1,2 @@
+##main()
+The main method calls the JFilesServer Creation method with a the value of the constant PORT (9786). In theory this would tell the new server where to listen for new contacts. In the current main build it does not; the creation method uses the constant PORT instead of the value passed to it.
