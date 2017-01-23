@@ -16,3 +16,6 @@ The main method calls the JFilesServer Creation method with a the value of the c
 ##start()
 1. Start a new thread that will run the run() method of JFIlesServer object.
 1. The initial thread will now halt.
+
+##run()
+1. Begin waiting for new contacts, which will be handled by the addthread(Socket socket) method.
