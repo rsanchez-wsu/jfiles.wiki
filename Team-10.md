@@ -6,6 +6,10 @@ Laurence Forshaw
 
 laurenceforshaw@gmail.com
 
+Cameron Fox
+
+fox.153@wright.edu
+
 Slack and github laurenceforshaw
 
 wasn't creative with names.
