@@ -10,5 +10,5 @@ The main method calls the JFilesServer Creation method with a the value of the c
 ##setup()
 
 1. Look in various for a server config file. In the current build no file exists in any of these places so the default values will be used.
-2. Log a "maximum number of threads"  from the config file(default 10). There is non indication that this does anything outside the setup method and in fact the number of possible clients appears to be 50.
+2. Log a "maximum number of threads"  from the config file(default 10). There is no indication that this does anything outside the setup method and in fact the number of possible clients appears to be 50.
 3. Run the start() method.
