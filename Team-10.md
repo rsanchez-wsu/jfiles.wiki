@@ -16,12 +16,13 @@
 **Cameron Fox**
 * fox.153@wright.edu
 ***
+
 ***
 **Scott Duberstein**
 * duberstein.4@wright.edu
 * Slack and github: inDuberitably
 * Also available with smoke signals
-***
+*
 ##Projects
 
 [[team 10/tutorials]]
