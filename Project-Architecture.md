@@ -36,7 +36,6 @@ This architecture is fine for now, but I'm not sure how well it expands to later
           > resources
             > images
             > config
-          > common
 ```
 
 * **client** - This package will contain all the core components of the client. The client should be able to completely function in the command line using the components in this package.
@@ -47,6 +46,6 @@ This architecture is fine for now, but I'm not sure how well it expands to later
 * **resources** - The base of this package will contain any resources that do not fall under one of the sub-packages.
 * **resources.images** - This package will contain any image files needed by the GUI components.
 * **resources.config** - This package will contain any of the config files needed by the server or client.
-* **common** - This package will contain any systems that are common between the client and server. Such as, XML handling and data structures to contain and represent a JFiles filesystem.
+* **core** - This package will contain any systems that are common between the client and server. Such as, XML handling and data structures to contain and represent a JFiles filesystem.
 
 This is just a preliminary write up for the architecture of the JFiles project and is subject to change.
