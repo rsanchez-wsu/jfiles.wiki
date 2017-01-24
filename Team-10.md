@@ -1,18 +1,21 @@
 ##Team 10
 
-Contact Listing
+### Contact Listing:
 
-Laurence Forshaw
+ **Laurence Forshaw**
+* laurenceforshaw@gmail.com
+* Slack and github: laurenceforshaw
+* wasn't creative with names.
 
-laurenceforshaw@gmail.com
+***
+**Luke Roberts**
+* lroberts108@gmail.com
+* Slack and github: lroberts108
 
-Cameron Fox
+***
+**Cameron Fox**
+* fox.153@wright.edu
 
-fox.153@wright.edu
-
-Slack and github laurenceforshaw
-
-wasn't creative with names.
 
 ##Projects
 
