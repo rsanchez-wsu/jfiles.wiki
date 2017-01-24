@@ -5,7 +5,7 @@ The main method calls the JFilesServer Creation method with a the value of the c
 
 ##JFilesServer Creation method
 
-1. Start a new socket on the PORT port (9786) the socket is stored in the socket variable which is local to this instance of JFilesServer. Note that there can only be one instance of JFIlesServer, since they all use the same socket. 
+1. Start a new socket on the PORT port (9786). The socket is stored in the socket variable which is local to this instance of JFilesServer. Note that there can only be one instance of JFIlesServer, since they all use the same socket. 
 1. Run the CreateXml() method which prints some code to the console and doesn't do anything to affect the main program currently.
 1. Run the setup() method
 
