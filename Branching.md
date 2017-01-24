@@ -15,3 +15,25 @@ For example, if you are wanting to add a search functionality to the client GUI 
 1. You are now ready to push your changes to the remote following the procedures documented in [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
 
 ## Eclipse
+1. Open Eclipse and enter the GIT view.
+
+ ![](http://i.imgur.com/ewpw2bl.png)
+
+1. Expand the project JFiles -> Branches -> Remote Tracking -> Right click master (or the branch you want to branch)
+1. Click "Create Branch"
+
+ ![](http://i.imgur.com/7kXEgul.png)
+
+1. Enter the name of the new branch you want to create.
+1. Select "Configure upstream for push and pull"
+
+ ![](http://i.imgur.com/F33eCI0.png)
+
+1. Click "Finish"
+
+### Now you will want to push your new branch to the remote repository 
+1. Right click the project root and select "Push to Upstream"
+     
+![](http://i.imgur.com/tVSwfQM.png)
+
+Note: You may need to login using your GIT credentials for the first push you make. 
