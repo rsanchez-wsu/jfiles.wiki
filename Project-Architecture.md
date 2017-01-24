@@ -1,25 +1,5 @@
 # Project Architecture
 
-## Current Project Structure
-
-```
-> src
-  > edu
-    > wright
-      > cs
-        > jfiles
-          > client
-          > common
-          > core
-          > gui
-            > img
-          > server
-```
-
-This architecture is fine for now, but I'm not sure how well it expands to later on in the project. Because of this I am proposing that we restructure some of the packages.
-
-## Proposed Architecture
-
 ```
 > src
   > edu
@@ -47,5 +27,3 @@ This architecture is fine for now, but I'm not sure how well it expands to later
 * **resources.images** - This package will contain any image files needed by the GUI components.
 * **resources.config** - This package will contain any of the config files needed by the server or client.
 * **core** - This package will contain any systems that are common between the client and server. Such as, XML handling and data structures to contain and represent a JFiles filesystem.
-
-This is just a preliminary write up for the architecture of the JFiles project and is subject to change.
