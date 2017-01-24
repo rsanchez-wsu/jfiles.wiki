@@ -7,6 +7,7 @@
   1. [[Cloning]]
   1. [[Branching]]
   1. [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
+  1. [[Switching Between Branches|Switching-Branches]]
 1. Packages
     1. [[Project Architecture|Project-Architecture]]
     1. [[core|core-package]]
