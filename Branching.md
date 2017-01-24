@@ -32,7 +32,8 @@ For example, if you are wanting to add a search functionality to the client GUI 
 1. Click "Finish"
 
 ### Now you will want to push your new branch to the remote repository 
-1. Right click the project root and select "Push to Upstream"
+1. Right click the project root and select "Push to Upstream" 
+NOTE: This will push all changes you have in your workspace so you may either want to just push your new branch or wait until you are at a stable state to push. 
      
 ![](http://i.imgur.com/tVSwfQM.png)
 
