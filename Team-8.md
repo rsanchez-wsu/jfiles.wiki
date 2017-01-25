@@ -16,9 +16,9 @@ Github ID:
 Slack ID:  
   
 Name: Jesse Liu  
-Email:  
-Github ID:  
-Slack ID:  
+Email:  liu.111@wright.edu
+Github ID:  w262jxl
+Slack ID:  w262jxl
   
 Name: Jason Marcum  
 Email:  
