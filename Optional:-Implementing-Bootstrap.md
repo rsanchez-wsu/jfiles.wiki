@@ -1,4 +1,3 @@
-# Optional: Implementing Bootstrap
 ## Overview of Bootstrap
 Bootstrap is one of the worlds most popular styling libraries for web development. We can use it to insure that our GUI is presented in a modern and professional manner.
 
