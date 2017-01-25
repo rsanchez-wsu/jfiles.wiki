@@ -1,8 +1,11 @@
 ### **Team 8 Information**  
   
 Name: Jordan Burkitt
+
 Email: burkitt.4@wright.edu
+
 Github ID: jdocnog
+
 Slack ID: jburkitt
   
 Name: Haneen Barri  
