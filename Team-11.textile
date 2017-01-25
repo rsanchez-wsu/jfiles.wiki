@@ -1,6 +1,6 @@
-**Team 11 -(WIP)**
+h1. **Team 11 Information**
 
-**Contact List**
+h2. **Contact List**
 
 **Name**: Cody Black 
 **Email**:black.144@wright.edu
