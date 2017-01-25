@@ -1,7 +1,7 @@
 #Team 11 -(WIP)
 
 
-[[Team Members|Team 11 Members]]
+#Team 11 Members
 
 **Name**: Cody Black 
 **Email**:black.144@wright.edu
