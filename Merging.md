@@ -1,6 +1,8 @@
 # Merging
 
-This page will detail the steps necessary to merge two branches together.
+This page will detail the steps necessary to merge two branches together. 
+
+(Sorry about some of the image being hard to read, the Table of Contents on the right shrinks the horizontal space that the page can take up and it compresses some of the wider images)
 
 Checkout the branch you wish to merge into. In this case we will be merging `master` into `Team12-M1`. Once you are on the right branch, right click the repository and select `Merge...`
 
