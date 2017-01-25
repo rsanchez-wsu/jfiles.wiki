@@ -8,4 +8,4 @@
 1. Check if there is room in clients array for a new client, if not print to console that the connection was refused. Do NOT close the connection or do anything to inform the client. [(Issue 249)](https://github.com/rsanchez-wsu/jfiles/issues/249)
 1. Create a new JfilesServerThread Object passing it the server object and the socket for the client.
 1. Run the open() method for the new JfilesServerThread  object.
-1. Run the start method for the new JfilesServerThread  object
+1. Run the start() method for the new JfilesServerThread  object. This is method iherited from the Thread class that will start the thread on JfilesServerThread's run() command.
