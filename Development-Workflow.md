@@ -1,4 +1,5 @@
 * [[Cloning]]
 * [[Branching]]
 * [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
-* [Switching Between Branches](Switching-Branches)
+* [[Switching Between Branches|Switching-Branches]]
+* [[Merging|Merging]]
