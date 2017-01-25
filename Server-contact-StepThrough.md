@@ -15,3 +15,10 @@
 1. JfilesServerThread extends Thread. RU nthe creation method for thread().
 1. Store the passed server object and the socket of the client.
 1. Get the Id of the client socket and store it in id.
+
+##open()
+
+1. Get the input and output streams for the socket.
+
+##JfilesServerThread run()
+1. Start listening for incoming data. This data is read using the readUTF() method then handled by the servers handle() method. The readUTF() method is not the same as the readline() method which can make communicating with telnot or netcat complicated.
