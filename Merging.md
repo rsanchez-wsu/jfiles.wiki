@@ -20,7 +20,7 @@ This will open up a window above that will show a compare view of the file. On t
 
 ![](http://i.imgur.com/SxQKFxa.png)
 
-This view shows the differences between the two versions of the file. This first example is of a line that exists in both files but with a minor change. In this case we want to keep the version on the left so we will press the button with the arrow pointing left. This will copy that change from left to right.
+This view shows the differences between the two versions of the file. This first example is of a line that exists in both files but with a minor change. In this case we want to keep the version on the left so we will press the button with the arrow pointing right. This will copy that change from left to right.
 
 ![](http://i.imgur.com/TWD6zzi.png)
 
