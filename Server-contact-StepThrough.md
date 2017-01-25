@@ -9,3 +9,9 @@
 1. Create a new JfilesServerThread Object passing it the server object and the socket for the client.
 1. Run the open() method for the new JfilesServerThread  object.
 1. Run the start() method for the new JfilesServerThread  object. This is method iherited from the Thread class that will start the thread on JfilesServerThread's run() command.
+
+## JfilesServerThread Creation method()
+
+1. JfilesServerThread extends Thread. RU nthe creation method for thread().
+1. Store the passed server object and the socket of the client.
+1. Get the Id of the client socket and store it in id.
