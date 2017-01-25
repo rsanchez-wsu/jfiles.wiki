@@ -2,7 +2,7 @@ This is an attempt to create a general overview of the project so somebody can g
 
 1. JFilesServer
     1. [[What happens when the main method is run?|JFiles Server Main StepThrough]]
-    1. What happens when a contact is made on the port?
+    1. [[What happens when a contact is made on the port?|Server contact StepThrough]]
     1. What happens when a logged in client makes a request?
 1. JFilesClient
     1. What happens when the main method is run?
