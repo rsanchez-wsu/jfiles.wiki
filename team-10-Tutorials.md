@@ -4,6 +4,11 @@ This is an attempt to create a general overview of the project so somebody can g
     1. [[What happens when the main method is run?|JFiles Server Main StepThrough]]
     1. [[What happens when a contact is made on the port?|Server contact StepThrough]]
     1. [[What happens when a logged in client makes a request?| Client Request Step Through]]
+    1. Execution of list command.
+    1. Execution of find command.
+    1. Execution of recursive find command.
+    1. Execution of file command.
+    1. Execution of exit command.
 1. JFilesClient
     1. What happens when the main method is run?
     1. How is user input handled?
