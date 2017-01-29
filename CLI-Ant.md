@@ -77,6 +77,11 @@ Arch:
 
 Make sure that you have Ivy installed before running. Please see the [Ivy Install] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy) page for instructions.  For Linux, you can likely install Ivy from your distribution's packages.  See the previous section for details.
 
+
+It is worth noting, that Eclipse offers an option to run Ant through the IDE. If you put the `ivy-2.4.0.jar` file into the place stated on the ivy installation page, this allows you to run Ant through the command line, NOT Eclipse. 
+
+To use Ant in Eclipse, you must place `ivy-2.4.0.jar` in the location that Eclipse expects it to be.
+
 ## Running
 
 The following is the same for all platforms. Change directory to the root of the project folder and run the command `ant`. If you do not have Ivy installed yet, it will most likely give you an error. Please see the [Ivy Install] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy) page for instructions.
