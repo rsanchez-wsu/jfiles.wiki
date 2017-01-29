@@ -25,7 +25,7 @@
 
 ***
 **Mark Brant**
-* Mark.8@wright.edu
+* brant.8@wright.edu
 * Slack: mark.brant
 * github: markbrant621 
 
