@@ -23,6 +23,12 @@
 * Slack and github: inDuberitably
 * Also available with smoke signals
 
+***
+**Mark Brant**
+* Mark.8@wright.edu
+* Slack: mark.brant
+* github: markbrant621 
+
 ##Projects
 
 [[team 10/tutorials]]
