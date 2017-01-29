@@ -8,3 +8,5 @@
 1. Get the user directory
 1. Open files to store command history. 
 1. Get up to space marker in the line read in. This is the command.
+1. Record Command in the command history.
+1. Use a switch to execute the appropriate command.
