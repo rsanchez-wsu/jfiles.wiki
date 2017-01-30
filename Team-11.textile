@@ -43,10 +43,6 @@ h2. **Contact List**
 h2. **Development Practices / Merge Policies**
 
 
-h2. **Ideas*
-[[Submit ideas here|team 11/ideas]]
-
-
 h2. **Current Milestone Summary**
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 – NEEDS MOVE TO WIKI: How to: Import and implement Bootstrap CSS Library with GUI. It is our understanding that the content of this issue needs reformatted, organized, and placed within the wiki. We will also use the information within this issue to assist in our completion of issue "#230":https://github.com/rsanchez-wsu/jfiles/issues/230.
 * Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - Cleanup our Issues. Due to the end of the previous semester, there are quite a few issues within the issue tracker that are either completed and marked as open, or irrelevant to the current state of the code. We will be going through the issues and discussing the validity of their content given the current state of the code. If any issues are found to be completed or unnecessary, we will mark it as such.
@@ -58,4 +54,7 @@ h2. **Current Milestone Summary**
 h2. **Completed Issues**
 
 Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
+
+h2. **Ideas*
+[[Submit ideas here|team 11/ideas]]
 
