@@ -48,7 +48,7 @@
 
 ##Work in Progress
 
-[[team 10/guides]]
+[[Guides|team 10/guides]]
 
 ##Milestones
 
