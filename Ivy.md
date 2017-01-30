@@ -24,7 +24,7 @@ If Ant came pre-installed, then it is likely here:
 
 `usr/share/java`
 
-Either way, locate the '/lib' folder within your Apache Ant install directory and place ivy-2.4.0.jar inside that directory
+Either way, locate the `/lib` folder within your Apache Ant install directory and place ivy-2.4.0.jar inside that directory
 
 ### Linux
 
