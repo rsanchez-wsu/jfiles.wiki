@@ -5,7 +5,7 @@ This guide is to provide a general overview of the project including what functi
     1. [[What happens when a contact is made on the port?|Server contact StepThrough]]
     1. [[What happens when a logged in client makes a request?| Client Request Step Through]]
     1. [[Execution of list command.|list stepthrough]]
-    1. Execution of find command.
+    1. [[Execution of find command.|find stepthrough]]
     1. Execution of recursive find command.
     1. Execution of file command.
     1. Execution of exit command.
