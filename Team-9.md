@@ -7,7 +7,7 @@ Slack: stephiefloyd
 
 Name: Kayran Ehteshami  
 Email: Ehteshami@wright.edu 
-GitHub: kehtesha     
+GitHub: kehtesha   
 Slack: TremblingOdin   
 
 
@@ -28,5 +28,5 @@ Slack: ianbarney
 
 Name: Elliott Fries   
 Email: fries.15@wright.edu  
-GitHub: elliottfries 
+GitHub: elliottfries  
 Slack: elliottfries    
