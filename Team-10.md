@@ -43,7 +43,7 @@
 
 [[Branching]]
 
-##work-flow/ merge policies
+##Work-Flow/Merge Policies
 
 For the majority of our development work we should be working in the team10-dev branch, that way we can have peer review and edit before pushing to master. If we find a severe blocking bug we can make the change directly in master and push making it extremely clear the bug we are fixing and what issues correspond to the bug. When it comes to merging we will keep it to whoever made the branch will be responsible for keeping it up to date with its origin branch. This policy may be extended or revised as we begin to understand our development style between all of us. 
 
