@@ -41,6 +41,8 @@
 ##Developement
 [[Switching Branches]]
 
+[[Branching]]
+
 ##Ideas
 [[Submit ideas here|team 10/ideas]]
 
