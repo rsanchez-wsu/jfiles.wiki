@@ -1,4 +1,4 @@
-This is an attempt to create a general overview of the project so somebody can get the project to do something and understand what function are called and how they contribute to  projects function.
+This guide is to provide a general overview of the project including what functions are called and how they contribute to project function.
 
 1. JFilesServer
     1. [[What happens when the main method is run?|JFiles Server Main StepThrough]]
