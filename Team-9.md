@@ -1,6 +1,6 @@
 # Team Members: 
 
-Name: Stephanye Floyd
+Name: Stephanye Floyd . 
 Email: floyd.29@wright.edu
 GitHub: stephiefloyd 
 Slack: stephiefloyd
