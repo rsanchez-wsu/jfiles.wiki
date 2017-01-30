@@ -10,7 +10,7 @@ http://ant.apache.org/ivy/download.cgi
 
 [Direct Download Link] (http://mirror.reverse.net/pub/apache//ant/ivy/2.4.0/apache-ivy-2.4.0-bin.zip)
 
-Exact the file `ivy-2.4.0.jar` into `apache-ant-1.9.6\lib\` (`C:\apache-ant-1.9.6\lib\` if you followed the Ant tutorial).
+Extract the file `ivy-2.4.0.jar` into `apache-ant-1.9.6\lib\` (`C:\apache-ant-1.9.6\lib\` if you followed the Ant tutorial).
 
 Done! Much easier than Ant.
 
@@ -24,7 +24,7 @@ If Ant came pre-installed, then it is likely here:
 
 `usr/share/java`
 
-Either way, locate the /lib folder within your Apache Ant install directory and place ivy-2.4.0.jar inside that directory
+Either way, locate the '/lib' folder within your Apache Ant install directory and place ivy-2.4.0.jar inside that directory
 
 ### Linux
 
