@@ -26,7 +26,7 @@ First we want to add Ant to our `PATH`. In the bottom window, `System Variables`
 
 ![](http://i.imgur.com/jhFhESP.png)
 
-In the new window, click `New` and enter in the path to the bin folder of your Ant directory. In the case of this guide, the path should be `C:\apache-ant-1.9.8\bin`. Click `OK`.
+In the window, append the path to the bin folder of your Ant directory. In the case of this guide, the path should be `C:\apache-ant-1.9.8\bin`. Click `OK`.
 
 Next we want to add the System Variable `ANT_HOME`. Click the bottom `New...` and set the Variable name to `ANT_HOME` and the Variable value to the path of your Ant directory. In the case of this guide, the path should be `C:\apache-ant-1.9.8`. Click `OK`.
 
