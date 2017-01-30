@@ -11,9 +11,9 @@ Github ID: hbarri
 Slack ID: haneenbarri  
   
 Name: Matthew Burks  
-Email:  burks.20@wright.edu
-Github ID:  burks.20
-Slack ID:  burks20
+Email:  burks.20@wright.edu  
+Github ID:  burks.20  
+Slack ID:  burks20  
   
 Name: Jesse Liu  
 Email:  liu.111@wright.edu  
