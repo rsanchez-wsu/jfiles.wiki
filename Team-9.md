@@ -8,7 +8,7 @@ GitHub: stephiefloyd
 Name: Kayran Ehteshami  
 Email: Ehteshami@wright.edu 
 Slack: kehtesha  
-GitHub: TremblingOdin   
+GitHub: TremblingOdin  
 
 
 Name: Jonathon Postor  
