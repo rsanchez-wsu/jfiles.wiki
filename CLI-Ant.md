@@ -48,7 +48,7 @@ Note that older versions of Macbook shipped with Ant installed. To see if you al
 
 If Ant is already installed, the older version should be cool. Otherwise...
 
-* ant download http://apache.mirrors.ionfish.org//ant/binaries/apache-ant-1.9.6-bin.zip
+* ant download https://ant.apache.org/bindownload.cgi
 * Open .bash_profile in the root directory
 * Run  `open ~/.bash_profile` in Terminal to open in TextEdit
 * Add the following lines to the file:
