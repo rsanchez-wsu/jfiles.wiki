@@ -62,3 +62,7 @@ h2. **Current Milestone Summary**
 
 
 
+h2. **Completed Issues**
+
+Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
+
