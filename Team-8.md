@@ -16,9 +16,9 @@ Github ID:  burks.20
 Slack ID:  burks20
   
 Name: Jesse Liu  
-Email:  liu.111@wright.edu
-Github ID:  w262jxl
-Slack ID:  w262jxl
+Email:  liu.111@wright.edu  
+Github ID:  w262jxl  
+Slack ID:  w262jxl  
   
 Name: Jason Marcum  
 Email:  
