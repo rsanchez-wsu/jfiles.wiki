@@ -22,8 +22,7 @@
 **Cameron Fox**
 * fox.153@wright.edu
 * Slack: cameron
-* github: GamingFox 
-***
+* github: GamingFox
 
 ***
 **Scott Duberstein**
