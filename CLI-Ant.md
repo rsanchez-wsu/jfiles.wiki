@@ -1,4 +1,4 @@
-[Ant] (http://ant.apache.org/) is a command-line tool that is used to build Java projects. The program is similar to [Make] (https://en.wikipedia.org/wiki/Make_(software)).
+<a href="http://ant.apache.org/" target="_blank">Ant</a> is a command-line tool that is used to build Java projects. The program is similar to <a href="https://en.wikipedia.org/wiki/Make_(software)" target="_blank">Make</a>.
 
 ## Installation
 
@@ -6,7 +6,7 @@
 
 Download a `.zip` of the latest version (1.9.8) of Ant: 
 
-http://ant.apache.org/bindownload.cgi
+<a href="http://ant.apache.org/bindownload.cgi" target="_blank">http://ant.apache.org/bindownload.cgi</a>
 
 [Direct Download Link] (http://mirror.reverse.net/pub/apache//ant/binaries/apache-ant-1.9.8-bin.zip)
 
