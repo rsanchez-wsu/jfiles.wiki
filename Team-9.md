@@ -7,7 +7,7 @@ GitHub: stephiefloyd
 
 Name: Kayran Ehteshami  
 Email: Ehteshami@wright.edu 
-Slack: kehtesha   
+Slack: kehtesha  
 GitHub: TremblingOdin   
 
 
