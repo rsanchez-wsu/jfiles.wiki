@@ -41,7 +41,7 @@
 * github: cerasaurus
 
 ##Developement
-**[[Switching Branches]]
+[[Switching Branches]]
 
 ##Ideas
 
