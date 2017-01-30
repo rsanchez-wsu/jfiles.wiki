@@ -1,6 +1,4 @@
-#Team 10
-
-### Contact Listing:
+## Contact Listing:
 
 **Mark Brant - Team Leader**
 * brant.8@wright.edu
@@ -44,7 +42,7 @@
 [[Switching Branches]]
 
 ##Ideas
-
+[[Submit ideas here|team 10/ideas]]
 
 ##Work in Progress
 
