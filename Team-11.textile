@@ -41,6 +41,11 @@ h2. **Contact List**
 ***
 
 h2. **Development Practices / Merge Policies**
+[[Cloning]]
+[[Branching]]
+[[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
+[[Switching Branches | Switching-Branches]]
+[[Merging|Merging]]
 
 
 h2. **Current Milestone Summary**
