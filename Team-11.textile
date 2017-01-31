@@ -41,11 +41,11 @@ h2. **Contact List**
 ***
 
 h2. **Development Practices / Merge Policies**
-[[Cloning]]
-[[Branching]]
-[[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
-[[Switching Branches | Switching-Branches]]
-[[Merging|Merging]]
+* [[Cloning]]
+* [[Branching]]
+* [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
+* [[Switching Branches | Switching-Branches]]
+* [[Merging|Merging]]
 
 
 h2. **Current Milestone Summary**
@@ -55,10 +55,9 @@ h2. **Current Milestone Summary**
 * Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - Analyze and Redocument Current GUI Code where Necessary. Given that our current plan is to work on the GUI, we have decided to research the technical aspects of the code. Once understanding is reached, we will work on the Javadoc and method documentation within the code, assuring that all comments are accurate and understandable.
 
 
-
 h2. **Completed Issues**
 
-Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
+* Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
 
 h2. **Ideas*
 [[Submit ideas here|team 11/ideas]]
