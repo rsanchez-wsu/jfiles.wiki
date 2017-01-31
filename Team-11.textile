@@ -2,43 +2,41 @@ h1. **Team 11 Information**
 
 h2. **Contact List**
 
-**Name**: Cody Black 
-**Email**:black.144@wright.edu
-**GitHub ID**: willeko999x
-**Slack ID**: willeko999x
+bq. **Name**: Cody Black 
+ **Email**:black.144@wright.edu
+ **GitHub ID**: willeko999x
+ **Slack ID**: willeko999x
 
-**Name**: Michael Harner 
+bq. **Name**: Michael Harner 
 **Email**: harner.15@wright.edu
 **GitHub ID**: orangecraz 
 **Slack ID**: orangecraz 
 
-**Name**: Marcus Childs-Taylor
+bq. **Name**: Marcus Childs-Taylor
 **Email**: childs-taylor.2@wright.edu
 **GitHub ID**: mchilds-taylor
 **Slack ID**: mchilds-taylor
 
-**Name**: Jeremy Watson
+bq. **Name**: Jeremy Watson
 **Email**: watson.152@wright.edu
 **GitHub ID**: watson1995
 **Slack ID**: watson1995
 
-**Name**: Dominic Maddalena
+bq. **Name**: Dominic Maddalena
 **Email**: maddalena.2@wright.edu 
 **GitHub ID**: dmaddalena
 **Slack ID**: dmaddalena
 
-**Name**: Alex McGillvary
+bq. **Name**: Alex McGillvary
 **Email**: mcgillvary.5@wright.edu
 **GitHub ID**:alexmcgillvary
 **Slack ID**: alexmcgillvary
 
-**Name**: Kevin Copper
+bq. **Name**: Kevin Copper
 **Email**: copper.4@wright.edu
 **GitHub ID**: kcopper
 **Slack ID**: kcopper
 
-
-***
 
 h2. **Development Practices / Merge Policies**
 * [[Cloning]]
@@ -59,6 +57,7 @@ h2. **Completed Issues**
 
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
 
+
 h2. **Ideas**
-[[Submit ideas here|team 11/ideas]]
+* [[Submit ideas here|team 11/ideas]]
 
