@@ -59,6 +59,6 @@ h2. **Completed Issues**
 
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
 
-h2. **Ideas*
+h2. **Ideas**
 [[Submit ideas here|team 11/ideas]]
 
