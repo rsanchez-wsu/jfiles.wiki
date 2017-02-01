@@ -49,14 +49,13 @@ h2. **Development Practices / Merge Policies**
 h2. **Current Milestone Summary**
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 – NEEDS MOVE TO WIKI: How to: Import and implement Bootstrap CSS Library with GUI. It is our understanding that the content of this issue needs reformatted, organized, and placed within the wiki. We will also use the information within this issue to assist in our completion of issue "#230":https://github.com/rsanchez-wsu/jfiles/issues/230.
 * Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - Cleanup our Issues. Due to the end of the previous semester, there are quite a few issues within the issue tracker that are either completed and marked as open, or irrelevant to the current state of the code. We will be going through the issues and discussing the validity of their content given the current state of the code. If any issues are found to be completed or unnecessary, we will mark it as such.
-* Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238- Create Team 11 Wiki Page. In the spirit of following the example set by the previous class, we will be creating and formatting a wiki page for our team that includes team contact information, a general description of completed work, and a format guideline for future additions.
 * Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - Analyze and Redocument Current GUI Code where Necessary. Given that our current plan is to work on the GUI, we have decided to research the technical aspects of the code. Once understanding is reached, we will work on the Javadoc and method documentation within the code, assuring that all comments are accurate and understandable.
 
 
 h2. **Completed Issues**
 
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
-
+* Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238
 
 h2. **Ideas**
 * [[Submit ideas here|team 11/ideas]]
