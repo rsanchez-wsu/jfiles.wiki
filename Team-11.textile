@@ -29,7 +29,7 @@ bq. **Name**: Dominic Maddalena
 
 bq. **Name**: Alex McGillvary
 **Email**: mcgillvary.5@wright.edu
-**GitHub ID**:alexmcgillvary
+**GitHub ID**: alexmcgillvary
 **Slack ID**: alexmcgillvary
 
 bq. **Name**: Kevin Copper
