@@ -35,6 +35,7 @@
 1. [[Team 4|Team-4]]
 1. [[Team 5|Team-5]]
 1. [[Team 6|Team-6]]
+1. [[Team 7|Team-7]]
 1. [[Team 8|Team-8]]
 1. [[Team 10|Team-10]]
 1. [[Team 11|Team-11]]
