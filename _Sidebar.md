@@ -28,7 +28,7 @@
         1. [[JFilesServerThread|server.JFilesServerThread]]
     1. [[gui.img|gui.img-package]]
     1. [[common|common-package]]
-1. [[Tutorials|team-10-tutorials]]
+1. [[Tutorials|team-10-guides]]
 1. [[Dependencies]]
 1. [[Team 1|Team-1]]
 1. [[Team 2|Team-2]]
