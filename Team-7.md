@@ -1,6 +1,6 @@
 ## **Members of Team 7**
 
-**Name:** Carey Kaufmann 
+**Name:** Carey Kaufmann** 
 **Email:** carey.kaufmann@wright.edu
 **GitHub username:** cklw5858
 **Slack username:** careyk
