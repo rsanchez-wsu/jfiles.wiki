@@ -15,9 +15,6 @@
         1. [[Argument|core.Argument]]
         1. [[Arguments|core.Arguments]]
         1. [[List|core.List]]
-1. Tutorials
-1. [[tutorials|team-10-tutorials]]
-1. [[Tutorials|team-10-tutorials]]
     1. [[gui|gui-package]]
         1. [[Server Gui|Server-Gui]]
         1. [[Item|gui.Item]]
@@ -31,6 +28,7 @@
         1. [[JFilesServerThread|server.JFilesServerThread]]
     1. [[gui.img|gui.img-package]]
     1. [[common|common-package]]
+1. [[Tutorials|team-10-tutorials]]
 1. [[Dependencies]]
 1. [[Team 1|Team-1]]
 1. [[Team 2|Team-2]]
