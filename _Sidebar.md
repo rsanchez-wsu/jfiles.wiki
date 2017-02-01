@@ -15,6 +15,7 @@
         1. [[Argument|core.Argument]]
         1. [[Arguments|core.Arguments]]
         1. [[List|core.List]]
+1. Tutorials
 1. [[tutorials|team-10-tutorials]]
 1. [[Tutorials|team-10-tutorials]]
     1. [[gui|gui-package]]
