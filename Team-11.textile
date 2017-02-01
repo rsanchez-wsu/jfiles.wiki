@@ -52,9 +52,9 @@ h2. **Current Milestone Summary**
 
 h2. **Completed Issues**
 
-* Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219
-* Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226
-* Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238
+* Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - Cleanup our Issues
+* Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 - How to: Import and Implement The Bootstrap CSS Library with the GUI
+* Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238 - Create Team 11 Wiki Page
 
 h2. **Ideas**
 * [[Submit ideas here|team 11/ideas]]
