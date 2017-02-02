@@ -15,3 +15,5 @@ This guide is to provide a general overview of the project including what functi
     1. How is user input handled?
     1. How are tranmissions from the served handled?
 1. JFilesClientGui
+1. Demos
+    1. [[List | List Demo]]
