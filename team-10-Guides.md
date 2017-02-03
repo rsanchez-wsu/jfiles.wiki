@@ -13,7 +13,7 @@ This guide is to provide a general overview of the project including what functi
 1. JFilesClient
     1. [[What happens when the main method is run?|JFilesClient Main StepThrough]]
     1. [[How is user input handled?|client console-to-socket]]
-    1. [[How are tranmissions from the served handled?|client socket-to-console]]
+    1. [[How are transmissions from the server handled?|client socket-to-console]]
 1. JFilesClientGui
 1. Demos
     1. [[List | List Demo]]
