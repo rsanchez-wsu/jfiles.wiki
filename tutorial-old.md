@@ -1,5 +1,7 @@
 This guide is to provide a general overview of the project including what functions are called and how they contribute to project function.
 
+This is the archived version asoif JAN 2016
+
 1. JFilesServer
     1. [[What happens when the main method is run?|JFiles Server Main StepThrough old]]
     1. [[What happens when a contact is made on the port?|Server contact StepThrough old]]
