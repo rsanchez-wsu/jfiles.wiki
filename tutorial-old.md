@@ -1,4 +1,4 @@
-This guide is to provide a general overview of the project. Their are several functions that are called throughout this page, and explanations on the outcomes of those functions.
+This guide is to provide a general overview of the project. Their are several functions that are called throughout this page, and explanations on the various tests of those functions.
 
 This is the archived version as of Jan. 2016.
 
