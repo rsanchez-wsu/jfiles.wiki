@@ -9,5 +9,6 @@
 1. Open files to store command history. 
 1. Get up to space marker in the line read in. This is the command.
 1. Record Command in the command history.
-1. Checxk if this is a valid command and return an error to the client if not.
-1. Use a switch to execute the appropriate command.
+1. Pass the command to the commands.newInstance() function
+1. Execute the command
+1. If the command was quit, quit.
