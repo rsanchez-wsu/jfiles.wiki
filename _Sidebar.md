@@ -3,7 +3,7 @@
   1. Programs
     1. [Eclipse](https://www.eclipse.org/downloads/)
     1. [[Telnet & Netcat|Windows-10-Telnet-&-NetCat]]
-  1. [[Eclipse Plug-ins]]
+  1. [[Eclipse Plug-ins|Eclipse-Plugins]]
     1. [[IvyDE]]
     1. [[Checkstyle]]
     1. [[Findbugs]]
