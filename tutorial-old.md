@@ -1,6 +1,6 @@
-This guide is to provide a general overview of the project including what functions are called and how they contribute to project function.
+This guide is to provide a general overview of the project. Their are several functions that are called throughout this page, and explanations on the outcomes of those functions.
 
-This is the archived version asoif JAN 2016
+This is the archived version as of Jan. 2016.
 
 1. JFilesServer
     1. [[What happens when the main method is run?|JFiles Server Main StepThrough old]]
