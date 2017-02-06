@@ -12,3 +12,6 @@
 1. Pass the command to the commands.newInstance() function
 1. Execute the command
 1. If the command was quit, quit.
+
+##Commands 
+1.Step through the commands enum object on that matches the text is found. Otherwise, return an error.
