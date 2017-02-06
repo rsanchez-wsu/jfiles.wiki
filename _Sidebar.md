@@ -1,5 +1,5 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
-1. [[Development Environment Set-up|Development-Environment]]
+1. [[Development Environment|Development-Environment]]
   1. [[IDE and Programs]]
     1. [[Eclipse]]
     1. [[Telnet & Netcat|Windows-10-Telnet-&-NetCat]]
