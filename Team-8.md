@@ -22,8 +22,8 @@ Slack ID:  w262jxl
   
 Name: Jason Marcum  
 Email: marcum.30@wright.edu
-Github ID: jasonmarcum
-Slack ID:  jasonmarcum
+Github ID:  jasonmarcum
+Slack ID:   jasonmarcum
 
 Name: Andrew Ribar  
 Email:  
