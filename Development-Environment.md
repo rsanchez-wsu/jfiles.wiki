@@ -1,13 +1,16 @@
 This page documents how to configure your development environment. The instructor uses the Eclipse IDE and so is best able to render assistance to students also using Eclipse. However, students are welcome to use any development environment which suits their needs. Popular alternatives include NetBeans and IntelliJ IDEA. If you have experience with a particular development environment, please feel free to document it here so that your fellow collaborators can benefit from it.
 
-## Tools
+Before you can start development of the project, it is recommended to install the following tools.  Both plug-in and command-line installations are recommended.
 
-Before you can start development of the project, it is recommended to install the following tools:
+##IDE
+[Eclipse] (https://www.eclipse.org/downloads/)
 
-* [CLI Ant] (https://github.com/rsanchez-wsu/jfiles/wiki/CLI-Ant)
+##[Plug-ins for IDE](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
+* IvyDE (Ant 'core' is included with Eclipse, but missing the UI component)
+* Checkstyle
+* Findbugs
+* DTP (Data Tools Platform database project)
+
+##Command-Line
 * [Ivy] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy)
-* [Eclipse Plugins] (https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins): 
- * IvyDE
- * Check Style 
- * Eclipse DTP
- * FindBugs
+* [CLI Ant] (https://github.com/rsanchez-wsu/jfiles/wiki/CLI-Ant)
