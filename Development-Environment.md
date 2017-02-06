@@ -2,14 +2,16 @@ This page documents how to configure your development environment. The instructo
 
 Before you can start development of the project, it is recommended to install the following tools.  Both plug-in and command-line installations are recommended.
 
-##IDE
+##IDE: Eclipse
 [Eclipse] (https://www.eclipse.org/downloads/)
 
-##[Plug-ins for IDE](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
+
+##[Plug-ins for Eclipse](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
 * IvyDE (Ant 'core' is included with Eclipse, but missing the UI component)
 * Checkstyle
 * Findbugs
 * DTP (Data Tools Platform database project)
+
 
 ##Command-Line
 * [Ivy] (https://github.com/rsanchez-wsu/jfiles/wiki/Ivy)
