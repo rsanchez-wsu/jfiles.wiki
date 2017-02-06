@@ -1,4 +1,5 @@
-This guide is to help new users navigate the ins and outs of the milestone function on GitHub.
+This guide is to help new users navigate the various options of the milestone function in GitHub.
+
 
 To navigate to milestones from the start page click on the issues tab.
 
