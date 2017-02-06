@@ -1,7 +1,7 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
 1. [[Development Environment|Development-Environment]]
   1. [[IDE and Programs]]
-    1. [[Eclipse]]
+    1. [Eclipse](https://www.eclipse.org/downloads/)
     1. [[Telnet & Netcat|Windows-10-Telnet-&-NetCat]]
   1. [[Eclipse Plug-ins]]
     1. [[IvyDE]]
