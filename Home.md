@@ -1,5 +1,11 @@
 
-Welcome to the JFiles wiki! You'll find everything you need to know about the project here.
+Welcome to the JFiles wiki! JFiles is a client-server file transfer & browser utility developed in Java.
+
+This is a project currently under development semester-to-semester at Wright State University under the course CEG 3120.  The class has divided themselves into different teams to tackle different issues asynchronously.  Development is taken over by a new batch of students at the turnover for the academic semester.  Course and project updates are spread between this GitHub project page and the University course management website.
+
+
+***
+
 
 ## Usage
 
