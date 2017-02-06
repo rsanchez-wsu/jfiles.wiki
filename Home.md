@@ -3,6 +3,7 @@ Welcome to the JFiles wiki! JFiles is a client-server file transfer & browser ut
 
 This is a project currently under development semester-to-semester at Wright State University under the course CEG 3120.  The class has divided themselves into different teams to tackle different issues asynchronously.  Development is taken over by a new batch of students at the turnover for the academic semester.  Course and project updates are spread between this GitHub project page and the University course management website.
 
+Please refer to the current [[tutorial|team-10-Guides]] (Jan 2017) page to understand what functions are called and how they contribute to the project.
 
 ***
 
