@@ -47,14 +47,15 @@ h2. **Development Practices / Merge Policies**
 
 
 h2. **Current Milestone Summary**
-* Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - _Analyze and Redocument Current GUI Code where Necessary_. Given that our current plan is to work on the GUI, we have decided to research the technical aspects of the code. Once understanding is reached, we will work on the Javadoc and method documentation within the code, assuring that all comments are accurate and understandable.
-
+* Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
+* Issue "#268":https://github.com/rsanchez-wsu/jfiles/issues/268- Incorperate CSS Styling - Change basic elements of current GUI
 
 h2. **Completed Issues**
 
 * Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - _Cleanup our Issues_
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 - _How to: Import and Implement The Bootstrap CSS Library with the GUI_
 * Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238 - _Create Team 11 Wiki Page_
+* Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - _Analyze and Redocument Current GUI Code where Necessary_.
 
 h2. **Ideas**
 * [[Submit ideas here|team 11/ideas]]
