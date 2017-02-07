@@ -22,3 +22,6 @@
 
 ##Parser creation.
 1. For each argument execute the add function with it.
+##Parser.add()
+1. Does this argument start with  "-" if not it is a normal argument; store in the args variable.
+1. If the argument starts with -  it is flag "-foo:boo" sets the flag foo to boo "-foo" sets the flag foo to the null string.
