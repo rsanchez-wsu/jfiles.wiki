@@ -3,7 +3,14 @@ The purpose of the server package is to host a file server. JFiles clients are a
 Currently supported commands:
 
 * `list`
-* `find <filename>`
+* `FIND <filename>`
+- This command will return a file from the filesystem
+* `ERROR <message>`
+- This command will return an error with a custom error message
+* `LS <source>`
+- This command will return a list of files in a given directory
+* `INFO <message>`
+- This command will return a client connection information
 * `findr <filename>`
 
 Configs:
