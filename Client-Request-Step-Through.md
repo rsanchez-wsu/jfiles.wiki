@@ -13,5 +13,12 @@
 1. Execute the command
 1. If the command was quit, quit.
 
-##Commands 
-1.Step through the commands enum object on that matches the text is found. Otherwise, return an error.
+##Commands.getNewInstance()
+1. Step through the commands enum object until that matches the text is found. Otherwise, return an error.
+1. Create a command of that type sending it the remaining args
+
+##Command creation function (called by all command type creation functions)
+1. Create a parser wit the remaining args.
+
+##Parser creation.
+1. For each argument execute the add function with it.
