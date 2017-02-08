@@ -26,6 +26,6 @@ Github ID:  jasonmarcum
 Slack ID:  jasonmarcum
 
 Name: Andrew Ribar  
-Email:  
-Github ID:  
-Slack ID:  
+Email:  ribar.4@wright.edu
+Github ID:  ElderReebs
+Slack ID:  xxdrewxx
