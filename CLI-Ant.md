@@ -8,7 +8,7 @@ Download a `.zip` of the latest version (1.9.8) of Ant:
 
 http://ant.apache.org/bindownload.cgi
 
-[Direct Download Link] (http://mirror.reverse.net/pub/apache//ant/binaries/apache-ant-1.9.8-bin.zip)
+[Direct Download Link] (http://archive.apache.org/dist/ant/binaries/apache-ant-1.9.8-bin.zip)
 
 Unzip the folder `apache-ant-1.9.8` to the root of your `C:` drive. You should be able to go to `C:\apache-ant-1.9.8` and see all of the files.
 
