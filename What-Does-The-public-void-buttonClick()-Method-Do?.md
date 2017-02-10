@@ -1,0 +1,2 @@
+**buttonClick**
+- This method sends a text to the console when the action of the button is clicked by the user. It will test and check if the button has or has not been clicked. If the button is clicked a new test will appear. If the button is not clicked then there will be change made. 
