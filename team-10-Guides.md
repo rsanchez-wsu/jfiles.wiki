@@ -19,5 +19,6 @@ For those who branched early an archived set of tutorials for the project as it 
 1. JFilesClientGui
     1. [[What Does The public JFilesGui() Method Do?]]
     1. [[What Does The public void start(Stage primaryStage) Method Do?]]
+    1. [[What Does The public void buttonClick() Method Do?]]
 1. Demos
     1. [[List | List Demo]]
