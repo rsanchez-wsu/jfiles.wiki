@@ -1,4 +1,4 @@
-This project is being developed by undergraduate students at Wright State University as part of coursework.  The program is being worked on by a new set of students from semester-to-semester.  Students in the class must divide themselves into separate teams and pick up the work left over from the previous semester.  As such, communication is key for development.  The following topics discuss the different aspects of project development in regards to write-ups and communication.
+This project is being developed by undergraduate students at Wright State University as coursework.  The program is being worked on by a new set of students from semester-to-semester.  Students in the class must divide themselves into separate teams and pick up the work left over from the previous semester.  As such, communication is key for development.  The following topics discuss the different aspects of project development in regards to write-ups and communication.
 
 ### Contents
 1. [Issues](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#issues)
