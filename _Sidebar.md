@@ -5,7 +5,7 @@
       1. [[Eclipse Plug-ins|Eclipse-Plugins]]
         1. [[IvyDE]]
         1. [[Checkstyle]]
-        1. [[Findbugs]]
+        1. [[FindBugs]]
         1. [[DTP (Data Tools Platform)]]
     1. [[Telnet & Netcat|Windows-10-Telnet-&-NetCat]]
   1. [[Command-Line]]
