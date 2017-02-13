@@ -1,4 +1,4 @@
-FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs finds looks for bugs in your Java code.  More information about this free software can be found at http://findbugs.sourceforge.net/.
+FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs looks for bugs in your Java code.  More information about this free software can be found at http://findbugs.sourceforge.net/.
 
 ### Contents
 1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#requirements)
