@@ -2,12 +2,12 @@
 1. [[Development Environment|Development-Environment]]
   1. Programs
     1. [Eclipse](https://www.eclipse.org/downloads/)
+      1. [[Eclipse Plug-ins|Eclipse-Plugins]]
+        1. [[IvyDE]]
+        1. [[Checkstyle]]
+        1. [[Findbugs]]
+        1. [[DTP (Data Tools Platform)]]
     1. [[Telnet & Netcat|Windows-10-Telnet-&-NetCat]]
-  1. [[Eclipse Plug-ins|Eclipse-Plugins]]
-    1. [[IvyDE]]
-    1. [[Checkstyle]]
-    1. [[Findbugs]]
-    1. [[DTP (Data Tools Platform)]]
   1. [[Command-Line]]
     1. [[Ivy]]
     1. [[Ant|CLI-Ant]]
