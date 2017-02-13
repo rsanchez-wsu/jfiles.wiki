@@ -3,7 +3,7 @@ FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs finds
 ### Contents
 1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#requirements)
 2. [Installation](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#installation)
-3. [Using the FindBugs Plug-in](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#using-the-findbugs-plugin)
+3. [Using the FindBugs Plug-in](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs#using-the-findbugs-plugin)
 
 
 ***
