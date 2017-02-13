@@ -1,4 +1,5 @@
 1. [Home](https://github.com/rsanchez-wsu/jfiles/wiki)
+1. [[Course-Related Materials|Course-Related Materials]]
 1. [[Development Environment|Development-Environment]]
   1. Programs
     1. [Eclipse](https://www.eclipse.org/downloads/)
