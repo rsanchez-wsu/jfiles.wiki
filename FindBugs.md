@@ -1,7 +1,13 @@
 FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs finds looks for bugs in your Java code.  More information about this free software can be found at http://findbugs.sourceforge.net/.
 
+### Contents
+1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#requirements)
+2. [Installation](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#installation)
+3. [Using the FindBugs Plug-in](https://github.com/rsanchez-wsu/jfiles/wiki/FindBugs/#using-the-findbugs-plugin)
+
+
 ***
-## **Requirements**
+## **[Requirements](#requirements)**
 * **Eclipse**: Eclipse IDE will be our recommended development environment for this project.  Download Eclipse at this link: https://www.eclipse.org/downloads/
 
 * **Ant**:  The latest versions of Eclipse come bundled with the Ant plug-in.
@@ -9,7 +15,7 @@ FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs finds
 * **JDK**:  A Java Development Kit of 1.5.0 or later is required.  You most likely have this installed from a previous class.  Otherwise, head here to download and install the latest version: http://www.oracle.com/technetwork/java/javase/downloads/index.html.
 
 ***
-## **Installation**
+## **[Installation](#installation)**
 **1)**  Open Eclipse.  Click on the `Help` menu, then the `Install New Software` menu item. 
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898056/ed7a37c4-f1f3-11e6-966c-025160d237ce.png)
@@ -29,7 +35,7 @@ FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs finds
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898061/ed863a42-f1f3-11e6-8ff3-c48026329a67.png)
 
 ***
-## Using the FindBugs Plug-in
+## [Using the FindBugs Plug-in](#using-the-findbugs-plugin)
 In Eclipse, open a project.  In the `Package Explorer` on the left-hand menu (tree view), right-click on your project and find the `Find Bugs` menu option.  This will call FindBugs to run and show problem markers in your code if it finds any issues.  The problem markers are displayed in the source window, similar to Eclipse problem markers.
 
 If you do not see the `Package Explorer` view, simply click on the `Window` menu at the top of Eclipse, choose `Show View`, and select `Package Explorer`.
