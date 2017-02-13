@@ -16,19 +16,22 @@ FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs looks
 
 ***
 ## **[Installation](#installation)**
-**1)**  Open Eclipse.  Click on the `Help` menu, then the `Install New Software` menu item. 
+**1)**  Open Eclipse.  Click on the `Help` menu, then the `Eclipse Marketplace` menu item. 
 
-![See image.](https://cloud.githubusercontent.com/assets/22056291/22898056/ed7a37c4-f1f3-11e6-966c-025160d237ce.png)
+![See image.]( https://cloud.githubusercontent.com/assets/22056291/22902655/c39c5fee-f203-11e6-84ad-982fa5ec8827.png)
 
-**2)**  You can choose a repository to search for plugins.  Click the drop-down menu for `Work with:` and choose to search `All Available Sites`.  It will take at least several seconds for the software to fetch a list of all available items from all repos.  Type `FindBugs` in the filter text portion when the software is done fetching a list of available plug-ins.  If nothing pops up for `FindBugs`, you will need to manually add the correct repository.
+**2)**  Search for `FindBugs` in the marketplace.  Click to install the plugin and follow the prompts.  
+If nothing pops up for `FindBugs`, you will need to manually add the correct repository.
+
+![See image.](https://cloud.githubusercontent.com/assets/22056291/22902548/754f5fee-f203-11e6-9897-f28e987dfd58.png)
+
+  **2a)** To manually add the FindBugs repository, exit out of the marketplace, then click on the `Help` menu, then the `Install New Software` menu item. You can choose or add a repository to search for plugins.  Click the `Add` button from the window that is already open. You may name the new repository anything you wish, but you will need to add the following URL for the `Location:`  `http://findbugs.cs.umd.edu/eclipse/`.  Click `OK` when done, and the software will add and search the new repository. 
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898060/ed866238-f1f3-11e6-9e28-d0e588128805.png)
 
-  **2a)** To manually add the FindBugs repository, click the `Add` button from the window that is already open. You may name the new repository anything you wish, but you will need to add the following URL for the `Location:`  `http://findbugs.cs.umd.edu/eclipse/".`  Click `OK` when done, and the software will add and search the new repository. 
-
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898058/ed850492-f1f3-11e6-8b4d-af0c87bea9f1.png)
 
-**3)** If you select the new repository you added (in the image, we named it the "FindBugs Repository"), the software will search the URL for appropriate plug-ins.  It should only find one, which will show up in the window after several seconds.  Select the `FindBugs` plug-in package, then click `Next`.  You will be required to click a few more `Next` buttons, accept the license agreement, accept the new unverified source, and restart Eclipse.  After your restart, FindBugs will be active.
+  **2b)** If you select the new repository you added (in the image, we named it the "FindBugs Repository"), the software will search the URL for appropriate plug-ins.  It should only find one, which will show up in the window after several seconds.  Select the `FindBugs` plug-in package, then click `Next`.  You will be required to click a few more `Next` buttons, accept the license agreement, accept the new unverified source, and restart Eclipse.  After your restart, FindBugs will be active.
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898057/ed84d684-f1f3-11e6-96a8-ca0bd81f2e6e.png)
 
