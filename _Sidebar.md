@@ -2,7 +2,7 @@
 1. [[Course-Related Materials|Course-Related Materials]]
 1. [[Development Environment|Development-Environment]]
   1. Programs
-    1. [Eclipse](https://www.eclipse.org/downloads/)
+    1. [[Eclipse|Eclipse]]
       1. [[Eclipse Plug-ins|Eclipse-Plugins]]
         1. [[IvyDE]]
         1. [[Checkstyle]]
