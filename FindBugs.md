@@ -24,7 +24,7 @@ FindBugs is a program that can be used as a plug-in for Eclipse.  FindBugs looks
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898060/ed866238-f1f3-11e6-9e28-d0e588128805.png)
 
-  **2a)** To manually add the FindBugs repository, click the `Add` button from the window that is already open. You may name the new repository anything you wish, but you will need to add the following URL for the `Location:`  `http://findbugs.cs.umd.edu/eclipse/".  Click `OK` when done, and the software will add and search the new repository. 
+  **2a)** To manually add the FindBugs repository, click the `Add` button from the window that is already open. You may name the new repository anything you wish, but you will need to add the following URL for the `Location:`  `http://findbugs.cs.umd.edu/eclipse/".`  Click `OK` when done, and the software will add and search the new repository. 
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/22898058/ed850492-f1f3-11e6-8b4d-af0c87bea9f1.png)
 
