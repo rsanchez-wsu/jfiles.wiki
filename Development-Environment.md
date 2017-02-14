@@ -7,7 +7,7 @@ Before you can start development of the project, it is recommended to install th
 
 
 ##[Plug-ins for Eclipse](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse-Plugins)
-* IvyDE (Ant 'core' is included with Eclipse, but missing the UI component)
+* [IvyDE] (https://github.com/rsanchez-wsu/jfiles/wiki/IvyDE) (Ant 'core' is included with Eclipse, but missing the UI component)
 * Checkstyle
 * Findbugs
 * DTP (Data Tools Platform database project)
