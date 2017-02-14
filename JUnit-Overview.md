@@ -47,5 +47,8 @@ This will help when running multiple tests.  If that test fails the developer wi
 ## Test Class
 You can create a test class to test multiple methods in the Java class that you are writing your unit tests for.  For example, if you are testing a class that creates users you can ensure that each method in the class is functioning like it should. If you set a username, first name, and last name you could test methods that may exist such as getUsername() and assert that the getUsername() method returns the username that you used, possibly in a @BeforeClass method that sets up a user before any of the tests have run.
 
-## Test Runner Class
-Typically once a developer has created many test classes it is optimal to use a test runner class. In this test runner class you can run all tests in a class and include an output message for those that pass or possibly just the tests that fail.
+## Running Tests in Eclipse
+After you have written a test and want to try to run it simply right-click on the file and select run as->JUnit test.
+![RunningTest](http://imgur.com/a/E0vGE)
+This is the results when 6 tests run and one fails. As you can see it tells you which test failed, which is an important reason why you should name your tests well.
+![Results](http://imgur.com/a/1ZBgv)
