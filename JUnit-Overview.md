@@ -49,6 +49,9 @@ You can create a test class to test multiple methods in the Java class that you 
 
 ## Running Tests in Eclipse
 After you have written a test and want to try to run it simply right-click on the file and select run as->JUnit test.
+
 ![RunningTest](http://imgur.com/a/E0vGE)
+
 This is the results when 6 tests run and one fails. As you can see it tells you which test failed, which is an important reason why you should name your tests well.
+
 ![Results](http://imgur.com/a/1ZBgv)
