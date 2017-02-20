@@ -51,13 +51,13 @@ To create a new milestone, first click on the Issues tab at the top of the web p
 
 Next, click on the Milestones button near the top, next to the Labels button.  
 
-![Milestone Button](http://imgur.com/NjxSwG1)
+![Milestone Button](http://i.imgur.com/NjxSwG1.png)
 
 And finally, following the "New milestone" link as shown below will open up the page to create your milestone as shown below that.  
 
-![New milestone](http://imgur.com/ZxYXuJ5)
+![New milestone](http://i.imgur.com/ZxYXuJ5.png)
 
-![create milestone page](http://imgur.com/xXbz4Cy)
+![create milestone page](http://i.imgur.com/xXbz4Cy.png)
 
 As shown on the right side, there is an option to include a due date for your milestone. Including this is recommended as it will be helpful in keeping each of your group members aware of the deadlines. The title window should typically just address the team number and the milestone number, for example, "Team 1 - Milestone 1". The description window should be thorough, professional, and detailed in describing your team's overall objective for the milestone. The content should describe the objective and state the desired end state/deliverable for that week.  
 
