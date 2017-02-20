@@ -3,7 +3,7 @@ This project is being developed by undergraduate students at Wright State Univer
 ### Contents
 1. [Issues](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#issues)
 2. [Milestones](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#milestones)
-3. [Commit Messages](#)
+3. [Commit Messages](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#commit-messages)
 4. [Participation Write-ups](#)
 5. [Slack](#)
 
@@ -66,6 +66,25 @@ Example of a well-written milestone:
 
 Example of a badly-written milestone:  
 * https://github.com/rsanchez-wsu/jfiles/milestone/35
+
+
+
+
+***
+# [Commit Messages](#commit-messages)
+When making changes to the code, thorough, professional, and detailed messaged must be given as an explanation of the purpose of the commit. Give a short (less than about 60 characters) summary, followed by a blank line, and then followed by a more detailed explanation of the change. Mention specific issues and commits as appropriate; for example, if a previous commit pushed relates to your current one, mention that in the message. Make sure to provide as much information about the commit as possible, the more information, the better. If the commit really is small, a less detailed commit message may be acceptable.  
+
+Example of a good commit message:  
+
+_Finished Preliminary JavaDoc Information_  
+
+_This commit finishes the Java documentation for the JFileManager class for Milestone 1. It also adds comments either referencing conversations between Team 5 members or bringing up issues that were just realized as I went through and thought through how class needs to work._  
+
+_Note that this commit only finishes the skeleton structure for the class, few methods have actually been worked on._  
+
+_We will add to the documentation as other teams discuss what they need from us and as we implement method they have made._  
+
+_fixes #12_
 
 
 
