@@ -38,7 +38,7 @@
 * github: cerasaurus
 
 ##Developement
-[[Work Flow/Merge Policies|team 10/workflow-merge policies]]
+[[Work Flow/Merge Policies|Team 10 Work Flow Merge Policies]]
 
 [[Switching Branches]]
 
