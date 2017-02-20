@@ -4,7 +4,7 @@ This project is being developed by undergraduate students at Wright State Univer
 1. [Issues](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#issues)
 2. [Milestones](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#milestones)
 3. [Commit Messages](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#commit-messages)
-4. [Participation Write-ups](#)
+4. [Participation Writeups](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#participation-writeups)
 5. [Slack](#)
 
 ***
@@ -30,7 +30,7 @@ _(Contents of this portion are paraphrased from Roberto Sanchez' lecture slides.
 
 The comment window allows for tagging of collaborators by appending the `@` symbol before their username: For example, `@burks20` will tag the user into the issue.  Mentioning an issue will automatically cross-link the issues: For example, typing `issue 263` will automatically create a link to the associated issue if it exists.  
 
-Examples of well-written issues:
+**Examples of well-written issues:**
 * https://github.com/rsanchez-wsu/jfiles/issues/141
 * https://github.com/rsanchez-wsu/jfiles/issues/146
 * https://github.com/rsanchez-wsu/jfiles/issues/147
@@ -59,12 +59,12 @@ And finally, following the "New milestone" link as shown below will open up the 
 
 ![create milestone page](http://i.imgur.com/xXbz4Cy.png)
 
-As shown on the right side, there is an option to include a due date for your milestone. Including this is recommended as it will be helpful in keeping each of your group members aware of the deadlines. The title window should typically just address the team number and the milestone number, for example, "Team 1 - Milestone 1". The description window should be thorough, professional, and detailed in describing your team's overall objective for the milestone. The content should describe the objective and state the desired end state/deliverable for that week.  
+As shown on the right side, there is an option to include a due date for your milestone. Including this is recommended as it will be helpful in keeping each of your group members aware of the deadlines. The title window should typically just address the team number and the milestone number, for example, "Team 1 - Milestone 1". The description window should be thorough, professional, and detailed in describing your team's overall objective for the milestone. The content should describe the objective and state the desired end state/deliverable for that week. The links for each milestones are then to be pasted in a text document and submitted to the appropriate dropbox.  
 
-Example of a well-written milestone:  
+**Example of a well-written milestone:**
 * https://github.com/rsanchez-wsu/jfiles/milestone/14  
 
-Example of a badly-written milestone:  
+**Example of a badly-written milestone:**
 * https://github.com/rsanchez-wsu/jfiles/milestone/35
 
 
@@ -74,7 +74,7 @@ Example of a badly-written milestone:
 # [Commit Messages](#commit-messages)
 When making changes to the code, thorough, professional, and detailed messaged must be given as an explanation of the purpose of the commit. Give a short (less than about 60 characters) summary, followed by a blank line, and then followed by a more detailed explanation of the change. Mention specific issues and commits as appropriate; for example, if a previous commit pushed relates to your current one, mention that in the message. Make sure to provide as much information about the commit as possible, the more information, the better. If the commit really is small, a less detailed commit message may be acceptable.  
 
-Example of a good commit message:  
+**Example of a good commit message:**
 
 _Finished Preliminary JavaDoc Information_  
 
@@ -90,3 +90,22 @@ _fixes #12_
 
 
 ***
+# [Participation Writeups](#participation-writeups)
+Participation Writeups are expected to be thorough, professional, and detailed, as well. The point of these writeups are to focus on each student's individual effort towards their teams milestone, it is expected to show each individuals participation put in. Each participation writeup should be expected to mention specific commits which was pushed, specific issues which was worked on, and/or specific wiki pages which was edited or created. If a wikipage was edited, view the page history, compare the proper revisions, and then use that link. A step-by-step process of how to accomplish this is shown below:  
+
+First, view the page history by clicking on the number of revisions displayed on the wikipage that was edited.  
+
+![](http://i.imgur.com/VDphBh8.png)
+
+Next, check the revisions you would like to compare to show the change you made and click "Compare Revisions".
+
+![](http://i.imgur.com/ex9mbOX.png)
+
+Finally, copy the link showing the comparison of the wikipage editted and include that in your paricipation writeup. If you created the wikipage yourself, then just including the link to the wiki is sufficient. If you had any work related to the project done that is not associated with a project artifact, be especially detailed about that work. Lastly, make sure to submit your participation writeup as a text document to the appropriate dropbox.  
+
+**Example of a good participation writeup:**  
+_This week, I was once again leading the team discussion on our next Milestone. I suggested several ideas that were turned into issues for milestone 8. I also coordinated with team 4 in gather requirements for the LIST command and specifics of how to use the XmlHandler class.  From this collaboration, we created 1 issue (#191) to address a concern regarding sending a directory vs. sending its content. I also made several commits (b37ca89, 33e8966, and 2028b90) to improve code quality in anticipation of pushing our code to the master branch.  I also have committed work (718d321) to improve the FileStruct class. The object type is now an attribute in the XML and defined by an inner enum class.  Also in this commit, I changed the constructor parameter of the XmlHandler class to a string so that it would fully accept paths with trailing slashs. Lastly, I committed work (3cf0011) to continue work on XStream field and attribute aliases._  
+
+**Example of a bad participation writeup:**  
+_Most of the week was spent on researching B trees so that we can properly index the file system, and make search faster   
+the other part of the week was organizing the group and trying to get brett to translate sample command so that group can see how all the classes work together_  
