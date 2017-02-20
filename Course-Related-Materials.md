@@ -5,7 +5,7 @@ This project is being developed by undergraduate students at Wright State Univer
 2. [Milestones](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#milestones)
 3. [Commit Messages](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#commit-messages)
 4. [Participation Writeups](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#participation-writeups)
-5. [Slack](#)
+5. [Slack](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#participation-writeups)
 
 ***
 # [Issues](#issues)
@@ -101,11 +101,26 @@ Next, check the revisions you would like to compare to show the change you made 
 
 ![](http://i.imgur.com/ex9mbOX.png)
 
-Finally, copy the link showing the comparison of the wikipage editted and include that in your paricipation writeup. If you created the wikipage yourself, then just including the link to the wiki is sufficient. If you had any work related to the project done that is not associated with a project artifact, be especially detailed about that work. Lastly, make sure to submit your participation writeup as a text document to the appropriate dropbox.  
+Finally, copy the link showing the comparison of the wikipage edited and include that in your participation writeup. If you created the wikipage yourself, then just including the link to the wiki is sufficient. If you had any work related to the project done that is not associated with a project artifact, be especially detailed about that work. Lastly, make sure to submit your participation writeup as a text document to the appropriate dropbox.  
 
 **Example of a good participation writeup:**  
-_This week, I was once again leading the team discussion on our next Milestone. I suggested several ideas that were turned into issues for milestone 8. I also coordinated with team 4 in gather requirements for the LIST command and specifics of how to use the XmlHandler class.  From this collaboration, we created 1 issue (#191) to address a concern regarding sending a directory vs. sending its content. I also made several commits (b37ca89, 33e8966, and 2028b90) to improve code quality in anticipation of pushing our code to the master branch.  I also have committed work (718d321) to improve the FileStruct class. The object type is now an attribute in the XML and defined by an inner enum class.  Also in this commit, I changed the constructor parameter of the XmlHandler class to a string so that it would fully accept paths with trailing slashs. Lastly, I committed work (3cf0011) to continue work on XStream field and attribute aliases._  
+_This week, I was once again leading the team discussion on our next Milestone. I suggested several ideas that were turned into issues for milestone 8. I also coordinated with team 4 in gather requirements for the LIST command and specifics of how to use the XmlHandler class.  From this collaboration, we created 1 issue (#191) to address a concern regarding sending a directory vs. sending its content. I also made several commits (b37ca89, 33e8966, and 2028b90) to improve code quality in anticipation of pushing our code to the master branch.  I also have committed work (718d321) to improve the FileStruct class. The object type is now an attribute in the XML and defined by an inner enum class.  Also in this commit, I changed the constructor parameter of the XmlHandler class to a string so that it would fully accept paths with trailing slashes. Lastly, I committed work (3cf0011) to continue work on XStream field and attribute aliases._  
 
 **Example of a bad participation writeup:**  
 _Most of the week was spent on researching B trees so that we can properly index the file system, and make search faster   
 the other part of the week was organizing the group and trying to get brett to translate sample command so that group can see how all the classes work together_  
+
+
+
+***
+# [Slack](#Slack)
+This project and its related course uses asynchronous communication methods for contribution and participation.  If you are a student taking the course at Wright State University, please head to the course syllabus on pilot.wright.edu to find the appropriate link (URL) to join our Slack channels.
+
+You will have to manually join some of the following channels:
+* random
+* general
+* github
+* team1
+* team2
+* team3
+* (...etc)
