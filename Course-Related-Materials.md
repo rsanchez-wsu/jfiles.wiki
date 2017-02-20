@@ -63,6 +63,7 @@ As shown on the right side, there is an option to include a due date for your mi
 
 Example of a well-written milestone:  
 * https://github.com/rsanchez-wsu/jfiles/milestone/14  
+
 Example of a badly-written milestone:  
 * https://github.com/rsanchez-wsu/jfiles/milestone/35
 
