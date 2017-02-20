@@ -41,4 +41,32 @@ Examples of well-written issues:
 
 ***
 # [Milestones](#milestones)
-As mentioned above, issues are usually tucked away into `Milestone` containers because milestones allow for associated tasks to be collected together to define a certain phase of a project.
+As mentioned above, issues are usually tucked away into `Milestone` containers because they allow for associated tasks to be collected together to define a certain phase of a project.  
+
+Milestones are expected to be thorough, professional, and detailed. You are to ensure that your team's overall objective for the milestone is clearly stated, this means that if the milestone is a carry-over from the previous week, that needs to be clearly state that as well. The milestone write ups and the constituent issues should be detailed and clear enough that it should enable a different team to pick up your team's work and complete the milestone without questions. Each milestone write up is submitted once per group with everyone receiving the same grade.  
+
+To create a new milestone, first click on the Issues tab at the top of the web page for this GitHub project.
+
+![View image.](https://cloud.githubusercontent.com/assets/22056291/22900107/37b2ca52-f1fb-11e6-9f43-8cfd22c74fe3.png)
+
+Next, click on the Milestones button near the top, next to the Labels button.
+
+![Milestone Button](http://imgur.com/NjxSwG1)
+
+And finally, following the "New milestone" link as shown below will open up the page to create your milestone as shown below that.
+
+![New milestone](http://imgur.com/ZxYXuJ5)
+
+![create milestone page](http://imgur.com/xXbz4Cy)
+
+As shown on the right side, there is an option to include a due date for your milestone. Including this is recommended as it will be helpful in keeping each of your group members aware of the deadlines. The title window should typically just address the team number and the milestone number, for example, "Team 1 - Milestone 1". The description window should be thorough, professional, and detailed in describing your team's overall objective for the milestone. The content should describe the objective and state the desired end state/deliverable for that week. 
+
+Example of a well-written milestone:
+* https://github.com/rsanchez-wsu/jfiles/milestone/14
+Example of a badly-written milestone:
+* https://github.com/rsanchez-wsu/jfiles/milestone/35
+
+
+
+
+***
