@@ -2,7 +2,7 @@ This project is being developed by undergraduate students at Wright State Univer
 
 ### Contents
 1. [Issues](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#issues)
-2. [Milestones](#milestones)
+2. [Milestones](https://github.com/rsanchez-wsu/jfiles/wiki/Course-Related-Materials#milestones)
 3. [Commit Messages](#)
 4. [Participation Write-ups](#)
 5. [Slack](#)
@@ -40,4 +40,5 @@ Examples of well-written issues:
 
 
 ***
-
+# [Milestones](#milestones)
+As mentioned above, issues are usually tucked away into `Milestone` containers because milestones allow for associated tasks to be collected together to define a certain phase of a project.
