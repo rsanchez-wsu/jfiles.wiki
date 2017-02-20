@@ -3,5 +3,5 @@ For the majority of our development work we should be working in the team10-dev 
 1. Right-click jfiles branch. Select pull to get the most recent changes.  You may need to go team->pull from the right-click menu.
 2. Work on changes or issue. 
 3. When done and ready to check in changes to your local repository, but not ready to push, then follow the instructions to number 6 
-[[Pushing to  Remote Branches Procedure]]. 
+[[Pushing to Remote Branches Procedure]]. 
 4. Complete step seven only if ready to push code to server.
