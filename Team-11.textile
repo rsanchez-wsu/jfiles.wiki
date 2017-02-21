@@ -45,6 +45,9 @@ h2. **Development Practices / Merge Policies**
 * [[Switching Branches | Switching-Branches]]
 * [[Merging|Merging]]
 
+h2. **How-To**
+* [[FTP|FTP]]
+
 
 h2. **Current Milestone Summary**
 * Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
