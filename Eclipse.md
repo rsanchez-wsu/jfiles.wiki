@@ -35,7 +35,7 @@ The following plug-ins for Eclipse **are required** to tackle issues left by pre
 ***
 ## **[Tips and Tricks](#tips-and-tricks)**
 ### Encoding Setup for Eclipse Workspace
-In Eclipse, you will need to switch your encoding from the default Windows encoding to a more common UTF-8 encoding scheme.  With Eclipse open, head to the `Window` menu, select `Preferences`, choose the `General' menu item in the left-hand menu tree, then select `Workspace`.  At the bottom of the window, the `Text file encoding` section should be switched to UTF-8.
+In Eclipse, you will need to switch your encoding from the default Windows encoding to a more common UTF-8 encoding scheme.  With Eclipse open, head to the `Window` menu, select `Preferences`, choose the `General` menu item in the left-hand menu tree, then select `Workspace`.  At the bottom of the window, the `Text file encoding` section should be switched to UTF-8.
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/23145896/233be572-f7a0-11e6-9dc4-d39cc0d1a84c.PNG)
 
@@ -53,16 +53,16 @@ The following warning icons may be encountered with your new plug-ins:
 * **Unresolved calls to imported libraries (red squiggles)**:   At the top of the document, list third party imports before Java library imports.
 
 ### Access and Visibility
-* Public: Shown as a green circle in Eclipse, filled in if the whole method is public.
+* **Public**: Shown as a green circle in Eclipse, filled in if the whole method is public.
   * If you don't define a constructor for a class, the Java compiler will automatically create a public constructor.
-* Private: Shown as a red square in in Eclipse, filled in if the whole method is private.
+* **Private**: Shown as a red square in in Eclipse, filled in if the whole method is private.
   * The top-level or main class cannot be private since it prevents instantiation.
-* Protected: Shown as a yellow diamond.
+* **Protected**: Shown as a yellow diamond.
   * Sub-classes (those that extend the original class with a protected item) can access the protected item.
-* Package: Shown as a blue triangle in Eclipse.
+* **Package**: Shown as a blue triangle in Eclipse.
   * This is the default access if nothing is specified.
 
 ### Saving Git workspace locally without committing: Stash
-If you would like to save your work with a proper diff saved by Git *without* committing online, you can create a "Stash".  This will allow you to make your own snapshots of work without having to commit back to a repository.  In Eclipse, open the `Package Explorer` view, right-click on your branch, choose the `Team` menu option in the pop-up menu, then choose `Stash`.
+If you would like to save your work with a proper diff saved by Git *without* committing online, you can create a "Stash".  This will allow you to make your own snapshots of work without having to commit back to a repository.  In Eclipse, open the `Package Explorer` view, right-click on your branch, choose the `Team` menu option in the pop-up menu, then choose `Stash`.  You will need Git properly installed before using Stashes.
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/23146187/8d630bae-f7a2-11e6-8d33-03d1c9d10adb.png)
