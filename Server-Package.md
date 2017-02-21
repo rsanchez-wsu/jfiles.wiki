@@ -1,7 +1,7 @@
 The purpose of the server package is to host a file server. JFiles clients are able to connect and communicate with this server.
 
 Currently supported commands:
-* 'MV <filename> <directory>'
+* `MV <filename> <directory>`
 - This command will move a file to a different directory
 * `FIND <filename>`
 - This command will return a file from the filesystem
