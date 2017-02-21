@@ -7,9 +7,9 @@ You may download Eclipse from this link:  https://eclipse.org/downloads/
 Eclipse allows for extensions.  It has a curated list of repositories built-in through a feature called `Eclipse Marketplace`.  Once Eclipse is downloaded, you can access the `Eclipse Marketplace` through the `Help` Menu.
 
 ### Contents
-1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#requirements)
-2. [Plug-ins](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#installation)
-3. [Tips & Tricks](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#tips-&-tricks)
+1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#requirements)
+2. [Plug-ins](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#installation)
+3. [Tips & Tricks](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#tips-&-tricks)
 
 ***
 ## **[Requirements](#requirements)**
