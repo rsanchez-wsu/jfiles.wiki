@@ -11,29 +11,29 @@ Currently supported commands:
 - This command will return a list of files in a given directory
 * `INFO <message>`
 - This command will return a client connection information
-* 'RM <filename>'
+* `RM <filename>`
 - This command will move a file from the filesystem
-* 'RMDIR <directory>'
+* `RMDIR <directory>`
 - This command will remove a directory from the filesystem
-* 'TOUCH <filename>'
-- This command will modify a file's timestamp to be current
-* 'MKDIR <directory>'
+* `TOUCH <filename>`
+- This command will modify a file`s timestamp to be current
+* `MKDIR <directory>`
 - This command will create a directory
-* 'QUIT'
+* `QUIT`
 - This command will exit the user from their session
-* 'CD <directory>'
+* `CD <directory>`
 - This command will navigate the user to a different directory
-* 'PWD <file>'
+* `PWD <file>`
 - This command will print the file information
 
 Currently supported admin commands:
-* 'RESTART'
+* `RESTART`
 - This command will restart the server
-* 'UPDATE'
-- This command will update the server's files
-* 'STOP'
+* `UPDATE`
+- This command will update the server`s files
+* `STOP`
 - This command will halt the server
-* 'START'
+* `START`
 - This command will start the server
 
 Configs:
