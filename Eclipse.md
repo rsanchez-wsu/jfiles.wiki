@@ -8,8 +8,8 @@ Eclipse allows for extensions.  It has a curated list of repositories built-in t
 
 ### Contents
 1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#requirements)
-2. [Plug-ins](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#installation)
-3. [Tips & Tricks](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#tips-&-tricks)
+2. [Plug-ins](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#eclipse-plug-ins)
+3. [Tips & Tricks](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#tips-and-tricks)
 
 ***
 ## **[Requirements](#requirements)**
@@ -33,7 +33,7 @@ The following plug-ins for Eclipse **are required** to tackle issues left by pre
 * [[DTP (Data Tools Platform)]]
 
 ***
-## **[Tips & Tricks](#tips-&-tricks)**
+## **[Tips and Tricks](#tips-and-tricks)**
 ### Encoding Setup for Eclipse Workspace
 In Eclipse, you will need to switch your encoding from the default Windows encoding to a more common UTF-8 encoding scheme.  With Eclipse open, head to the `Window` menu, select `Preferences`, choose the `General' menu item in the left-hand menu tree, then select `Workspace`.  At the bottom of the window, the `Text file encoding` section should be switched to UTF-8.
 
