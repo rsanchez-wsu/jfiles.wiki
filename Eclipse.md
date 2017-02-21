@@ -16,7 +16,7 @@ Eclipse allows for extensions.  It has a curated list of repositories built-in t
 
 1.  For our use, Eclipse requires a Java Development Kit pre-installed.  You may download the latest JDK from this link:  http://www.oracle.com/technetwork/java/javase/downloads
 
-2.  Plugins (see below)
+2.  [Plugins (see below)](https://github.com/rsanchez-wsu/jfiles/wiki/Eclipse/#eclipse-plug-ins)
 
 ***
 ## **[Eclipse Plug-ins](#eclipse-plug-ins)**
