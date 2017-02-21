@@ -98,3 +98,7 @@ public class FileServer extends Thread {
 	}
 
 }
+```
+### FTP Sources
+* http://www.rgagnon.com/javadetails/java-0542.html
+* http://stackoverflow.com/questions/9520911/java-sending-and-receiving-file-byte-over-sockets
