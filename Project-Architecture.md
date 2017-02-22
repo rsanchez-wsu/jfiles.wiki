@@ -7,6 +7,7 @@
       > cs
         > jfiles
           > client
+          > database
           > gui
             > common
             > client
@@ -19,6 +20,7 @@
 ```
 
 * **client** - This package will contain all the core components of the client. The client should be able to completely function in the command line using the components in this package.
+* **database** - This package will contain all the components responsible for handling and manipulating the database.
 * **gui.common** - This package will contain all of the GUI components that are common between the server and client GUIs.
 * **gui.client** - This package will contain all of the GUI components that are dedicated to the client.
 * **gui.server** - This package will contain all of the GUI components that are dedicated to the server.
