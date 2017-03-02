@@ -66,3 +66,11 @@ The following warning icons may be encountered with your new plug-ins:
 If you would like to save your work with a proper diff saved by Git *without* committing online, you can create a "Stash".  This will allow you to make your own snapshots of work without having to commit back to a repository.  In Eclipse, open the `Package Explorer` view, right-click on your branch, choose the `Team` menu option in the pop-up menu, then choose `Stash`.  You will need Git properly installed before using Stashes.
 
 ![See image.](https://cloud.githubusercontent.com/assets/22056291/23146187/8d630bae-f7a2-11e6-8d33-03d1c9d10adb.png)
+
+### Converting the project from GIT to Java
+In order to run the project on your machine, you might have to convert jfiles into a java project. Here is the simple way of doing it:     
+    1. Open jfiles under the git view.     
+    2. Right-click on "import projects".     
+    3. The screen should default to "import existing projects." Do not change this. click on next, and then finish.
+    4. If everything worked, then you should see Jfiles under the JavaScript file viewer.      
+    5. If you wish to import a newer jfiles folder from GitHub, then right-click on your existing folder in JavaScript, and click delete. You will see a little checkbox asking to remove jfiles from the disk. LEAVE IT UNCHECKED. Otherwise, you will remove the whole project from your disk.      
