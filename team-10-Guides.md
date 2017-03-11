@@ -17,9 +17,6 @@ For those who branched early an archived set of tutorials for the project as it 
     1. [[How is user input handled?|client console-to-socket]]
     1. [[How are transmissions from the server handled?|client socket-to-console]]
 1. JFilesClientGui
-    1. [[What Does The public JFilesGui() Method Do?]]
-    1. [[What Does The public void start(Stage primaryStage) Method Do?]]
-    1. [[What Does The public void buttonClick() Method Do?]]
-    1. [[What Does The public static void main(String[] args) Method Do?]]
+    1. [[ClientSideGui: Begining of the ClientSideGui Class]]
 1. Demos
     1. [[List | List Demo]]
