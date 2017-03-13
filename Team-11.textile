@@ -37,6 +37,20 @@ bq. **Name**: Kevin Copper
 **GitHub ID**: kcopper
 **Slack ID**: kcopper
 
+h2. **Current Milestone Summary**
+* Issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project
+* Issue "#307":https://github.com/rsanchez-wsu/jfiles/issues/307- Implement server-to-client file transfer - Implement file transfer support server-side (the "send" command)
+
+h2. **Incomplete Issues**
+* Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
+* Issue "#268":https://github.com/rsanchez-wsu/jfiles/issues/268- Incorperate CSS Styling - Change basic elements of current GUI
+
+h2. **Completed Issues**
+
+* Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - _Cleanup our Issues_
+* Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 - _How to: Import and Implement The Bootstrap CSS Library with the GUI_
+* Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238 - _Create Team 11 Wiki Page_
+* Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - _Analyze and Redocument Current GUI Code where Necessary_.
 
 h2. **Development Practices / Merge Policies**
 * [[Cloning]]
@@ -48,31 +62,5 @@ h2. **Development Practices / Merge Policies**
 h2. **How-To**
 * [[FTP|FTP]]
 
-
-h2. **Current Milestone Summary**
-* Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
-* Issue "#268":https://github.com/rsanchez-wsu/jfiles/issues/268- Incorperate CSS Styling - Change basic elements of current GUI
-
-h2. **Completed Issues**
-
-* Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - _Cleanup our Issues_
-* Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 - _How to: Import and Implement The Bootstrap CSS Library with the GUI_
-* Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238 - _Create Team 11 Wiki Page_
-* Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - _Analyze and Redocument Current GUI Code where Necessary_.
-
-h2. **FTP and FTP alternatives**
-
-FTP-File transfer protocol is a process in which files are transfered from one destination to another.It can be implemented as a web browser, through a command line, or as a GUI.
-
-Managed File Transfer (MFT)- MFT manages a secure transfer of data. It is usually used in corporate businesses because of its high level of security control.Some security features of MFT include notification of file transfers,visibility, and end to end security.
-
-Trivial File Transfer Protocol(TFTP)- TFTP is an easy to implement FTP alternative. It lacks many of the security features of FTP though. It allows a client to get a file and put it onto a remote host.
- 
-Simple File Transfer Protocol (SFTP) - SFTP supports password login and user id. It also allows for file management hierarchy. It is considered less secure than other FTP methods because it has more basic file management functionality.
-
-SSH File Transfer Protocol(SFTP)- SFTP offers the same commands as FPT but they are transferred with a SSH connection. It offers an encryption of commands and data.
-
-
 h2. **Ideas**
 * [[Submit ideas here|team 11/ideas]]
-
