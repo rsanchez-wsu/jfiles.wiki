@@ -1,12 +1,12 @@
-Git is a version control system for tracking changes in computer files and coordinating work with multiple people: You can read more about this on the Wikipedia page at https://en.wikipedia.org/wiki/Git or the ["Background"](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#background) and ["Commands"](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#commands) section further down on this page.  GitHub is based on Git, but this course requires the Git plugin for Eclipse in order to follow some of the course instructions.
+Git is a version control system for tracking changes in computer files and coordinating work with multiple people: You can read more about this on the Wikipedia page at https://en.wikipedia.org/wiki/Git or the ["Background"](https://github.com/rsanchez-wsu/jfiles/wiki/Git#background) and ["Commands"](https://github.com/rsanchez-wsu/jfiles/wiki/Git#commands) section further down on this page.  GitHub is based on Git, but this course requires the Git plugin for Eclipse in order to follow some of the course instructions.
 
 
 ### Contents
-1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#requirements)
-2. [Installation](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#installation)
-3. [Egit Usage](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#usage)
-4. [Background](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#background)
-5. [Commands](https://github.com/rsanchez-wsu/jfiles/wiki/Checkstyle/#commands)
+1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/Git/#requirements)
+2. [Installation](https://github.com/rsanchez-wsu/jfiles/wiki/Git#installation)
+3. [Egit Usage](https://github.com/rsanchez-wsu/jfiles/wiki/Git#usage)
+4. [Background](https://github.com/rsanchez-wsu/jfiles/wiki/Git#background)
+5. [Commands](https://github.com/rsanchez-wsu/jfiles/wiki/Git#commands)
 
 ***
 ## **[Requirements](#requirements)**
@@ -55,12 +55,20 @@ Git uses three locations:
 * Staging Area:  An index file that contains changes you want to commit.  
  
 Git Workflow:
+
 1.  Connect to repo
+
 1.  Clone repo to your local .git directory
+
 1.  Checkout files from your local .git directory (uncompress) to your working directory
+
 1.  Make changes and place them in your staging index
+
 1.  Commit them back to your .git directory
+
 1.  Sync your .git directory back to the online repository
+
+
 
 #### **Command Line**
 The command line is the only way to run all Git commands (GUI tools don't offer everything). Command line is installed and available for all Git GUI tools, so you can always fall back to command line if you can't figure out a specific GUI
@@ -70,8 +78,11 @@ Use Command Prompt or Powershell for Windows, Terminal for Mac.
 For Linux:
 Use a package-management tool.  
 For example, in Fedora use `yum`; run the command:
+
     $ sudo yum install git-all
+
 For example, in Ubuntu use `apt-get`; run command:
+
     $ sudo apt-get install git-all
 
 For Mac:
@@ -83,11 +94,16 @@ Download the latest version from the Git website as an installer: http://git-scm
 From Source:
 Installing from source allows you to install the latest versions, rather than the outdated pre-packaged versions that come in the installer. Git has dependencies:  autotools, curl, zlib, openssl, expat, libiconv, asciidoc, xmlto, docbook2x, getopt.
 For example, in Fedora using `yum`, type:
+
     $ sudo yum install dh-autoreconf curl-devel expat-devel gettext-devel \ openssl-devel perl-devel zlib-devel
+
     $ sudo yum install asciidoc xmlto docbook2X getopt
+
     $ sudo ln -s /usr/bin/db2x_docbook2texi /usr/bin/docbook2x-texi
+
 Then download the tarball: https://www.kernel.org/pub/software/scm/git
 Then compile and install:
+
     $ tar -zxf git-2.0.0.tar.gz
     $ cd git-2.0.0
     $ make configure
