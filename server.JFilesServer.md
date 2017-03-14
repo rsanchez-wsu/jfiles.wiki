@@ -32,6 +32,12 @@ Currently supported commands:
 - This command will navigate the user to a different directory
 * `PWD <file>`
 - This command will print the file information
+* `LOGIN <username> <password>`
+- This command will log a user in
+* `RECV <filename>`
+- This command will display the contents of a file to the user
+* `SEND <filename>`
+- This command will send a file to a user
 
 Currently supported admin commands:
 * `RESTART`
@@ -42,6 +48,9 @@ Currently supported admin commands:
 - This command will halt the server
 * `START`
 - This command will start the server
+* `PING`
+- This command will send a response back from the server
+
 
 ### Constructors
 
