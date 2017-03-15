@@ -39,3 +39,7 @@ Remember:
 **Longer complete description that references any issues this commit referenced, such as the issue #22 seen below.**
 
 **Fixes #22**
+
+I have provided a visual example of how to make a commit, and this example uses git bash. Start by using the command cd "C:\Users\Andrew Ribar\git\jfiles", for example, those are your files that you made changes to. Then type git add . then git commit -m and type your message in quotes. And wallah! If you would like to see your changes type the command git status. 
+
+![Git commands for commits](https://cloud.githubusercontent.com/assets/25023452/23972689/1fe700f8-09a9-11e7-8960-9903342dd20d.png)
