@@ -8,12 +8,7 @@
 **Name:** Logan Rickert  
 **Email:** loganrickertdev@gmail.com  
 **GitHub username:** loganrickert  
-**Slack username:** loganrickert  
-
-**Name:** Reggie Ballard  
-**Email:** ballard.44@wright.edu  
-**GitHub username:** TheReggieB  
-**Slack username:** reggieb  
+**Slack username:** loganrickert 
 
 **Name:** India Ray  
 **Email:** ray.85@wright.edu  
