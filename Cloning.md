@@ -1,5 +1,7 @@
 # Instructions for cloning the repository with Eclipse
 
+You can watch a full video on the process here: https://www.youtube.com/watch?v=cHTfuh68Mpw
+
 ## Cloning using HTTPS
 
 Click the button that looks like a bunch of different windows with a + icon in the corner found in the top right corner of the Eclipse window as shown below. This button allows you to open a different perspective.
