@@ -8,7 +8,7 @@
 1. [[Development Workflow|Development-Workflow]]
   1. [[Cloning]]
   1. [[Branching]]
-  1. [[Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
+  1. [[Commit and Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
   1. [[Switching Between Branches|Switching-Branches]]
   1. [[Merging|Merging]]
 1. Packages
