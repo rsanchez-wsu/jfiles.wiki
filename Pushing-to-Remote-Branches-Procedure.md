@@ -1,4 +1,7 @@
 # Committing Procedures:
+
+You can watch a video on the process here: https://www.youtube.com/watch?v=cHTfuh68Mpw&t=1m37s
+
 To Push your work to a Remote branch on GitHub follow these guidelines:
 
 1. Make sure you have committed your work and that your workspace is clean:
