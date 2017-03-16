@@ -1,4 +1,4 @@
-#Committing Procedures:
+# Committing Procedures:
 To Push your work to a Remote branch on GitHub follow these guidelines:
 
 1. Make sure you have committed your work and that your workspace is clean:
@@ -32,7 +32,7 @@ Remember:
 “Garbage in, garbage out!”
 --Oscar the Grouch, Muppet, Computer Scientist, and Garbage Enthusiast.
 
-##This is an example of good Commit Comments and yes the spacing in between lines is intentional.
+## This is an example of good Commit Comments and yes the spacing in between lines is intentional.
 
 **Description Title**
 
