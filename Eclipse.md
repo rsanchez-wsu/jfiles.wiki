@@ -32,6 +32,8 @@ The following plug-ins for Eclipse **are required** to tackle issues left by pre
 * [[Git|Git]]
 * [[DTP (Data Tools Platform)]]
 
+This video runs through installing the plugins: https://www.youtube.com/watch?v=M-NJJt2TiL4
+
 ***
 ## **[Tips and Tricks](#tips-and-tricks)**
 ### Encoding Setup for Eclipse Workspace
