@@ -28,13 +28,6 @@ slack: @jtrenton
 
 github: jtrenton
 
-### Nick Lewis
-email: njlewis1218@gmail.com
-
-slack: N/A
-
-github: njlewis1218
-
 ### Randy Musser
 email: musser.12@wright.edu
 
