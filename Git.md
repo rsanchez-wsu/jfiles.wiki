@@ -1,5 +1,7 @@
 Git is a version control system for tracking changes in computer files and coordinating work with multiple people: You can read more about this on the Wikipedia page at https://en.wikipedia.org/wiki/Git or the ["Background"](https://github.com/rsanchez-wsu/jfiles/wiki/Git#background) and ["Commands"](https://github.com/rsanchez-wsu/jfiles/wiki/Git#commands) section further down on this page.  GitHub is based on Git, but this course requires the Git plugin for Eclipse in order to follow some of the course instructions.
 
+>  **Note:**  Most of this page will instruct you on basic command-line usage.  For a workflow pertaining directly to this project, refer to the [[Development Workflow|Development-Workflow]] page of the Wiki.
+
 
 ### Contents
 1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/Git/#requirements)
@@ -7,6 +9,7 @@ Git is a version control system for tracking changes in computer files and coord
 3. [Egit Usage](https://github.com/rsanchez-wsu/jfiles/wiki/Git#usage)
 4. [Background](https://github.com/rsanchez-wsu/jfiles/wiki/Git#background)
 5. [Commands](https://github.com/rsanchez-wsu/jfiles/wiki/Git#commands)
+6. [[Development Workflow|Development-Workflow]]
 
 ***
 ## **[Requirements](#requirements)**
@@ -68,7 +71,7 @@ Git Workflow:
 
 1.  Sync your .git directory back to the online repository
 
-
+>  **Note:**  Most of this page will instruct you on basic command-line usage.  For a workflow pertaining directly to this project, refer to the [[Development Workflow|Development-Workflow]] page of the Wiki.
 
 #### **Command Line**
 The command line is the only way to run all Git commands (GUI tools don't offer everything). Command line is installed and available for all Git GUI tools, so you can always fall back to command line if you can't figure out a specific GUI
@@ -310,3 +313,8 @@ This also works for files we accidentally staged or committed but want to stop c
 * Syntax:
 
     $ git mv [original_filename] [new_filename]
+
+
+***
+##  **Development Workflow**
+For project-specific instructions on development using Git, refer to the [[Development Workflow|Development-Workflow]] page in the Wiki.
