@@ -3,7 +3,6 @@
 1. [[Development Environment|Development-Environment]]
     1. [[Command-Line]]
     1. [[Eclipse & Plug-ins|Eclipse]]
-    1. [[JDBC/Derby|JDBC-Derby]]
     1. [[Telnet & Netcat|Windows-10-Telnet-&-NetCat]]
 1. [[Development Workflow|Development-Workflow]]
     1. [[Cloning]]
