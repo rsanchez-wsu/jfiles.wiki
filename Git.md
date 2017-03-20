@@ -1,6 +1,6 @@
 Git is a version control system for tracking changes in computer files and coordinating work with multiple people: You can read more about this on the Wikipedia page at https://en.wikipedia.org/wiki/Git or the ["Background"](https://github.com/rsanchez-wsu/jfiles/wiki/Git#background) and ["Commands"](https://github.com/rsanchez-wsu/jfiles/wiki/Git#commands) section further down on this page.  GitHub is based on Git, but this course requires the Git plugin for Eclipse in order to follow some of the course instructions.
 
->  **Note:**  Most of this page will instruct you on basic command-line usage.  For a workflow pertaining directly to this project, refer to the [[Development Workflow|Development-Workflow]] page of the Wiki.
+>  **Note:**  Most of this page will instruct you on basic command-line usage.  For a workflow pertaining directly to this project, refer to the [[Development Workflow|Development-Workflow]] page of the Wiki.  This includes topics on cloning, branching, pushing, switching branches, and merging.
 
 
 ### Contents
@@ -317,4 +317,9 @@ This also works for files we accidentally staged or committed but want to stop c
 
 ***
 ##  **Development Workflow**
-For project-specific instructions on development using Git, refer to the [[Development Workflow|Development-Workflow]] page in the Wiki.
+For project-specific instructions on development using Git, refer to the [[Development Workflow|Development-Workflow]] page in the Wiki.  The workflow pages include guides on:
+-  Cloning
+-  Branching
+-  Pushing Procedure
+-  Switching Between Branches
+-  Merging
