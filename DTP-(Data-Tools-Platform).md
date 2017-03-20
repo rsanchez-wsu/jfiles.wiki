@@ -29,7 +29,7 @@ Refer to these pages for further reading:
 ## **[Requirements](#requirements)**
 * **Eclipse**: Eclipse IDE will be our recommended development environment for this project.  Download Eclipse at this link: https://www.eclipse.org/downloads/
 
-* **JavaDB (a.k.a. Derby) driver JAR file**:  JDBC requires a driver file to communicate with a specified database; in this case, we need a Derby driver.  The professor should have provided an in-class example program through Pilot.  Located within the zip file should be a file called `derby-10.11.1.1.jar`.  The file location is required on your local machine (for example, you would need the full path of `C:\My Documents\derby-10.11.1.1.jar').  If no JAR file was provided, download the latest 'derbyclient.jar' from an authentic Java site/repo (Oracle).
+* **JavaDB (a.k.a. Derby) driver JAR file**:  JDBC requires a driver file to communicate with a specified database; in this case, we need a Derby driver.  The professor should have provided an in-class example program through Pilot.  Located within the zip file should be a file called `derby-10.11.1.1.jar`.  The file location is required on your local machine (for example, you would need the full path of `C:\My Documents\derby-10.11.1.1.jar`).  If no JAR file was provided, download the latest `derbyclient.jar` from an authentic Java site/repo (Oracle).
 
 ***
 ## **[Installation](#installation)**
