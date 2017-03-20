@@ -1,5 +1,11 @@
 Eclipse **Data Tools Platform (DTP)** is a plug-in project that provides frameworks for data-centric systems.  For the purpose of this project, this plug-in will allow us to manage JDBC components, properties, and views within Eclipse as part of the GUI.
 
+Refer to these pages for further reading:
+- [Stored Procedures](http://carminedimascio.com/2013/07/java-stored-procedures-with-derby/)
+- [Data Tools Platform](http://wiki.eclipse.org/Getting_Started_with_DTP)
+
+&nbsp;
+
 ### Contents
 1. [Requirements](https://github.com/rsanchez-wsu/jfiles/wiki/DTP-%28Data-Tools-Platform%29/#requirements)
 2. [Installation](https://github.com/rsanchez-wsu/jfiles/wiki/DTP-%28Data-Tools-Platform%29/#installation)
