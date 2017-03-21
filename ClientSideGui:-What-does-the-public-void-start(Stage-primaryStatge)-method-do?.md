@@ -13,3 +13,13 @@ Going down the start method it goes through and builds the text fields for the u
 # Button Creation
 
 The following part of the start method is used in creating buttons for the user to press if they want to either connect or exit out. 
+
+# Boarder Pane
+
+The Boarder Pane is used for building the area where the user can interact with the console. It sets up the location and the length and width of the location. 
+
+# Menu Creation
+
+The next section of code is used for a menu creation. This is full of multiple sections that are made up of creating buttons, creating items for the user to interact with in the menu, then each item is added into the menu bar. 
+
+The the method ends with building the scene for the base pane to be placed into. This then ends the the start method.
