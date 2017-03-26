@@ -2,7 +2,7 @@ When the class is loaded, a JFiles server object is created as the new single in
 
 ##JFilesServer Creation method
 
-1. Start a new socket on the PORT port (9786). The socket is stored in the socket variable which is local to this instance of JFilesServer. (Note that there can only be one instance of JFIlesServer, since they all use the same socket)
+1. Run the Ensure database method this will purge the database and create it over from scratch (see database tutorials. Obvious this is not a good idea for a finished but here it prevents errors due to the state of the database.
 1. Run the CreateXml() method which prints some code to the console and doesn't do anything to affect the main program currently.
 1. Run the setup() method.
 
