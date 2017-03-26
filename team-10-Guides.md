@@ -5,6 +5,7 @@ For those who branched early an archived set of tutorials for the project as it 
 You can watch a video guide here for starting the server and running commands as a client: https://www.youtube.com/watch?v=IZPKH1I-Ob4
 
 1. JFilesServer
+    1. [[What JFilesServer Do when the class is loaded?|Server Class load]]
     1. [[What happens when the main method is run?|JFiles Server Main StepThrough]]
     1. [[What happens when a contact is made on the port?|Server contact StepThrough]]
     1. [[What happens when a logged in client makes a request?| Client Request Step Through]]
