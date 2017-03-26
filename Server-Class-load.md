@@ -8,6 +8,6 @@ When the class is loaded, a JFiles server object is created as the new single in
 
 ##setup()
 
-1. Look in various for a server config file. In the current build no file exists in any of these places so the default values will be used.
+1. Look in various places for a server config file.
 2. Log a "maximum number of threads"  from the config file(default 10). There is no indication that this does anything outside the setup method and the number of possible clients appears to be 50.
 3. Run the start() method.
