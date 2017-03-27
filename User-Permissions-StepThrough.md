@@ -1,6 +1,6 @@
 Permissions are not fully implemented  Currently anybody who logs is given full permission How is this done?
 
-Anybody who logs on is logged on as the default user.
+The JFilesServerClient creation method logs on everybody as the default user. Anybody who logs on is logged on as the default user.
 
 ... Which the servers setup function sets as "tmp"
 
