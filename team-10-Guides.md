@@ -26,5 +26,5 @@ You can watch a video guide here for starting the server and running commands as
     1. [[List | List Demo]]
 1. Databases
     1. [[The openConnection() function|openConnection stepthrough]]
-    1. Permissions
-        1.[CreatePermission]]
+1. Permissions
+    1.[CreatePermission]]
