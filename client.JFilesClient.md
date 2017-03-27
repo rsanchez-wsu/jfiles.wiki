@@ -1,6 +1,6 @@
 This is the main class of the JFiles client application
 
-Package[[client|client-package]]
+Package: [[client|client-package]]
 
 Config:
 
