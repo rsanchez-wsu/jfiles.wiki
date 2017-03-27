@@ -1,0 +1,1 @@
+Create permission creates an entry in the permissions table It takes a string containing XML that will document the permission object and sends it to the derby controller where it will be converted into an entry in the permissions table
