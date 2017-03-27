@@ -55,3 +55,11 @@ After you have written a test and want to try to run it simply right-click on th
 This is the results when 6 tests run and one fails. As you can see it tells you which test failed, which is an important reason why you should name your tests well.
 
 ![Results](http://i.imgur.com/orxGho1.png)
+
+![Running tests With Ant]
+The Junit and Junit-dev branches have running JUNIT tests with ivy implemented. 
+
+1. Open build.xml in the main directory
+1. ctrl-f "These are the tests"
+1. Follow the instructions in that comment to add more tests
+1. These tests will automatically run when "ant clean test" is executed from the command line.
