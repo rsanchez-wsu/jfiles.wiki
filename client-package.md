@@ -1,0 +1,1 @@
+The purpose of the Client package is to create a client that can connect to the JFilesServer, and exchange information.
