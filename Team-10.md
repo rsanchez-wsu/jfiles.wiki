@@ -37,7 +37,7 @@
 * Slack: cerasaurus
 * github: cerasaurus
 
-##Developement
+## Developement
 [[Work Flow/Merge Policies|Team 10 Work Flow Merge Policies]]
 
 [[Switching Branches]]
@@ -46,16 +46,16 @@
 
 [[Milestones]]
 
-##Ideas
+## Ideas
 [[Submit ideas here|team 10/ideas]]
 
-##Work in Progress
+## Work in Progress
 
 [[Guides|team 10/guides]]
 
 [[JUnit|JUnit Overview]]
 
-##Milestones
+## Milestones
 
 ### Milestone #1
 In this milestone, we will be focused on making sure everyone has complete understanding of how to navigate and use GitHub and resolve any technical issues that our fellow teammates are struggling with. This will include how to clone the GitHub repository into eclipse as well as upload and commit changes onto GitHub. We will also need to know how to navigate and use the various sections on GitHub such as milestones, branches, wiki, and issues. Next, we will also want to aim our focus on starting a tutorial wiki to help others who will take this course in the future. This will be an ongoing project and will require communication throughout our team in order to take the best approach on completion of this task. We should first start by creating a test class with several methods in order to test the functions of the main. This will help us to fill out our wiki page with the results of the tests. Finally, we will attempt to work on issue #213 as well as discuss other possible issues that we could resolve. Also, remember to post on slack in order to inform the group on any progress you are making.
