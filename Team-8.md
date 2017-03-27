@@ -55,3 +55,7 @@ In our previous milestone, we had attempted to clean up the team1 branches by me
 ### Milestone #6  
   
 Because of our failed attempt at a merge of the team1 and team1-dev branch, our previous milestone was centered around fixing that merge by undoing it and then finally re-merging the branches the correct way. We were able to revert the unsuccessful merge in commit f62c3ca and so we now plan on centering this milestone around re-merging the two branches but, hopefully, in the correct direction this time (in issue #311) and adding comments and JavaDoc to officially stabilize the branch with issue #297.
+  
+### Milestone #7  
+  
+This milestone is planned to be centered around continuing the merge process of team1 and team1-dev. In doing this, we plan to create two new branches from commits 22169e1 and a987e87, and then merging those two branches together. We then plan to merge that new commit of the merged branches with commit f62c3ca to officially stabilize the team1 branch. We were also able to complete issue #264 in adding course specific instructions to the wiki page in our last milestone, closing the issue on expanding/adding-on to the wiki page.
