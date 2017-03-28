@@ -38,8 +38,8 @@ bq. **Name**: Kevin Copper
 **Slack ID**: kcopper
 
 h2. **Current Milestone Summary**
-* Issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project
 * Issue "#307":https://github.com/rsanchez-wsu/jfiles/issues/307- Implement server-to-client file transfer - Implement file transfer support server-side (the "send" command)
+* Issue "#308":https://github.com/rsanchez-wsu/jfiles/issues/308- Implement server-to-client file transfer - Implement file transfer support client-side (for receiving files)
 
 h2. **Incomplete Issues**
 * Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
@@ -51,6 +51,7 @@ h2. **Completed Issues**
 * Issue "#226":https://github.com/rsanchez-wsu/jfiles/issues/226 - _How to: Import and Implement The Bootstrap CSS Library with the GUI_
 * Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238 - _Create Team 11 Wiki Page_
 * Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - _Analyze and Redocument Current GUI Code where Necessary_.
+* Issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project
 
 h2. **Development Practices / Merge Policies**
 * [[Cloning]]
