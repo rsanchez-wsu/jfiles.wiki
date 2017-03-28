@@ -20,7 +20,6 @@ You can watch a video guide here for starting the server and running commands as
     1. [[How is user input handled?|client console-to-socket]]
     1. [[How are transmissions from the server handled?|client socket-to-console]]
 1. JFilesClientGui
-    1. [[ClientSideGui: Beginning of the ClientSideGui Class]]
     1. [[ClientSideGui: What does the public void start(Stage primaryStatge) method do?]]
 1. Demos
     1. [[List | List Demo]]
