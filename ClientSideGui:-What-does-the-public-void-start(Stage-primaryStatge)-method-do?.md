@@ -4,6 +4,9 @@ The start method starts out with creating labels that are built with specific
 - usernames 
 - passwords
 
+Because of setting this up with pre-built or chosen passwords and usernames this will help with security and allow less 
+need to need to trust the user for correct input. 
+
 Next after it sets up the username and password. There is a check that when the user enters in a password and username combination that it checks and is written in correctly or it will fail to login. 
 
 # Text field Creation
