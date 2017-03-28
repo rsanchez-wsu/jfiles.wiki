@@ -57,7 +57,9 @@ This is the results when 6 tests run and one fails. As you can see it tells you 
 ![Results](http://i.imgur.com/orxGho1.png)
 
 ## Running tests With Ant
-The Junit and Junit-dev branches have running JUNIT tests with ivy implemented. 
+The Junit and Junit-dev branches have running JUNIT tests with ant implemented. 
+
+To add more tests:
 
 1. Open build.xml in the main directory
 1. ctrl-f "These are the tests"
