@@ -2,4 +2,4 @@ The point of the Directory Tree View is so someone can select a specific directo
 
 So far, we have loadTree and getImage methods. The loadTree Method loads the tree on the client Gui while the getImage method gets a directory or a file image. We are also working on creating event handling so that when a part of the tree is clicked on, it goes to the correct path and shows the new directory.
 
-![Directory Tree](http://imgur.com/a/8MQko)
+![Directory Tree](http://imgur.com/vxMpfKI)
