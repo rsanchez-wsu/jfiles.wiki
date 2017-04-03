@@ -59,3 +59,7 @@ Because of our failed attempt at a merge of the team1 and team1-dev branch, our 
 ### Milestone #7  
   
 This milestone is planned to be centered around continuing the merge process of team1 and team1-dev. In doing this, we plan to create two new branches from commits 22169e1 and a987e87, and then merging those two branches together. We then plan to merge that new commit of the merged branches with commit f62c3ca to officially stabilize the team1 branch. We were also able to complete issue #264 in adding course specific instructions to the wiki page in our last milestone, closing the issue on expanding/adding-on to the wiki page.
+
+### Milestone #8  
+
+In our previous milestone, we were able to create the two new branches from commits 22169e1 and a987e87 (calling them team1-dev2 and team1-dev3) and start the merging process. However, because the team1 and team1-dev branches have diverged so significantly, we were able to only get half way through the merge. So for this milestone, we plan to complete the merge of those two branches and then merge that new commit with commit f62c3ca to officially stabilize the team1 branch (in issue #341).
