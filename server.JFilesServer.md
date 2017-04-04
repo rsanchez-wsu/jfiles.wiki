@@ -50,7 +50,14 @@ Currently supported admin commands:
 - This command will start the server
 * `PING`
 - This command will send a response back from the server
-
+* `GROUPADD`
+- This command will take multiple usernames and add them to the database
+* `WRITE`
+- This command will output to a text file instead of the console
+* `ADDUSER`
+- This command will create a user in the database
+* `USERDEL`
+- This command will delete a user from the database
 
 ### Constructors
 
