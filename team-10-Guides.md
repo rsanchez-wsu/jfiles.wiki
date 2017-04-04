@@ -21,8 +21,7 @@ You can watch a video guide here for starting the server and running commands as
     1. [[How are transmissions from the server handled?|client socket-to-console]]
 1. JFilesClientGui
     1. [[ClientSideGui: What does the public void start method do?]]
-    1. [[ClientSideGui: What does the Label createLoginLabel method do?]]]
-    1. [[ClientSideGui: What does the Label createErrorLabel method do?]]
+    1. [[ClientSideGui: What does the Label createLoginLable method do?]]
 1. Demos
     1. [[List | List Demo]]
 1. Databases
