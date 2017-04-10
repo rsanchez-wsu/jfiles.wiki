@@ -63,3 +63,7 @@ This milestone is planned to be centered around continuing the merge process of 
 ### Milestone #8  
 
 In our previous milestone, we were able to create the two new branches from commits 22169e1 and a987e87 (calling them team1-dev2 and team1-dev3) and start the merging process. However, because the team1 and team1-dev branches have diverged so significantly, we were able to only get half way through the merge. So for this milestone, we plan to complete the merge of those two branches and then merge that new commit with commit f62c3ca to officially stabilize the team1 branch (in issue #341).
+
+### Milestone #9  
+
+After creating the two new branches from commits 22169e1 and a987e87 (calling them team1-dev2 and team1-dev3) and starting the merge process in the last milestone, we were able to finally complete the full merge of the two branches in commit 7b972d3. So for this milestone, we plan to merge that new commit with commit f62c3ca to officially stabilize the team1 branch and close issue #341.  
