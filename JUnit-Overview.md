@@ -62,7 +62,7 @@ The Junit and Junit-dev branches have running JUNIT tests with ant implemented.
 To add more tests:
 
 1. Open build.xml in the main directory
-1. ctrl/command + f "These are the tests"
+1. Ctrl/Command + f "These are the tests"
 1. To add more tests add:
 	<test name = "testclass" outfile = "${tests.out}/outtxt"/>
 	* Where testclass is the name of the JUnit Test Class you are wanting to run through ant.  Don't forget to  
