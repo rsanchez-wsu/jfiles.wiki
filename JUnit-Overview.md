@@ -56,12 +56,16 @@ This is the results when 6 tests run and one fails. As you can see it tells you 
 
 ![Results](http://i.imgur.com/orxGho1.png)
 
-## Running tests With Ant
+## Adding Tests to Run with Ant
 The Junit and Junit-dev branches have running JUNIT tests with ant implemented. 
 
 To add more tests:
 
 1. Open build.xml in the main directory
-1. ctrl-f "These are the tests"
-1. Follow the instructions in that comment to add more tests
+1. ctrl/command + f "These are the tests"
+1. To add more tests add:
+	<test name = "testclass" outfile = "${tests.out}/outtxt"/>
+	* Where testclass is the name of the JUnit Test Class you are wanting to run through ant.  Don't forget to  
+	include edu.wright.cs as part of the class name. 
+	* Where outtxt is the name of the text file where the test results will be written
 1. These tests will automatically run when "ant clean test" is executed from the command line.
