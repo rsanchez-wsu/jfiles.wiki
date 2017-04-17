@@ -1,0 +1,1 @@
+This class handles all actions for the ClientApp GUI.
