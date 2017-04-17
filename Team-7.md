@@ -51,5 +51,11 @@ Last milestone, we had two issues that most of us did not understand so we are g
 ### Milestone 8
 For this milestone, we have created a sub-issue to help better break down issue #333. This sub-issue is #349: Account Command Skeletons. We will be creating command skeleton classes for the following classes: Adduser, Deluser, Logout, Groupadd, User, and Users. We have also created a second sub-issue to help better break down issue #349. This sub-issue is #350: Script Commands Skeletons. In this sub-issue we will be starting off by making some command skeletons for the following commands: Script, Write, and LWrite.
 
+### Milestone 9
+Last milestone, we created a few issues to break down other issues. We completed most of the skeleton classes for issue #349. We are very close to finishing this issue as we only have one skeleton class left to complete. We've created a sub-issue for #349 to complete the final skeleton class. This is issue #360. Issue #350 from last week will also be carried over for this weeks milestone. This issue, Script Commands Skeletons will get us started on creating skeleton classes for the following commands: Script, Write, and LWrite. This issue has been broken down into three smaller sub-issues: #363, #364, and #365.
+
+### Milestone 10
+The purpose of this milestone is to start implementing the commands we made skeletons for. This includes: Groupadd (#377), User (#376), Write (#378), LWrite (#379), Users (#380), DelUser (#381), logout (#382), Adduser (#383), and Script (#384).
+
 ## Ideas  
 Any ideas team 7 has. This could be ideas for later in the semester that we can't accomplish right away or even ideas for future classes.
