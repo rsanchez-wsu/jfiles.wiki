@@ -1,0 +1,1 @@
+The GUI's provide user interfaces for both the server and client applications.
