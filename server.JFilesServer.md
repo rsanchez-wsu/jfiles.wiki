@@ -58,6 +58,14 @@ Currently supported admin commands:
 - This command will create a user in the database
 * `USERDEL`
 - This command will delete a user from the database
+* `LOGOUT`
+- This command log a user out of the application
+* `USERS`
+- This command will return a list of usernames that are users of the application
+* `LWRITE`
+- This command will write a log to a file of the user's choice
+* `WRITE`
+- This command will write to a file of the user's choice
 
 ### Constructors
 
