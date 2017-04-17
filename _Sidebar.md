@@ -10,6 +10,7 @@
     1. [[Commit and Pushing Procedure|Pushing-to-Remote-Branches-Procedure]]
     1. [[Switching Between Branches|Switching-Branches]]
     1. [[Merging|Merging]]
+    1. [[Milestones|Milestones]]
 1. Packages
     1. [[Project Architecture|Project-Architecture]]
     1. [[core|core-package]]
