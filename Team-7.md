@@ -48,5 +48,8 @@ This Milestone, we are still working on issues #257 and #273. But, we are going 
 ### Milestone 7
 Last milestone, we had two issues that most of us did not understand so we are going to close #326 and #327. Both of these issues are not admin commands so we will not bother with them for now. We wrapped up #257 last week. This was a big deal because it was such a large task with a bunch of smaller tasks thrown in. Since we finished issue #257, Logan added two new tasks: #333 and #334. We will continue to work on both of these tasks for Milestone 7 along with #273. Since we have a lot of the basic commands finished, we will work on the more specific commands that an admin would need for the server.
 
+### Milestone 8
+For this milestone, we have created a sub-issue to help better break down issue #333. This sub-issue is #349: Account Command Skeletons. We will be creating command skeleton classes for the following classes: Adduser, Deluser, Logout, Groupadd, User, and Users. We have also created a second sub-issue to help better break down issue #349. This sub-issue is #350: Script Commands Skeletons. In this sub-issue we will be starting off by making some command skeletons for the following commands: Script, Write, and LWrite.
+
 ## Ideas  
 Any ideas team 7 has. This could be ideas for later in the semester that we can't accomplish right away or even ideas for future classes.
