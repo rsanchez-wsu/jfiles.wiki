@@ -1,6 +1,6 @@
 This class is the controller for the main client application view.
 
-Package: [[gui|ClientAppViewController]]
+Package: [[gui|gui-package]]
 
 Implements: Initializable, ClipboradOwner
 
