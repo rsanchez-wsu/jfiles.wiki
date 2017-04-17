@@ -4,6 +4,7 @@ h2. **Contact List**
 
 bq. **Name**: Cody Black 
  **Email**: black.144@wright.edu
+ **Email (Permanent)**: codyblack2013@hotmail.com
  **GitHub ID**: willeko999x
  **Slack ID**: willeko999x
 
@@ -37,14 +38,6 @@ bq. **Name**: Kevin Copper
 **GitHub ID**: kcopper
 **Slack ID**: kcopper
 
-h2. **Current Milestone Summary**
-* Issue "#307":https://github.com/rsanchez-wsu/jfiles/issues/307- Implement server-to-client file transfer - Implement file transfer support server-side (the "send" command)
-* Issue "#308":https://github.com/rsanchez-wsu/jfiles/issues/308- Implement server-to-client file transfer - Implement file transfer support client-side (for receiving files)
-
-h2. **Incomplete Issues**
-* Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
-* Issue "#268":https://github.com/rsanchez-wsu/jfiles/issues/268- Incorperate CSS Styling - Change basic elements of current GUI
-
 h2. **Completed Issues**
 
 * Issue "#219":https://github.com/rsanchez-wsu/jfiles/issues/219 - _Cleanup our Issues_
@@ -52,6 +45,8 @@ h2. **Completed Issues**
 * Issue "#238":https://github.com/rsanchez-wsu/jfiles/issues/238 - _Create Team 11 Wiki Page_
 * Issue "#239":https://github.com/rsanchez-wsu/jfiles/issues/239 - _Analyze and Redocument Current GUI Code where Necessary_.
 * Issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project
+* Issue "#267":https://github.com/rsanchez-wsu/jfiles/issues/267- Document (In wiki) how to format CSS pages
+* Issue "#268":https://github.com/rsanchez-wsu/jfiles/issues/268- Incorperate CSS Styling - Change basic elements of current GUI
 
 h2. **Development Practices / Merge Policies**
 * [[Cloning]]
@@ -63,5 +58,6 @@ h2. **Development Practices / Merge Policies**
 h2. **How-To**
 * [[FTP|FTP]]
 
-h2. **Ideas**
-* [[Submit ideas here|team 11/ideas]]
+h2. **Left-over information**
+
+IOUtils - We had planned to use IOUtils for implementation in issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project
