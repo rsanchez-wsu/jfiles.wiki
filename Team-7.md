@@ -45,5 +45,8 @@ For milestone 5, team 7 will continue to work on issue #273, basic admin command
 ### Milestone 6
 This Milestone, we are still working on issues #257 and #273. But, we are going to put a hold on #257 for now, because we have put the remainder of open commands into separate tasks. This way, we can see the progress of what is actually getting done and what else needs to be done. These smaller issues are #316, #315, & #314. We only have three left until we can close issue #257.
 
+### Milestone 7
+Last milestone, we had two issues that most of us did not understand so we are going to close #326 and #327. Both of these issues are not admin commands so we will not bother with them for now. We wrapped up #257 last week. This was a big deal because it was such a large task with a bunch of smaller tasks thrown in. Since we finished issue #257, Logan added two new tasks: #333 and #334. We will continue to work on both of these tasks for Milestone 7 along with #273. Since we have a lot of the basic commands finished, we will work on the more specific commands that an admin would need for the server.
+
 ## Ideas  
 Any ideas team 7 has. This could be ideas for later in the semester that we can't accomplish right away or even ideas for future classes.
