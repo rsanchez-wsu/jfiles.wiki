@@ -51,7 +51,7 @@
 
 ## Work in Progress
 
-[[Guides|team 10/guides]]
+[[Guides|guides]]
 
 [[JUnit|JUnit Overview]]
 
