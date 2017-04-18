@@ -59,6 +59,8 @@ This is the results when 6 tests run and one fails. As you can see it tells you 
 ## Adding Tests to Run with Ant
 The Junit and Junit-dev branches have running JUNIT tests with ant implemented. 
 
+You will need junit.jar in the Apache Ant lib folder. See [[ant]] for where that folder is and download Junit from [[here | https://github.com/junit-team/junit4/wiki/Download-and-Install]].
+
 To add more tests:
 
 1. Open build.xml in the main directory
