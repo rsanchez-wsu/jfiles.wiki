@@ -26,6 +26,7 @@ bq. **Name**: Jeremy Watson
 
 bq. **Name**: Dominic Maddalena
 **Email**: maddalena.2@wright.edu 
+**Email (Alt)**: maddalena.dominic@gmail.com
 **GitHub ID**: dmaddalena
 **Slack ID**: dmaddalena
 
@@ -61,4 +62,5 @@ h2. **How-To**
 
 h2. **Left-over information**
 
-IOUtils - We had planned to use IOUtils for implementation in issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project
+IOUtils - We had planned to use IOUtils for implementation in issue "#306":https://github.com/rsanchez-wsu/jfiles/issues/306- Implement server-to-client file transfer - Research FTP and alternatives, then determine an appropriate option for the project.
+File transfer, both client-to-server and server-to-client, is an ambitious task and may not be within the scope of this course. That said, it's worth considering and is a healthy amount of work depending on how in-depth the implementation ends up.
