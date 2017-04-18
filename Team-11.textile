@@ -10,7 +10,7 @@ bq. **Name**: Cody Black
 
 bq. **Name**: Michael Harner 
 **Email**: harner.15@wright.edu
-Email (Alt)**: orangecraz.95@gmail.com
+**Email (Alt)**: orangecraz.95@gmail.com
 **GitHub ID**: orangecraz 
 **Slack ID**: orangecraz 
 
