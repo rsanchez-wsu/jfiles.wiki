@@ -24,4 +24,4 @@ Follow the installation tutorial at this link: [[Ivy]].
 ***
 ## **[Junit](#ivy)**
 
-Junit is a testing framework that allows developers to write tests that will test a portion of your code. Once the test case is created it can be ran as many times as the developer needs. This saves valuable time since the developer doesn’t have to test this section of code again manually. JUnit tests can be automated from the ant framework. (This is not implemented for the master branch yet.) Information about running JUnit with ant is on the [[Junit page|Junit-overview/#Adding Tests to Run with Ant]].
+Junit is a testing framework that allows developers to write tests that will test a portion of your code. Once the test case is created it can be ran as many times as the developer needs. This saves valuable time since the developer doesn’t have to test this section of code again manually. JUnit tests can be automated from the ant framework. (This is not implemented for the master branch yet.) Information about running JUnit with ant is on the [Junit page](https://github.com/rsanchez-wsu/jfiles/wiki/JUnit-Overview#adding-tests-to-run-with-ant).
