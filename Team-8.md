@@ -67,3 +67,7 @@ In our previous milestone, we were able to create the two new branches from comm
 ### Milestone #9  
 
 After creating the two new branches from commits 22169e1 and a987e87 (calling them team1-dev2 and team1-dev3) and starting the merge process in the last milestone, we were able to finally complete the full merge of the two branches in commit 7b972d3. So for this milestone, we plan to merge that new commit with commit f62c3ca to officially stabilize the team1 branch and close issue #341.  
+
+### Milestone #10  
+
+After the merge of our team1-dev3 (commit 30538e3) and team1 (commit f62c3ca) branches in commit 482741d, we expect to find issues such as errors, findbugs, and checkstyle appearing. So for our last milestone, we plan on working on issue #345 to fix these issues in the new merged branch to finally stabilize the team1 branch. We also plan to clean up the branches that we created purely for the merge and are now unnecessary in issue #370. We plan to work on issue #92, as well, to gain an understanding of the ProcessBuilder Class.  
